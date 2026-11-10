@@ -2,6 +2,43 @@
 // Vive en un archivo aparte (no inline) porque el CSP del sitio bloquea la ejecución de
 // scripts inline (script-src sin 'unsafe-inline') — solo permite 'self' y cdnjs.cloudflare.com.
 document.addEventListener('DOMContentLoaded', function () {
+    // --- Formulario crear/editar: vista previa de imágenes nuevas y validación visible ---
+    var inputImgs = document.getElementById('imagenes');
+    var previews = document.getElementById('previews');
+    if (inputImgs && previews) {
+        inputImgs.addEventListener('change', function () {
+            previews.querySelectorAll('img').forEach(function (i) { URL.revokeObjectURL(i.src); });
+            previews.textContent = '';
+            Array.prototype.forEach.call(inputImgs.files, function (f) {
+                if (!f.type.startsWith('image/')) return;
+                var fig = document.createElement('figure');
+                var img = document.createElement('img');
+                img.src = URL.createObjectURL(f);
+                img.alt = '';
+                var cap = document.createElement('figcaption');
+                cap.textContent = f.name;
+                fig.appendChild(img);
+                fig.appendChild(cap);
+                previews.appendChild(fig);
+            });
+        });
+    }
+    document.querySelectorAll('.ap-form [required]').forEach(function (el) {
+        el.addEventListener('blur', function () { el.classList.add('touched'); });
+    });
+    var formProd = document.querySelector('.ap-form');
+    if (formProd) {
+        formProd.addEventListener('submit', function (ev) {
+            var bad = formProd.querySelector(':invalid');
+            if (bad) {
+                ev.preventDefault();
+                formProd.querySelectorAll('[required]').forEach(function (el) { el.classList.add('touched'); });
+                bad.scrollIntoView({ block: 'center' });
+                bad.focus();
+            }
+        });
+    }
+
     var tablaEl = document.getElementById('tabla-productos');
     if (!tablaEl || typeof jQuery === 'undefined' || !jQuery.fn.DataTable) {
         return;
@@ -36,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function () {
         var visibles = 0;
         tarjetas.forEach(function (tarjeta) {
             var coincide = !termino || tarjeta.dataset.nombre.includes(termino);
-            tarjeta.classList.toggle('hidden', !coincide);
+            tarjeta.classList.toggle('ap-hidden', !coincide);
             if (coincide) visibles++;
         });
 
@@ -44,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function () {
         // DataTables ya muestra su propio "Sin resultados" (zeroRecords).
         var mostrarAviso = termino !== '' && visibles === 0 && window.innerWidth < 640;
         terminoSpan.textContent = termino;
-        sinResultadosBox.classList.toggle('hidden', !mostrarAviso);
+        sinResultadosBox.classList.toggle('ap-hidden', !mostrarAviso);
     }
 
     buscador.addEventListener('input', function () { aplicarBusqueda(this.value); });

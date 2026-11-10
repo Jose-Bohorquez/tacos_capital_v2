@@ -15,6 +15,7 @@ final class AdminDashboardController extends Controller
             'totalProductos' => count($productos),
             'totalDestacados' => count($productModel->destacados(999)),
             'sinImagenes' => $sinImagenes,
+            'visitas' => Visit::resumen(),
         ], layout: 'layouts/admin');
     }
 }

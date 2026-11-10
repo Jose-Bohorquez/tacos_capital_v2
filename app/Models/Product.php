@@ -90,6 +90,24 @@ final class Product extends Model
         return $productos;
     }
 
+    /** Hasta $limite productos de la misma categoría, excluyendo $excluirId. */
+    public function relacionados(int $categoryId, int $excluirId, int $limite = 4): array
+    {
+        $stmt = $this->db->prepare(
+            'SELECT * FROM products WHERE category_id = :category_id AND id <> :id ORDER BY created_at DESC LIMIT :limite'
+        );
+        $stmt->bindValue('category_id', $categoryId, PDO::PARAM_INT);
+        $stmt->bindValue('id', $excluirId, PDO::PARAM_INT);
+        $stmt->bindValue('limite', $limite, PDO::PARAM_INT);
+        $stmt->execute();
+
+        $productos = $stmt->fetchAll();
+        foreach ($productos as &$producto) {
+            $producto['imagenes'] = $this->imagenesDe((int) $producto['id']);
+        }
+        return $productos;
+    }
+
     public function findById(int $id): ?array
     {
         $stmt = $this->db->prepare('SELECT * FROM products WHERE id = :id LIMIT 1');

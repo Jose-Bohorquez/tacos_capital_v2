@@ -1,30 +1,30 @@
-<div class="bg-white rounded-xl shadow-xl w-full max-w-sm p-6 sm:p-8">
-    <div class="text-center mb-6">
-        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-blue-100 text-blue-600 mb-3">
-            <i class="fas fa-lock" aria-hidden="true"></i>
-        </div>
-        <h1 class="text-xl font-bold">Acceso administrador</h1>
-        <p class="text-sm text-gray-500 mt-1">Tacos Capital</p>
+<div class="adm-login">
+    <div class="head">
+        <div class="badge"><i class="fas fa-lock" aria-hidden="true"></i></div>
+        <h1>Acceso administrador</h1>
+        <p class="s">Tacos Capital</p>
     </div>
 
     <?php if ($mensaje = Session::flash('error')): ?>
-        <div class="mb-4 bg-red-100 border border-red-300 text-red-800 px-4 py-3 rounded text-sm"><?= e($mensaje) ?></div>
+        <div class="adm-flash err" role="alert"><span><?= e($mensaje) ?></span></div>
     <?php endif; ?>
 
-    <form method="post" action="/admin/login" class="space-y-4">
+    <form method="post" action="/admin/login">
         <?= csrf_field() ?>
-        <div>
-            <label class="block text-sm font-medium mb-1">Usuario</label>
-            <input type="text" name="username" required autofocus autocapitalize="off" autocorrect="off"
-                   class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <div class="adm-field">
+            <label for="username">Usuario</label>
+            <input id="username" class="adm-input" type="text" name="username" required autofocus
+                   autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false">
         </div>
-        <div>
-            <label class="block text-sm font-medium mb-1">Contraseña</label>
-            <input type="password" name="password" required
-                   class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-base focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <div class="adm-field">
+            <label for="password">Contraseña</label>
+            <div class="adm-pw">
+                <input id="password" class="adm-input" type="password" name="password" required autocomplete="current-password">
+                <button type="button" class="js-toggle-pw" data-target="password" aria-label="Mostrar contraseña" aria-pressed="false">
+                    <i class="fas fa-eye" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
-        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-semibold py-2.5 rounded-lg transition">
-            Entrar
-        </button>
+        <button type="submit" class="adm-btn pri">Entrar</button>
     </form>
 </div>

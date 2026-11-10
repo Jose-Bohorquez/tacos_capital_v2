@@ -40,6 +40,9 @@ $router->get('/producto/{slug}', [ProductController::class, 'show']);
 $router->get('/productos/detalle.php', [ProductController::class, 'redirectLegacy']);
 $router->get('/contacto', [ContactController::class, 'index']);
 $router->get('/sitemap.xml', [SitemapController::class, 'index']);
+$router->get('/tacos-de-billar-bogota', [LandingController::class, 'tacosBogota']);
+$router->get('/virolas-y-suelas-de-billar', [LandingController::class, 'virolasSuelas']);
+$router->get('/personalizacion-de-tacos-de-billar', [LandingController::class, 'personalizacion']);
 
 $router->get('/admin/login', [AdminAuthController::class, 'showLogin']);
 $router->post('/admin/login', [AdminAuthController::class, 'login']);
@@ -56,4 +59,5 @@ $router->post('/admin/productos/{id}/imagenes/{imagenId}/eliminar', [AdminProduc
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/principal', [AdminProductController::class, 'setImagenPrincipal']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/optimizar', [AdminProductController::class, 'optimizarImagen']);
 
+Visit::registrar(Request::method(), Request::path());
 $router->dispatch(Request::method(), Request::path());

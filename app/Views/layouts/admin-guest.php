@@ -2,12 +2,16 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#111827">
     <title><?= e($titulo ?? 'Admin') ?> - Tacos Capital</title>
     <link rel="stylesheet" href="/assets/css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/admin.css">
 </head>
-<body class="min-h-screen bg-gray-900 flex items-center justify-center px-4">
+<body class="adm-guest">
     <?= $content ?>
+    <script src="/assets/js/admin.js"></script>
 </body>
 </html>

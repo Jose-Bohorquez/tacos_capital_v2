@@ -1,27 +1,18 @@
-<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-    <h1 class="text-2xl sm:text-3xl font-bold mb-3">
-        <?= $categoriaActual ? e($categoriaActual['nombre']) : 'Catálogo de tacos de billar en Bogotá' ?>
-    </h1>
-    <p class="text-gray-600 max-w-2xl mb-6">
-        Tacos de billar profesionales y para principiantes, desarmables y de una pieza, además de
-        virolas, suelas y accesorios. Consulta precio y disponibilidad de cualquier producto por
-        WhatsApp.
-    </p>
+<?php if (!empty($breadcrumbs)) { require __DIR__ . '/../partials/jsonld-breadcrumb.php'; } ?>
+<section class="pc-wrap">
+    <header class="pc-head" data-reveal>
+        <h1 class="pc-title"><?= $categoriaActual ? e($categoriaActual['nombre']) : 'Catálogo de tacos de billar en Bogotá' ?></h1>
+        <p class="pc-lead">Tacos de billar profesionales y para principiantes, desarmables y de una pieza, además de virolas, suelas y accesorios. Consulta precio y disponibilidad de cualquier producto por WhatsApp.</p>
+    </header>
 
-    <form method="get" action="/productos" class="mb-8 flex flex-col sm:flex-row gap-3 max-w-2xl">
-        <div class="relative flex-1">
+    <form method="get" action="/productos" class="pc-filters" role="search" data-reveal data-reveal-delay="1">
+        <div class="pc-search">
             <label for="buscar-producto" class="sr-only">Buscar producto</label>
-            <input type="text" id="buscar-producto" name="buscar" value="<?= e($busqueda) ?>"
-                   placeholder="Buscar producto..."
-                   class="w-full border border-gray-300 rounded-lg px-4 py-2 pr-10 focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500">
-                <i class="fas fa-search" aria-hidden="true"></i>
-                <span class="sr-only">Buscar</span>
-            </button>
+            <input type="search" id="buscar-producto" name="buscar" value="<?= e($busqueda) ?>" placeholder="Buscar producto...">
+            <button type="submit"><i class="fas fa-search" aria-hidden="true"></i><span class="sr-only">Buscar</span></button>
         </div>
         <label for="filtro-categoria" class="sr-only">Filtrar por categoría</label>
-        <select name="categoria" id="filtro-categoria"
-                class="border border-gray-300 rounded-lg px-4 py-2 sm:w-56 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <select name="categoria" id="filtro-categoria">
             <option value="">Todas las categorías</option>
             <?php foreach ($categorias as $categoria): ?>
                 <option value="<?= e($categoria['slug']) ?>" <?= ($categoriaActual['slug'] ?? '') === $categoria['slug'] ? 'selected' : '' ?>>
@@ -29,21 +20,31 @@
                 </option>
             <?php endforeach; ?>
         </select>
-        <noscript><button type="submit" class="bg-blue-600 text-white rounded-lg px-4 py-2">Filtrar</button></noscript>
+        <noscript><button type="submit" class="pc-btn-ghost">Filtrar</button></noscript>
     </form>
 
-    <?php if ($categoriaActual || $busqueda !== ''): ?>
-        <p class="text-sm text-gray-500 mb-4">
-            <?= $totalProductos ?> producto<?= $totalProductos === 1 ? '' : 's' ?> encontrado<?= $totalProductos === 1 ? '' : 's' ?>
-            <a href="/productos" class="text-blue-600 hover:underline ml-2">Quitar filtros</a>
-        </p>
-    <?php endif; ?>
+    <p class="pc-meta" role="status">
+        <span><strong><?= (int) $totalProductos ?></strong> producto<?= $totalProductos === 1 ? '' : 's' ?><?= ($categoriaActual || $busqueda !== '') ? ' encontrado' . ($totalProductos === 1 ? '' : 's') : '' ?></span>
+        <?php if ($categoriaActual || $busqueda !== ''): ?>
+            <a href="/productos" class="pc-clear">Quitar filtros</a>
+        <?php endif; ?>
+    </p>
 
     <?php if (empty($productos)): ?>
-        <p class="text-gray-600">No se encontraron productos<?= $busqueda !== '' ? ' para "' . e($busqueda) . '"' : '' ?>.</p>
+        <div class="pc-empty" data-reveal>
+            <div class="pc-empty__icon"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></div>
+            <h2>No se encontraron productos<?= $busqueda !== '' ? ' para "' . e($busqueda) . '"' : '' ?></h2>
+            <p>Prueba con otra búsqueda o pregúntanos por WhatsApp.</p>
+            <div class="pc-empty__actions">
+                <a href="/productos" class="pc-btn-ghost">Limpiar filtros</a>
+                <a href="<?= e(whatsapp_link('Hola, busco en el catálogo' . ($busqueda !== '' ? ': ' . $busqueda : '') . ' y no lo encontré.')) ?>" target="_blank" rel="noopener" class="btn-wa btn-wa--sm pc-btn-wa">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i> Preguntar por WhatsApp
+                </a>
+            </div>
+        </div>
     <?php else: ?>
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
-            <?php foreach ($productos as $producto): ?>
+        <div class="pc-grid">
+            <?php foreach ($productos as $indiceCard => $producto): ?>
                 <?php include __DIR__ . '/_card.php'; ?>
             <?php endforeach; ?>
         </div>
@@ -58,21 +59,19 @@
                     $parametrosPagina['categoria'] = $categoriaActual['slug'];
                 }
             ?>
-            <nav class="mt-8 flex items-center justify-center gap-2" aria-label="Paginación de resultados">
+            <nav class="pc-pager" aria-label="Paginación de resultados">
                 <?php if ($pagina > 1): ?>
-                    <a href="/productos?<?= e(http_build_query($parametrosPagina + ['page' => $pagina - 1])) ?>"
-                       class="px-4 py-2 rounded-lg border border-gray-300 text-sm hover:bg-gray-100">
+                    <a href="/productos?<?= e(http_build_query($parametrosPagina + ['page' => $pagina - 1])) ?>" class="pc-pager__btn" rel="prev" aria-label="Página anterior">
                         <i class="fas fa-chevron-left" aria-hidden="true"></i>
-                        <span class="sr-only">Página anterior</span>
+                        <span class="pc-pager__label">Anterior</span>
                     </a>
                 <?php endif; ?>
 
-                <span class="px-4 py-2 text-sm text-gray-600">Página <?= $pagina ?> de <?= $totalPaginas ?></span>
+                <span class="pc-pager__info">Página <?= $pagina ?> de <?= $totalPaginas ?></span>
 
                 <?php if ($pagina < $totalPaginas): ?>
-                    <a href="/productos?<?= e(http_build_query($parametrosPagina + ['page' => $pagina + 1])) ?>"
-                       class="px-4 py-2 rounded-lg border border-gray-300 text-sm hover:bg-gray-100">
-                        <span class="sr-only">Página siguiente</span>
+                    <a href="/productos?<?= e(http_build_query($parametrosPagina + ['page' => $pagina + 1])) ?>" class="pc-pager__btn" rel="next" aria-label="Página siguiente">
+                        <span class="pc-pager__label">Siguiente</span>
                         <i class="fas fa-chevron-right" aria-hidden="true"></i>
                     </a>
                 <?php endif; ?>

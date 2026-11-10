@@ -1,34 +1,25 @@
+// Escapa el nombre antes de meterlo en el HTML de SweetAlert (evita XSS por nombre de producto).
+const esc = (t) => t.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
 document.querySelectorAll('.js-confirm-delete-producto').forEach((form) => {
     form.addEventListener('submit', (evento) => {
         evento.preventDefault();
-        const nombre = form.dataset.nombre || 'este producto';
+        const nombre = esc(form.dataset.nombre || 'este producto');
 
         Swal.fire({
             title: '¿Eliminar producto?',
-            html: `Vas a eliminar <strong>"${nombre}"</strong> junto con todas sus imágenes.`,
+            html: `<strong>${nombre}</strong> se eliminará junto con todas sus imágenes.<br>Esta acción no se puede deshacer.`,
             icon: 'warning',
             showCancelButton: true,
-            confirmButtonText: 'Sí, continuar',
+            focusCancel: true,
+            reverseButtons: true,
+            confirmButtonText: 'Sí, eliminar',
             cancelButtonText: 'Cancelar',
-            confirmButtonColor: '#dc2626',
-        }).then((primeraConfirmacion) => {
-            if (!primeraConfirmacion.isConfirmed) {
-                return;
+            confirmButtonColor: '#b91c1c',
+        }).then((r) => {
+            if (r.isConfirmed) {
+                form.submit();
             }
-
-            Swal.fire({
-                title: 'Confirma de nuevo',
-                html: `Esta acción <strong>no se puede deshacer</strong>. ¿Eliminar definitivamente "${nombre}"?`,
-                icon: 'error',
-                showCancelButton: true,
-                confirmButtonText: 'Sí, eliminar definitivamente',
-                cancelButtonText: 'Cancelar',
-                confirmButtonColor: '#dc2626',
-            }).then((segundaConfirmacion) => {
-                if (segundaConfirmacion.isConfirmed) {
-                    form.submit();
-                }
-            });
         });
     });
 });
@@ -41,9 +32,11 @@ document.querySelectorAll('.js-confirm-delete-imagen').forEach((form) => {
             title: '¿Eliminar esta imagen?',
             icon: 'warning',
             showCancelButton: true,
+            focusCancel: true,
+            reverseButtons: true,
             confirmButtonText: 'Sí, eliminar',
             cancelButtonText: 'Cancelar',
-            confirmButtonColor: '#dc2626',
+            confirmButtonColor: '#b91c1c',
         }).then((resultado) => {
             if (resultado.isConfirmed) {
                 form.submit();

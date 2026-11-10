@@ -1,25 +1,51 @@
-<h1 class="text-xl sm:text-2xl font-bold mb-6">Panel de administración</h1>
+<h1 class="adm-h1">Panel de administración</h1>
+<p class="adm-sub">Resumen del catálogo</p>
 
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
-    <div class="bg-white rounded-xl shadow-sm p-5 sm:p-6">
-        <p class="text-gray-500 text-sm mb-1">Productos totales</p>
-        <p class="text-2xl sm:text-3xl font-bold"><?= (int) $totalProductos ?></p>
+<div class="adm-cards">
+    <a class="adm-card" href="/admin/productos">
+        <div><span class="lbl">Productos totales</span><span class="num" style="display:block"><?= (int) $totalProductos ?></span></div>
+        <i class="fas fa-box ico" aria-hidden="true"></i>
+    </a>
+    <div class="adm-card">
+        <div><span class="lbl">Destacados</span><span class="num" style="display:block"><?= (int) $totalDestacados ?></span></div>
+        <i class="fas fa-star ico" style="color:#d97706" aria-hidden="true"></i>
     </div>
-    <div class="bg-white rounded-xl shadow-sm p-5 sm:p-6">
-        <p class="text-gray-500 text-sm mb-1"><i class="fas fa-star text-yellow-500 mr-1" aria-hidden="true"></i>Destacados</p>
-        <p class="text-2xl sm:text-3xl font-bold"><?= (int) $totalDestacados ?></p>
-    </div>
-    <div class="bg-white rounded-xl shadow-sm p-5 sm:p-6">
-        <p class="text-gray-500 text-sm mb-1">Sin imágenes</p>
-        <p class="text-2xl sm:text-3xl font-bold <?= $sinImagenes > 0 ? 'text-red-500' : '' ?>"><?= (int) $sinImagenes ?></p>
+    <div class="adm-card <?= $sinImagenes > 0 ? 'warn' : '' ?>">
+        <div>
+            <span class="lbl">Sin imágenes</span>
+            <span class="num" style="display:block"><?= (int) $sinImagenes ?></span>
+            <?php if ($sinImagenes > 0): ?><small>Conviene agregarles foto</small><?php endif; ?>
+        </div>
+        <i class="fas fa-image ico" aria-hidden="true"></i>
     </div>
 </div>
 
-<div class="mt-8 flex flex-col sm:flex-row gap-3">
-    <a href="/admin/productos" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 rounded-lg text-center">
-        Ver productos
-    </a>
-    <a href="/admin/productos/nuevo" class="bg-white border border-gray-300 hover:bg-gray-50 font-semibold px-5 py-2.5 rounded-lg text-center">
-        + Agregar producto
-    </a>
+<h2 class="adm-h2">Visitas al sitio</h2>
+<?php if ($visitas === null): ?>
+    <p class="adm-sub">El contador aún no está activo (falta crear la tabla de visitas).</p>
+<?php else: $max = max(1, ...array_column($visitas['dias'], 'n')); ?>
+<div class="adm-cards">
+    <div class="adm-card"><div><span class="lbl">Hoy</span><span class="num" style="display:block"><?= (int) $visitas['hoy'] ?></span><small><?= (int) $visitas['unicosHoy'] ?> visitantes</small></div><i class="fas fa-eye ico" aria-hidden="true"></i></div>
+    <div class="adm-card"><div><span class="lbl">Últimos 7 días</span><span class="num" style="display:block"><?= (int) $visitas['sem'] ?></span></div><i class="fas fa-calendar-week ico" aria-hidden="true"></i></div>
+    <div class="adm-card"><div><span class="lbl">Últimos 30 días</span><span class="num" style="display:block"><?= (int) $visitas['mes'] ?></span><small>Total: <?= (int) $visitas['total'] ?></small></div><i class="fas fa-chart-line ico" aria-hidden="true"></i></div>
+</div>
+<div class="adm-bars" role="img" aria-label="Visitas de los últimos 7 días">
+    <?php foreach ($visitas['dias'] as $dia): ?>
+        <div class="adm-bar"><span class="adm-bar-n"><?= (int) $dia['n'] ?></span><span class="adm-bar-fill" style="height:<?= max(4, (int) round($dia['n'] / $max * 100)) ?>%"></span><span class="adm-bar-d"><?= e(substr($dia['fecha'], 8, 2) . '/' . substr($dia['fecha'], 5, 2)) ?></span></div>
+    <?php endforeach; ?>
+</div>
+<?php if (!empty($visitas['top'])): ?>
+<h3 class="adm-h2" style="font-size:1rem">Lo más visto (30 días)</h3>
+<ul class="adm-top">
+    <?php foreach ($visitas['top'] as $t): ?>
+        <li><span><?= e($t['nombre'] ?? $t['ruta']) ?></span><strong><?= (int) $t['c'] ?></strong></li>
+    <?php endforeach; ?>
+</ul>
+<?php endif; endif; ?>
+
+<h2 class="adm-h2">Accesos rápidos</h2>
+<div class="adm-actions">
+    <a href="/admin/productos/nuevo" class="adm-btn pri"><i class="fas fa-plus" aria-hidden="true"></i> Nuevo producto</a>
+    <a href="/admin/productos" class="adm-btn"><i class="fas fa-box" aria-hidden="true"></i> Ver productos</a>
+    <a href="/" target="_blank" rel="noopener" class="adm-btn"><i class="fas fa-store" aria-hidden="true"></i> Ver tienda</a>
 </div>

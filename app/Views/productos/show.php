@@ -1,95 +1,100 @@
 <?php /** @var array $producto */ ?>
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": <?= json_encode($titulo, JSON_UNESCAPED_UNICODE) ?>,
-    "description": <?= json_encode($descripcion, JSON_UNESCAPED_UNICODE) ?>,
-    <?php if (!empty($producto['imagenes'])): ?>
-    "image": <?= json_encode(array_map(
-        fn($img) => Env::get('APP_URL') . '/' . $img['url'],
-        $producto['imagenes']
-    ), JSON_UNESCAPED_UNICODE) ?>,
-    <?php endif; ?>
-    "offers": {
-        "@type": "Offer",
-        "url": <?= json_encode(Env::get('APP_URL') . '/producto/' . $producto['slug']) ?>,
-        "priceCurrency": "COP",
-        <?php if (!empty($producto['precio'])): ?>
-        "price": "<?= (float) $producto['precio'] ?>",
-        <?php endif; ?>
-        "availability": "https://schema.org/InStock"
-    }
-}
-</script>
-<section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-24 sm:pb-10">
-    <nav class="text-sm text-gray-500 mb-6">
-        <a href="/" class="hover:text-blue-600">Inicio</a> /
-        <a href="/productos" class="hover:text-blue-600">Catálogo</a> /
-        <span class="text-gray-800"><?= e($titulo) ?></span>
+<?php require __DIR__ . '/../partials/jsonld-product.php'; require __DIR__ . '/../partials/jsonld-breadcrumb.php'; ?>
+<?php
+$tienePrecio = !empty($producto['precio']);
+$urlProducto = $canonical ?? (Env::get('APP_URL') . '/producto/' . $producto['slug']);
+$precioTxt = $tienePrecio ? ' ($' . number_format((float) $producto['precio'], 0, ',', '.') . ')' : '';
+$waProducto = whatsapp_link('Hola, quiero información sobre: ' . $titulo . $precioTxt . ' ' . $urlProducto);
+$waCompartir = 'https://wa.me/?text=' . rawurlencode('Mira este taco de billar en Tacos Capital: ' . $titulo . ' ' . $urlProducto);
+?>
+<section class="pc-wrap pc-wrap--ficha ficha">
+    <nav aria-label="Ruta de navegación" class="pc-crumbs">
+        <ol>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/productos">Catálogo</a></li>
+            <li aria-current="page"><?= e($titulo) ?></li>
+        </ol>
     </nav>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-        <div>
+    <div class="pc-ficha">
+        <div data-reveal>
             <?php if (!empty($producto['imagenes'])): ?>
-                <div id="galeria" class="relative aspect-square bg-gray-100 rounded-xl overflow-hidden mb-3">
+                <?php $totalImg = count($producto['imagenes']); ?>
+                <div id="galeria" class="pc-gal" role="group" aria-roledescription="carrusel" aria-label="Fotos del producto">
                     <?php foreach ($producto['imagenes'] as $indice => $img): ?>
-                        <img src="/<?= e($img['url']) ?>" alt="<?= e($titulo) ?> - taco de billar en Bogotá"
-                             data-galeria-imagen data-indice="<?= $indice ?>"
-                             class="absolute inset-0 w-full h-full object-cover transition-opacity duration-200 <?= $indice === 0 ? 'opacity-100' : 'opacity-0 pointer-events-none' ?>">
+                        <img src="/<?= e($img['url']) ?>" alt="<?= e($titulo) ?> - taco de billar en Bogotá" width="800" height="800" <?= $indice === 0 ? 'fetchpriority="high"' : 'loading="lazy"' ?> decoding="async"
+                             data-galeria-imagen data-indice="<?= $indice ?>" class="<?= $indice === 0 ? 'is-active' : '' ?>">
                     <?php endforeach; ?>
 
-                    <?php if (count($producto['imagenes']) > 1): ?>
-                        <button type="button" data-galeria-prev aria-label="Foto anterior"
-                                class="absolute left-2 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/80 hover:bg-white flex items-center justify-center shadow">
+                    <?php if ($totalImg > 1): ?>
+                        <button type="button" data-galeria-prev aria-label="Foto anterior" class="pc-gal__nav pc-gal__nav--prev">
                             <i class="fas fa-chevron-left" aria-hidden="true"></i>
                         </button>
-                        <button type="button" data-galeria-next aria-label="Foto siguiente"
-                                class="absolute right-2 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/80 hover:bg-white flex items-center justify-center shadow">
+                        <button type="button" data-galeria-next aria-label="Foto siguiente" class="pc-gal__nav pc-gal__nav--next">
                             <i class="fas fa-chevron-right" aria-hidden="true"></i>
                         </button>
+                        <span class="pc-gal__count" aria-live="polite"><span data-galeria-actual>1</span>/<?= $totalImg ?></span>
                     <?php endif; ?>
                 </div>
 
-                <?php if (count($producto['imagenes']) > 1): ?>
-                <div class="grid grid-cols-4 gap-2">
+                <?php if ($totalImg > 1): ?>
+                <div class="pc-thumbs">
                     <?php foreach ($producto['imagenes'] as $indice => $img): ?>
-                        <button type="button" data-galeria-thumb data-indice="<?= $indice ?>"
-                                class="aspect-square bg-gray-100 rounded-lg overflow-hidden border-2 <?= $indice === 0 ? 'border-blue-500' : 'border-transparent' ?> hover:border-blue-500">
-                            <img src="/<?= e($img['url_thumb'] ?? $img['url']) ?>" alt="" class="w-full h-full object-cover">
+                        <button type="button" data-galeria-thumb data-indice="<?= $indice ?>" aria-label="Ver foto <?= $indice + 1 ?> de <?= $totalImg ?>"
+                                class="pc-thumb<?= $indice === 0 ? ' is-active' : '' ?>">
+                            <img src="/<?= e($img['url_thumb'] ?? $img['url']) ?>" alt="" width="200" height="200" loading="lazy">
                         </button>
                     <?php endforeach; ?>
                 </div>
                 <?php endif; ?>
             <?php else: ?>
-                <div class="aspect-square bg-gray-100 rounded-xl flex items-center justify-center text-gray-400">
-                    <i class="fas fa-image text-5xl" aria-hidden="true"></i>
-                </div>
+                <div class="pc-gal pc-gal--empty"><i class="fas fa-image" aria-hidden="true"></i></div>
             <?php endif; ?>
         </div>
 
-        <div>
-            <h1 class="text-2xl sm:text-3xl font-bold mb-3"><?= e($titulo) ?></h1>
-            <?php if (!empty($producto['precio'])): ?>
-                <p class="text-2xl font-bold text-blue-600 mb-6">
-                    $<?= number_format((float) $producto['precio'], 0, ',', '.') ?>
-                </p>
-            <?php endif; ?>
-            <p class="text-gray-700 mb-8 whitespace-pre-line"><?= e($producto['descripcion']) ?></p>
+        <div class="pc-info" data-reveal data-reveal-delay="1">
+            <h1 class="pc-h1"><?= e($titulo) ?></h1>
+            <div class="pc-buy">
+                <?php if ($tienePrecio): ?>
+                    <p class="pc-price">$<?= number_format((float) $producto['precio'], 0, ',', '.') ?></p>
+                <?php else: ?>
+                    <p class="pc-price pc-price--ask">Consulta precio por WhatsApp</p>
+                <?php endif; ?>
+                <a href="<?= e($waProducto) ?>" target="_blank" rel="noopener" class="btn-wa wa-inline pc-btn-wa">
+                    <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i> Preguntar por este producto
+                </a>
+            </div>
+            <p class="pc-desc"><?= e($producto['descripcion']) ?></p>
 
-            <a href="<?= e(whatsapp_link('Hola, estoy interesado en: ' . $titulo)) ?>"
-               target="_blank" rel="noopener"
-               class="hidden sm:inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white font-semibold px-6 py-3 rounded-lg justify-center transition">
-                <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i> Consultar por WhatsApp
+            <div class="pc-pay">
+                <h2><i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Formas de pago</h2>
+                <ul class="pay-methods" aria-label="Métodos de pago disponibles">
+                    <li class="pay-chip pay-chip--addi"><img src="/assets/img/addi.svg" alt="Addi" width="52" height="20" class="pay-addi-img"> Paga en cuotas</li>
+                    <li class="pay-chip"><i class="fas fa-calendar-check" aria-hidden="true"></i> Abonos</li>
+                    <li class="pay-chip"><i class="fas fa-link" aria-hidden="true"></i> Link de pago</li>
+                </ul>
+            </div>
+
+            <a href="<?= e($waCompartir) ?>" target="_blank" rel="noopener" class="pc-share">
+                <i class="fas fa-share-nodes" aria-hidden="true"></i> Compartir por WhatsApp
             </a>
         </div>
     </div>
+
+<?php if (!empty($relacionados)): ?>
+    <section class="pc-rel" aria-labelledby="relacionados-titulo" data-reveal>
+        <h2 id="relacionados-titulo">Productos relacionados</h2>
+        <div class="pc-rail">
+            <?php foreach ($relacionados as $producto): ?>
+                <?php include __DIR__ . '/_card.php'; ?>
+            <?php endforeach; ?>
+        </div>
+    </section>
+<?php endif; ?>
 </section>
 
-<div class="sm:hidden fixed bottom-0 inset-x-0 bg-white border-t p-3 z-40">
-    <a href="<?= e(whatsapp_link('Hola, estoy interesado en: ' . $titulo)) ?>"
-       target="_blank" rel="noopener"
-       class="flex items-center justify-center gap-2 bg-green-600 text-white font-semibold py-3 rounded-lg">
-        <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i> Consultar por WhatsApp
+<div class="wa-bar">
+    <a href="<?= e($waProducto) ?>" target="_blank" rel="noopener" class="btn-wa w-full">
+        <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i> Preguntar por este producto
     </a>
 </div>

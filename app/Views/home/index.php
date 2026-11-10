@@ -1,134 +1,148 @@
-<style>
-    /* Overlay del hero: bug real encontrado 2026-09-28 — bg-black/50 (plano) no daba contraste
-       suficiente en mobile. Se probó oscurecer más el overlay (hasta 72% negro), pero el
-       gráfico decorativo tiene blancos/colores muy brillantes (la cinta "TACOS CAPITAL") que
-       siguen visibles detrás del texto incluso así — ningún nivel razonable de opacidad lo
-       tapa limpiamente. Solución real: en mobile, donde el texto ocupa todo el ancho y el
-       recorte de object-cover cambia el encuadre, se OCULTA la imagen decorativa y se usa un
-       fondo sólido (mismo navy del header/footer, bg-gray-900) — en desktop la imagen se ve
-       normal, con degradado hacia la izquierda donde vive el texto. No se usan utilidades de
-       degradado de Tailwind (bg-gradient-to-r, etc.) porque app.css es un build estático y
-       purgado — esas clases no estaban en uso, no tienen CSS generado. */
-    .hero-scrim {
-        background: linear-gradient(90deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.82) 42%, rgba(0,0,0,.5) 68%, rgba(0,0,0,.25) 100%);
-    }
-    @media (max-width: 639px) {
-        .hero-scrim { background: #111827; } /* mismo tono que bg-gray-900 */
-        .hero-bg-img { display: none; }
-    }
-</style>
-<section class="relative h-[70vh] min-h-[420px] flex items-center">
-    <div class="absolute inset-0 hero-scrim z-10"></div>
+<section class="hero">
     <img src="/assets/img/banner_tacos_capital.png" alt="Tacos de billar profesionales"
-         class="hero-bg-img absolute inset-0 w-full h-full object-cover">
-    <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-white mb-4 max-w-2xl leading-tight">
-            Tacos de billar en Bogotá para todos los niveles
-        </h1>
-        <p class="text-lg text-gray-200 mb-8 max-w-xl">
+         width="1920" height="1080" fetchpriority="high" class="hero-bg-img" data-parallax>
+    <div class="hero-scrim"></div>
+    <div class="tc-container hero-inner">
+        <span class="tc-eyebrow hero-in" style="--i:0">Bogotá · Venta, reparación y personalización</span>
+        <h1 class="hero-in" style="--i:1">Tacos de billar en Bogotá para todos los niveles</h1>
+        <p class="hero-lead hero-in" style="--i:2">
             Venta de tacos profesionales y para principiantes, reparación, cambio de virolas y
             suelas, y personalización. Envíos a toda Colombia.
         </p>
-        <div class="flex flex-col sm:flex-row gap-4">
-            <a href="/productos" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3 rounded-lg text-center transition">
-                Ver catálogo
-            </a>
-            <a href="<?= e(whatsapp_link()) ?>" target="_blank" rel="noopener"
-               class="bg-white hover:bg-gray-100 text-gray-900 font-semibold px-6 py-3 rounded-lg text-center transition">
-                Hablar por WhatsApp
+        <div class="btn-row hero-in" style="--i:3">
+            <a href="/productos" class="btn btn--primary">Ver catálogo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="<?= e(whatsapp_link()) ?>" target="_blank" rel="noopener" class="btn btn--light">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i> Hablar por WhatsApp
             </a>
         </div>
+        <ul class="hero-points hero-in" style="--i:4">
+            <li><i class="fas fa-truck" aria-hidden="true"></i> Envíos a toda Colombia</li>
+            <li><i class="fas fa-calendar-check" aria-hidden="true"></i> Abonos, link de pago y Addi</li>
+            <li><i class="fas fa-tools" aria-hidden="true"></i> Reparación y personalización</li>
+        </ul>
     </div>
 </section>
 
-<section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 text-center">
-        <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition duration-300 p-6">
-            <i class="fas fa-medal text-3xl text-blue-600 mb-3" aria-hidden="true"></i>
-            <h3 class="font-semibold text-lg mb-2">Calidad premium</h3>
-            <p class="text-gray-600 text-sm">Los mejores materiales para durabilidad y rendimiento.</p>
+<section class="tc-section tc-section--white">
+    <div class="tc-container">
+        <div class="tc-head">
+            <div>
+                <span class="tc-eyebrow">Catálogo</span>
+                <h2 class="tc-title">Productos destacados</h2>
+                <p class="tc-sub">Una selección para empezar a mirar. Escríbenos si buscas algo en particular.</p>
+            </div>
+            <a href="/productos" class="tc-link">Ver todos <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
-        <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition duration-300 p-6">
-            <i class="fas fa-tools text-3xl text-blue-600 mb-3" aria-hidden="true"></i>
-            <h3 class="font-semibold text-lg mb-2">Servicio técnico</h3>
-            <p class="text-gray-600 text-sm">Reparación y mantenimiento profesional.</p>
-        </div>
-        <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition duration-300 p-6">
-            <i class="fas fa-paint-brush text-3xl text-blue-600 mb-3" aria-hidden="true"></i>
-            <h3 class="font-semibold text-lg mb-2">Personalización</h3>
-            <p class="text-gray-600 text-sm">Tacos a medida según tu estilo de juego.</p>
-        </div>
-        <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition duration-300 p-6">
-            <i class="fas fa-hand-holding-dollar text-3xl text-blue-600 mb-3" aria-hidden="true"></i>
-            <h3 class="font-semibold text-lg mb-2">Facilidades de pago</h3>
-            <p class="text-gray-600 text-sm">Servicio de abonos y pago con link de pago.</p>
-        </div>
-    </div>
-</section>
-
-<section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between mb-8">
-            <h2 class="text-2xl sm:text-3xl font-bold">Productos destacados</h2>
-            <a href="/productos" class="text-blue-600 hover:text-blue-700 font-medium text-sm">Ver todos →</a>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
-            <?php foreach ($productosDestacados as $producto): ?>
-                <?php include __DIR__ . '/../productos/_card.php'; ?>
+        <div class="tc-products">
+            <?php foreach ($productosDestacados as $i => $producto): ?>
+                <div data-reveal data-reveal-delay="<?= (int) ($i % 4) ?>">
+                    <?php include __DIR__ . '/../productos/_card.php'; ?>
+                </div>
             <?php endforeach; ?>
         </div>
     </div>
 </section>
 
-<section class="py-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-10">
-        <div>
-            <h2 class="text-xl sm:text-2xl font-bold mb-4">Venta de tacos de billar en Bogotá</h2>
-            <p class="text-gray-600 mb-4">
-                En Tacos Capital vendemos <a href="/productos" class="text-blue-600 hover:underline">tacos de billar profesionales y para principiantes</a>,
+<section class="tc-section tc-section--alt">
+    <div class="tc-container">
+        <div class="tc-head">
+            <div>
+                <span class="tc-eyebrow">Por qué Tacos Capital</span>
+                <h2 class="tc-title">Todo para tu taco en un solo lugar</h2>
+            </div>
+        </div>
+        <div class="tc-features">
+            <div class="tc-card tc-feature tc-lift" data-reveal data-reveal-delay="0">
+                <span class="tc-ico"><i class="fas fa-medal" aria-hidden="true"></i></span>
+                <h3 class="tc-h3">Calidad premium</h3>
+                <p>Los mejores materiales para durabilidad y rendimiento.</p>
+            </div>
+            <div class="tc-card tc-feature tc-lift" data-reveal data-reveal-delay="1">
+                <span class="tc-ico"><i class="fas fa-tools" aria-hidden="true"></i></span>
+                <h3 class="tc-h3">Servicio técnico</h3>
+                <p>Reparación y mantenimiento profesional.</p>
+            </div>
+            <div class="tc-card tc-feature tc-lift" data-reveal data-reveal-delay="2">
+                <span class="tc-ico"><i class="fas fa-paint-brush" aria-hidden="true"></i></span>
+                <h3 class="tc-h3">Personalización</h3>
+                <p>Tacos a medida según tu estilo de juego.</p>
+            </div>
+            <div class="tc-card tc-feature tc-lift" data-reveal data-reveal-delay="3">
+                <span class="tc-ico"><i class="fas fa-hand-holding-dollar" aria-hidden="true"></i></span>
+                <h3 class="tc-h3">Facilidades de pago</h3>
+                <p>Abonos, link de pago y <strong>Addi</strong> (compra ahora, paga en cuotas).</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="tc-section tc-section--white">
+    <div class="tc-container">
+        <div class="tc-pay" data-reveal>
+            <div>
+                <h2 class="tc-title" style="font-size:var(--fs-h3)">
+                    <i class="fas fa-hand-holding-dollar" style="color:var(--c-brand);margin-right:.5rem" aria-hidden="true"></i>Formas de pago flexibles
+                </h2>
+                <p style="margin-top:.5rem">
+                    Manejamos <strong>servicio de abonos</strong> (compra tu taco por cuotas),
+                    <strong>pago con link de pago</strong> y ahora también <strong>Addi</strong>.
+                    Escríbenos por WhatsApp y te contamos cómo funciona para el producto que te interesa.
+                </p>
+                <ul class="pay-methods" aria-label="Métodos de pago disponibles">
+                    <li class="pay-chip pay-chip--addi"><img src="/assets/img/addi.svg" alt="Addi" width="52" height="20" class="pay-addi-img"> Paga en cuotas</li>
+                    <li class="pay-chip"><i class="fas fa-calendar-check" aria-hidden="true"></i> Abonos</li>
+                    <li class="pay-chip"><i class="fas fa-link" aria-hidden="true"></i> Link de pago</li>
+                </ul>
+            </div>
+            <a href="<?= e(whatsapp_link('Hola, quiero información sobre formas de pago (abonos / link de pago / Addi).')) ?>"
+               target="_blank" rel="noopener" class="btn btn--wa">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i> Consultar formas de pago
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="tc-section tc-section--alt">
+    <div class="tc-container tc-split tc-text">
+        <div data-reveal>
+            <h2 class="tc-title" style="font-size:var(--fs-h3);margin-bottom:1rem">Venta de tacos de billar en Bogotá</h2>
+            <p>
+                En Tacos Capital vendemos <a href="/productos">tacos de billar profesionales y para principiantes</a>,
                 con distintos materiales, punteras y pesos para adaptarse a tu estilo de juego. Hacemos
                 envíos a Bogotá y a toda Colombia.
             </p>
-            <p class="text-gray-600">
-                También manejamos <a href="/productos" class="text-blue-600 hover:underline">virolas, suelas y accesorios</a> de
+            <p>
+                También manejamos <a href="/productos">virolas, suelas y accesorios</a> de
                 repuesto para mantener tu taco en las mejores condiciones.
             </p>
         </div>
-        <div>
-            <h2 class="text-xl sm:text-2xl font-bold mb-4">Reparación y personalización de tacos</h2>
-            <p class="text-gray-600 mb-4">
+        <div data-reveal data-reveal-delay="1">
+            <h2 class="tc-title" style="font-size:var(--fs-h3);margin-bottom:1rem">Reparación y personalización de tacos</h2>
+            <p>
                 Ofrecemos <strong>reparación de tacos de billar en Bogotá</strong>: cambio de virolas,
                 cambio de suelas y ajuste de rosca. También personalizamos tacos a medida según el
                 estilo de juego de cada jugador.
             </p>
-            <p class="text-gray-600">
+            <p>
                 ¿Tienes un taco que necesita mantenimiento o quieres uno personalizado?
                 <a href="<?= e(whatsapp_link('Hola, quiero información sobre reparación/personalización de un taco.')) ?>"
-                   target="_blank" rel="noopener" class="text-blue-600 hover:underline">Escríbenos por WhatsApp</a>
-                o visita nuestra <a href="/contacto" class="text-blue-600 hover:underline">página de contacto</a>.
+                   target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+                o visita nuestra <a href="/contacto">página de contacto</a>.
             </p>
         </div>
     </div>
 </section>
 
-<section class="pb-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-blue-50 border border-blue-100 rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-6">
-            <div class="flex-1">
-                <h2 class="text-xl font-bold mb-2">
-                    <i class="fas fa-hand-holding-dollar text-blue-600 mr-2" aria-hidden="true"></i>Formas de pago flexibles
-                </h2>
-                <p class="text-gray-700">
-                    Manejamos <strong>servicio de abonos</strong> (compra tu taco por cuotas) y
-                    aceptamos <strong>pago con link de pago</strong>. Escríbenos por WhatsApp y te
-                    contamos cómo funciona para el producto que te interesa.
-                </p>
-            </div>
-            <a href="<?= e(whatsapp_link('Hola, quiero información sobre formas de pago (abonos / link de pago).')) ?>"
-               target="_blank" rel="noopener"
-               class="bg-green-600 hover:bg-green-500 text-white font-semibold px-6 py-3 rounded-lg text-center transition whitespace-nowrap">
-                <i class="fab fa-whatsapp" aria-hidden="true"></i> Consultar formas de pago
+<section class="tc-section tc-section--dark tc-cta-band">
+    <div class="tc-container" data-reveal>
+        <span class="tc-eyebrow">Tacos Capital · Bogotá</span>
+        <h2 class="tc-title">¿Buscas tu próximo taco?</h2>
+        <p class="tc-sub">Cuéntanos tu nivel y tu tipo de juego y te orientamos por WhatsApp, o pasa por el local.</p>
+        <div class="btn-row">
+            <a href="<?= e(whatsapp_link()) ?>" target="_blank" rel="noopener" class="btn btn--wa">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp
             </a>
+            <a href="/contacto" class="btn btn--ghost"><i class="fas fa-route" aria-hidden="true"></i> Cómo llegar</a>
         </div>
     </div>
 </section>

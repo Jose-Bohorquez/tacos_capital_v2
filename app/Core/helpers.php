@@ -48,3 +48,32 @@ function app_log(string $message): void
     $line = '[' . date('Y-m-d H:i:s') . '] ' . $message . PHP_EOL;
     error_log($line, 3, __DIR__ . '/../../storage/logs/app.log');
 }
+
+/** URL absoluta del sitio (APP_URL sin barra final) + ruta. */
+function abs_url(string $path = ''): string
+{
+    return rtrim((string) Env::get('APP_URL', 'https://tacoscapital.online'), '/') . $path;
+}
+
+/** Recorta a $max caracteres en límite de palabra, sin ellipsis (para <title>/meta description). */
+function seo_trunc(string $texto, int $max): string
+{
+    $texto = trim(preg_replace('/\s+/u', ' ', strip_tags($texto)));
+    if (mb_strlen($texto) <= $max) {
+        return $texto;
+    }
+    $corte = mb_substr($texto, 0, $max + 1);
+    $pos = mb_strrpos($corte, ' ');
+    $corte = $pos !== false && $pos > $max / 2 ? mb_substr($corte, 0, $pos) : mb_substr($corte, 0, $max);
+    return rtrim($corte, " ,;:.-–—");
+}
+
+/** Devuelve <script type="application/ld+json"> con JSON seguro (escapa < > & ' " para no romper el HTML). */
+function ld_json(array $datos): string
+{
+    $json = json_encode(
+        $datos,
+        JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_THROW_ON_ERROR
+    );
+    return '<script type="application/ld+json">' . $json . '</script>';
+}

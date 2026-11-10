@@ -12,9 +12,9 @@ final class HomeController extends Controller
         }
 
         $this->render('home/index', [
-            'titulo' => 'Tacos de Billar en Bogotá — Venta y Reparación',
-            'descripcion' => 'Tacos de billar profesionales y para principiantes en Bogotá. Reparación, cambio de virolas y suelas, y personalización. Envíos a toda Colombia.',
-            'canonical' => Env::get('APP_URL') . '/',
+            'titulo' => 'Tacos de Billar en Bogotá y Colombia',
+            'descripcion' => 'Tacos de billar profesionales y para principiantes en Bogotá. Reparación, cambio de virolas y suelas, y personalización de tacos. Envíos a toda Colombia.',
+            'canonical' => abs_url('/'),
             'productosDestacados' => $productos,
         ]);
     }
