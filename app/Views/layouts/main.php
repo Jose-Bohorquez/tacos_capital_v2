@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <script src="/assets/js/public-fx-boot.js"></script>
+    <script src="<?= e(asset('/assets/js/public-fx-boot.js')) ?>"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title><?= e($titulo ?? 'Tacos Capital') ?> - Tacos Capital</title>
@@ -25,9 +25,9 @@
 
     <link rel="icon" href="/assets/img/favicon.ico">
     <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-    <link rel="stylesheet" href="/assets/css/app.css">
-    <link rel="stylesheet" href="/assets/css/public.css">
-    <link rel="stylesheet" href="/assets/css/productos.css">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/app.css')) ?>">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/public.css')) ?>">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/productos.css')) ?>">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <?php require __DIR__ . '/../partials/jsonld-localbusiness.php'; ?>
@@ -124,9 +124,9 @@ $mapsUrl = 'https://www.google.com/maps/search/?api=1&amp;query=Tacos+Capital+Cr
 </a>
 <?php endif; ?>
 
-<script src="/assets/js/menu.js"></script>
-<script src="/assets/js/galeria.js"></script>
-<script src="/assets/js/catalogo.js"></script>
-<script src="/assets/js/public-fx.js" defer></script>
+<script src="<?= e(asset('/assets/js/menu.js')) ?>"></script>
+<script src="<?= e(asset('/assets/js/galeria.js')) ?>"></script>
+<script src="<?= e(asset('/assets/js/catalogo.js')) ?>"></script>
+<script src="<?= e(asset('/assets/js/public-fx.js')) ?>" defer></script>
 </body>
 </html>

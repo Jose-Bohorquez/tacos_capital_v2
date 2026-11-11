@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/assets/css/admin-productos.css">
+<link rel="stylesheet" href="<?= e(asset('/assets/css/admin-productos.css')) ?>">
 <?php
 $precioTxt = fn($p) => $p ? '$' . number_format((float) $p, 0, ',', '.') : null;
 $thumb = fn($p) => !empty($p['imagenes']) ? '/' . e($p['imagenes'][0]['url_thumb'] ?? $p['imagenes'][0]['url']) : null;
@@ -99,5 +99,5 @@ $thumb = fn($p) => !empty($p['imagenes']) ? '/' . e($p['imagenes'][0]['url_thumb
      solo el paquete de estilo/CSS — cargar únicamente el de estilo deja $.fn.DataTable sin
      definir y la tabla nunca se inicializa. -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/datatables.net/3.1.2/dataTables.min.js"></script>
-<script src="/assets/js/admin-productos.js"></script>
+<script src="<?= e(asset('/assets/js/admin-productos.js')) ?>"></script>
 <?php endif; ?>

@@ -1,8 +1,8 @@
 <div class="adm-login">
     <div class="head">
-        <div class="badge"><i class="fas fa-lock" aria-hidden="true"></i></div>
-        <h1>Acceso administrador</h1>
-        <p class="s">Tacos Capital</p>
+        <div class="brand" aria-label="Tacos Capital">Tacos<span>Capital</span></div>
+        <h1>Panel de administración</h1>
+        <p class="s">Ingresa con tu usuario y contraseña</p>
     </div>
 
     <?php if ($mensaje = Session::flash('error')): ?>
@@ -25,6 +25,10 @@
                 </button>
             </div>
         </div>
-        <button type="submit" class="adm-btn pri">Entrar</button>
+        <button type="submit" class="adm-btn pri"><i class="fas fa-right-to-bracket" aria-hidden="true"></i> Entrar</button>
     </form>
+
+    <div class="adm-login-foot">
+        <a href="/" class="adm-btn"><i class="fas fa-arrow-left" aria-hidden="true"></i> Volver a la tienda</a>
+    </div>
 </div>

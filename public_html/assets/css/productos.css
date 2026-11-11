@@ -66,7 +66,8 @@
 
 /* Ficha */
 .pc-crumbs{margin-bottom:1rem;font-size:.85rem;color:#4b5563}
-.pc-crumbs ol{display:flex;flex-wrap:wrap;gap:.125rem .5rem;margin:0;padding:0;list-style:none}
+.pc-crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:.125rem .5rem;margin:0;padding:0;list-style:none}
+.pc-crumbs li{display:inline-flex;align-items:center;min-height:44px}
 .pc-crumbs li:not(:last-child)::after{content:"/";margin-left:.5rem;color:#9ca3af}
 .pc-crumbs a{display:inline-flex;align-items:center;min-height:44px;color:#1d4ed8}
 .pc-crumbs a:hover{text-decoration:underline}

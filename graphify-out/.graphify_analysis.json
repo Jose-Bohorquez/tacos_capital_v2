@@ -40,9 +40,6 @@
       "app_controllers_productcontroller_productcontroller",
       "app_controllers_productcontroller_productcontroller_index",
       "app_controllers_productcontroller_productcontroller_show",
-      "app_controllers_sitemapcontroller",
-      "app_controllers_sitemapcontroller_sitemapcontroller",
-      "app_controllers_sitemapcontroller_sitemapcontroller_index",
       "app_core_controller",
       "app_core_controller_controller",
       "app_core_controller_controller_notfound",
@@ -137,6 +134,9 @@
       "app_models_productimage_productimage_validar"
     ],
     "7": [
+      "app_controllers_sitemapcontroller",
+      "app_controllers_sitemapcontroller_sitemapcontroller",
+      "app_controllers_sitemapcontroller_sitemapcontroller_index",
       "app_core_helpers",
       "app_core_helpers_csrf_field",
       "app_core_helpers_csrf_token",
@@ -148,26 +148,6 @@
       "app_middleware_csrfmiddleware_csrfmiddleware_verify"
     ],
     "8": [
-      "public_html_legacy_20260715_includes_db_functions",
-      "public_html_legacy_20260715_includes_db_functions_crearproducto",
-      "public_html_legacy_20260715_includes_db_functions_eliminarproducto",
-      "public_html_legacy_20260715_includes_db_functions_getwhatsapplink",
-      "public_html_legacy_20260715_includes_db_functions_getwhatsapplinkgeneral",
-      "public_html_legacy_20260715_includes_db_functions_guardarproducto",
-      "public_html_legacy_20260715_includes_db_functions_obtenerproductoporid",
-      "public_html_legacy_20260715_includes_db_functions_obtenerproductos",
-      "public_html_legacy_20260715_includes_db_functions_sanitizarnombrecarpeta"
-    ],
-    "9": [
-      "public_html_legacy_20260715_includes_db",
-      "public_html_legacy_20260715_includes_db_crearproducto",
-      "public_html_legacy_20260715_includes_db_eliminarproducto",
-      "public_html_legacy_20260715_includes_db_guardarproducto",
-      "public_html_legacy_20260715_includes_db_obtenerproductoporid",
-      "public_html_legacy_20260715_includes_db_obtenerproductos",
-      "public_html_legacy_20260715_includes_db_sanitizarnombrecarpeta"
-    ],
-    "10": [
       "app_core_router",
       "app_core_router_router",
       "app_core_router_router_add",
@@ -175,199 +155,124 @@
       "app_core_router_router_get",
       "app_core_router_router_post"
     ],
-    "11": [
+    "9": [
       "database_schema",
       "database_schema_admins",
       "database_schema_legacy_slug_map",
       "database_schema_product_images",
       "database_schema_products"
     ],
-    "12": [
+    "10": [
       "app_core_view",
       "app_core_view_view",
       "app_core_view_view_capture",
       "app_core_view_view_render"
     ],
+    "11": [
+      "assets_js_admin_productos",
+      "assets_js_admin_productos_aplicarbusqueda"
+    ],
+    "12": [
+      "assets_js_galeria",
+      "assets_js_galeria_mostrar"
+    ],
     "13": [
-      "public_html_legacy_20260715_includes_structured_data",
-      "public_html_legacy_20260715_includes_structured_data_generatecontactstructureddata",
-      "public_html_legacy_20260715_includes_structured_data_generateproductliststructureddata",
-      "public_html_legacy_20260715_includes_structured_data_generateproductstructureddata"
-    ],
-    "14": [
-      "public_html_legacy_20260715_admin_login_process",
-      "public_html_legacy_20260715_admin_login_process_getadminpassword",
-      "public_html_legacy_20260715_admin_login_process_getadminusername"
-    ],
-    "15": [
       "public_html_assets_js_admin_productos",
       "public_html_assets_js_admin_productos_aplicarbusqueda"
     ],
-    "16": [
+    "14": [
       "public_html_assets_js_galeria",
       "public_html_assets_js_galeria_mostrar"
     ],
-    "17": [
+    "15": [
       "app_views_admin_dashboard"
     ],
-    "18": [
+    "16": [
       "app_views_admin_login"
     ],
-    "19": [
+    "17": [
       "app_views_admin_productos_form"
     ],
-    "20": [
+    "18": [
       "app_views_admin_productos_index"
     ],
-    "21": [
+    "19": [
       "app_views_contacto_index"
     ],
-    "22": [
+    "20": [
       "app_views_errors_404"
     ],
-    "23": [
+    "21": [
       "app_views_home_index"
     ],
-    "24": [
+    "22": [
       "app_views_layouts_admin"
     ],
-    "25": [
+    "23": [
       "app_views_layouts_admin_guest"
     ],
-    "26": [
+    "24": [
       "app_views_layouts_main"
     ],
-    "27": [
+    "25": [
       "app_views_productos_card"
     ],
-    "28": [
+    "26": [
       "app_views_productos_index"
     ],
-    "29": [
+    "27": [
       "app_views_productos_show"
     ],
+    "28": [
+      "assets_js_admin"
+    ],
+    "29": [
+      "assets_js_admin_confirm"
+    ],
     "30": [
-      "database_create_admin"
+      "assets_js_catalogo"
     ],
     "31": [
-      "public_html_assets_js_admin"
+      "assets_js_menu"
     ],
     "32": [
-      "public_html_assets_js_admin_confirm"
+      "database_create_admin"
     ],
     "33": [
-      "public_html_assets_js_catalogo"
+      "index"
     ],
     "34": [
-      "public_html_assets_js_menu"
+      "public_html_assets_js_admin"
     ],
     "35": [
-      "public_html_index"
+      "public_html_assets_js_admin_confirm"
     ],
     "36": [
-      "public_html_legacy_20260715_404"
+      "public_html_assets_js_catalogo"
     ],
     "37": [
-      "public_html_legacy_20260715_admin_agregar_producto"
+      "public_html_assets_js_menu"
     ],
     "38": [
-      "public_html_legacy_20260715_admin_auth_check"
-    ],
-    "39": [
-      "public_html_legacy_20260715_admin_crear_ejemplo"
-    ],
-    "40": [
-      "public_html_legacy_20260715_admin_editar_producto"
-    ],
-    "41": [
-      "public_html_legacy_20260715_admin_eliminar_imagen"
-    ],
-    "42": [
-      "public_html_legacy_20260715_admin_eliminar_producto"
-    ],
-    "43": [
-      "public_html_legacy_20260715_admin_eliminar_video"
-    ],
-    "44": [
-      "public_html_legacy_20260715_admin_includes_footer"
-    ],
-    "45": [
-      "public_html_legacy_20260715_admin_includes_header"
-    ],
-    "46": [
-      "public_html_legacy_20260715_admin_index"
-    ],
-    "47": [
-      "public_html_legacy_20260715_admin_login"
-    ],
-    "48": [
-      "public_html_legacy_20260715_admin_logout"
-    ],
-    "49": [
-      "public_html_legacy_20260715_admin_productos"
-    ],
-    "50": [
-      "public_html_legacy_20260715_contacto"
-    ],
-    "51": [
-      "public_html_legacy_20260715_default"
-    ],
-    "52": [
-      "public_html_legacy_20260715_generate_favicon"
-    ],
-    "53": [
-      "public_html_legacy_20260715_includes_footer"
-    ],
-    "54": [
-      "public_html_legacy_20260715_includes_header"
-    ],
-    "55": [
-      "public_html_legacy_20260715_includes_login_modal"
-    ],
-    "56": [
-      "public_html_legacy_20260715_includes_navbar"
-    ],
-    "57": [
-      "public_html_legacy_20260715_includes_whatsapp_button"
-    ],
-    "58": [
-      "public_html_legacy_20260715_index"
-    ],
-    "59": [
-      "public_html_legacy_20260715_indexant"
-    ],
-    "60": [
-      "public_html_legacy_20260715_init"
-    ],
-    "61": [
-      "public_html_legacy_20260715_productos_detalle"
-    ],
-    "62": [
-      "public_html_legacy_20260715_productos_index"
-    ],
-    "63": [
-      "public_html_legacy_20260715_productos_todos"
-    ],
-    "64": [
-      "public_html_legacy_20260715_test_storage"
+      "public_html_index"
     ]
   },
   "cohesion": {
     "0": 0.10144927536231885,
-    "1": 0.09782608695652174,
+    "1": 0.10952380952380952,
     "2": 0.1761904761904762,
     "3": 0.14285714285714285,
     "4": 0.1978021978021978,
     "5": 0.16666666666666666,
     "6": 0.25757575757575757,
-    "7": 0.3333333333333333,
-    "8": 0.3055555555555556,
-    "9": 0.3333333333333333,
-    "10": 0.4666666666666667,
-    "11": 0.5,
-    "12": 0.5,
-    "13": 0.5,
-    "14": 0.6666666666666666,
+    "7": 0.22727272727272727,
+    "8": 0.4666666666666667,
+    "9": 0.5,
+    "10": 0.5,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
     "15": 1.0,
     "16": 1.0,
     "17": 1.0,
@@ -391,33 +296,7 @@
     "35": 1.0,
     "36": 1.0,
     "37": 1.0,
-    "38": 1.0,
-    "39": 1.0,
-    "40": 1.0,
-    "41": 1.0,
-    "42": 1.0,
-    "43": 1.0,
-    "44": 1.0,
-    "45": 1.0,
-    "46": 1.0,
-    "47": 1.0,
-    "48": 1.0,
-    "49": 1.0,
-    "50": 1.0,
-    "51": 1.0,
-    "52": 1.0,
-    "53": 1.0,
-    "54": 1.0,
-    "55": 1.0,
-    "56": 1.0,
-    "57": 1.0,
-    "58": 1.0,
-    "59": 1.0,
-    "60": 1.0,
-    "61": 1.0,
-    "62": 1.0,
-    "63": 1.0,
-    "64": 1.0
+    "38": 1.0
   },
   "gods": [
     {
@@ -528,41 +407,8 @@
       "why": "bridges separate communities"
     }
   ],
-  "questions": [
-    {
-      "type": "bridge_node",
-      "question": "Why does `Product` connect `Product` to `Controller`, `AdminProductController`, `Model`, `ProductImage`?",
-      "why": "High betweenness centrality (0.142) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `Env` connect `Controller` to `Request`, `Model`, `helpers.php`?",
-      "why": "High betweenness centrality (0.095) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `Session` connect `Session` to `AdminProductController`, `ProductImage`, `helpers.php`?",
-      "why": "High betweenness centrality (0.071) - this node is a cross-community bridge."
-    },
-    {
-      "type": "verify_inferred",
-      "question": "Are the 13 inferred relationships involving `Product` (e.g. with `.index()` and `.destroy()`) actually correct?",
-      "why": "`Product` has 13 INFERRED edges - model-reasoned connections that need verification."
-    },
-    {
-      "type": "verify_inferred",
-      "question": "Are the 11 inferred relationships involving `Session` (e.g. with `.login()` and `.destroy()`) actually correct?",
-      "why": "`Session` has 11 INFERRED edges - model-reasoned connections that need verification."
-    },
-    {
-      "type": "verify_inferred",
-      "question": "Are the 5 inferred relationships involving `ProductImage` (e.g. with `.destroy()` and `.destroyImage()`) actually correct?",
-      "why": "`ProductImage` has 5 INFERRED edges - model-reasoned connections that need verification."
-    },
-    {
-      "type": "verify_inferred",
-      "question": "Are the 11 inferred relationships involving `AuthMiddleware` (e.g. with `.index()` and `.create()`) actually correct?",
-      "why": "`AuthMiddleware` has 11 INFERRED edges - model-reasoned connections that need verification."
-    }
-  ]
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
 }

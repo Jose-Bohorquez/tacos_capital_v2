@@ -62,16 +62,36 @@ dentro de `public_html/` — sería una regresión de seguridad real, no una lim
 - `.env` nunca se transcribe en el chat ni en commits — solo existe en el servidor y en la
   copia local (gitignored).
 - Antes de desplegar cambios: `php -l` en el servidor tras subir, y verificar en navegador
-  real (esta sesión usa Chrome DevTools MCP, no Puppeteer, para este proyecto).
+  real (Chrome DevTools MCP o capturas con `google-chrome --headless=new --screenshot`).
+
+## Actualización 2026-11 (leer antes de tocar vistas, CSS o despliegue)
+
+- **Caché:** el CDN cachea CSS/JS 30 días. Todo asset local se enlaza con `asset('/assets/...')`
+  (`?v=filemtime`, en `app/Core/helpers.php`). Nunca escribir `href="/assets/css/x.css"` a mano.
+- **CSS por zona:** `public.css` (tokens + header/footer/hero, `tc-*`), `productos.css` (`pc-*`),
+  `landing.css` (`lp-*`), `admin.css` (`adm-*`), `admin-productos.css`. `app.css` es Tailwind purgado:
+  no editarlo; si una clase no existe allí, no tiene CSS (causa del botón de WhatsApp invisible).
+- **Animaciones:** atributo `data-reveal` (+ `data-reveal-delay`) → `public-fx.js`. Solo transform/opacity,
+  respetan `prefers-reduced-motion`, sin JS todo se ve.
+- **Contador de visitas:** `Visit` + tabla `visits`, panel en el dashboard admin. Sin IP ni cookies.
+- **SEO:** landings (`LandingController`), JSON-LD en `app/Views/partials/`, sitemap con imágenes,
+  `robots.txt` apunta a `.online`. No inventar horario/redes/coordenadas/reseñas en datos estructurados.
+- **Imágenes:** ya en WebP con miniaturas de 480px; originales en `storage/originales_imagenes/` (servidor).
+  El repo git aún trae `public_html/uploads/` con los JPG viejos (el servidor es la fuente de verdad).
+- **Despliegue:** comparar md5, respaldo `_bk_deploy_*`, subir solo lo distinto por `tar | ssh htg`,
+  `php -l` en servidor, verificar con `curl` y capturas `google-chrome --headless=new --screenshot`.
+- **Repo público en GitHub** (`origin`): nunca commitear `.env`, contraseñas ni datos de clientes.
 
 ## Deuda técnica pendiente (real, no resuelta todavía)
 
-- **323 fotos de producto sin optimizar** en `public_html/uploads/productos/` — 379MB
-  totales, promedio 1.2MB por foto (algunas de hasta 3.5MB), subidas directo de
-  cámara/celular sin comprimir para web. Afecta tiempo de carga real del catálogo,
-  especialmente en móvil. Pendiente: comprimir a WebP/JPEG optimizado.
-- `public_html_legacy_20260715/` sigue en el servidor (versión anterior a la migración a
-  MVC) — no se ha confirmado si se puede eliminar.
+- `public_html_legacy_20260715/` sigue en el servidor — no se ha confirmado si se puede eliminar.
+- `public_html/uploads/` del repo git está desactualizado respecto al servidor (JPG viejos vs WebP):
+  sacarlo del control de versiones (`.gitignore`) o resincronizarlo.
+- Datos del negocio sin confirmar: correo actual, horario real (la vista de contacto muestra L–V 9–18,
+  sáb 9–14 desde antes), redes sociales, coordenadas exactas. Logo oficial de Addi pendiente de Jose.
+- Posicionamiento local depende de Jose: perfil de Google Business y Search Console para `.online`.
+- Revisión visual del admin (dashboard, productos) en celular real aún sin hacer.
+- `schema.sql` no refleja `categories`, `destacado` ni `visits`.
 
 ## graphify
 

@@ -7,9 +7,9 @@
     <meta name="theme-color" content="#111827">
     <title><?= e($titulo ?? 'Admin') ?> - Tacos Capital</title>
     <link rel="icon" href="/assets/img/favicon.ico">
-    <link rel="stylesheet" href="/assets/css/app.css">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/app.css')) ?>">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/assets/css/admin.css">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/admin.css')) ?>">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.5/sweetalert2.all.min.js"></script>
 </head>
 <body class="adm adm-body">
@@ -62,7 +62,7 @@ $enProd = str_starts_with($ruta, '/admin/productos');
         <button type="submit" class="adm-out"><i class="fas fa-arrow-right-from-bracket" aria-hidden="true"></i><span>Salir</span></button>
     </form>
 </nav>
-<script src="/assets/js/admin.js"></script>
-<script src="/assets/js/admin-confirm.js"></script>
+<script src="<?= e(asset('/assets/js/admin.js')) ?>"></script>
+<script src="<?= e(asset('/assets/js/admin-confirm.js')) ?>"></script>
 </body>
 </html>

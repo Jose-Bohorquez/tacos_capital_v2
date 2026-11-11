@@ -6,10 +6,10 @@
     "semantic_hash": "940480988c6e549bd227f6dc1d18d18d"
   },
   "app/Controllers/Admin/AdminDashboardController.php": {
-    "mtime": 1784091133.0,
-    "seen": 1790574738.3753753,
-    "ast_hash": "c6c5cc9dd5646178c5ecb7d548b88f0f",
-    "semantic_hash": "c6c5cc9dd5646178c5ecb7d548b88f0f"
+    "mtime": 1794353048.2380633,
+    "seen": 1794386534.1813319,
+    "ast_hash": "0f6941e618b5eb6a4a7107ef8c6f156d",
+    "semantic_hash": ""
   },
   "app/Controllers/Admin/AdminProductController.php": {
     "mtime": 1784094348.0,
@@ -18,28 +18,28 @@
     "semantic_hash": "6e4f8732694271502c84e8c17b81dd84"
   },
   "app/Controllers/ContactController.php": {
-    "mtime": 1784088337.0,
-    "seen": 1790574738.375379,
-    "ast_hash": "f4f3a817298db4031c1cbba3d0707fa5",
-    "semantic_hash": "f4f3a817298db4031c1cbba3d0707fa5"
+    "mtime": 1794349380.4339302,
+    "seen": 1794386534.1813354,
+    "ast_hash": "8f2403f2ea9ef9b2ce08c16f9a612a28",
+    "semantic_hash": ""
   },
   "app/Controllers/HomeController.php": {
-    "mtime": 1785219676.0,
-    "seen": 1790574738.37538,
-    "ast_hash": "73798ec1e40f3e9ce1de08bf8b2cc6fd",
-    "semantic_hash": "73798ec1e40f3e9ce1de08bf8b2cc6fd"
+    "mtime": 1794349380.4338832,
+    "seen": 1794386534.1813369,
+    "ast_hash": "a641d95819cfe444ba7c7e22f785e9b9",
+    "semantic_hash": ""
   },
   "app/Controllers/ProductController.php": {
-    "mtime": 1785215828.0,
-    "seen": 1790574738.3753808,
-    "ast_hash": "6226409dd6dbdcfb46e6674a845d4641",
-    "semantic_hash": "6226409dd6dbdcfb46e6674a845d4641"
+    "mtime": 1794349380.4337945,
+    "seen": 1794386534.1813395,
+    "ast_hash": "e20711804a15cb1d310b7eb8627bff2a",
+    "semantic_hash": ""
   },
   "app/Controllers/SitemapController.php": {
-    "mtime": 1784088746.0,
-    "seen": 1790574738.3753815,
-    "ast_hash": "0135473ec1552d397350fa4d3a15be1c",
-    "semantic_hash": "0135473ec1552d397350fa4d3a15be1c"
+    "mtime": 1794349405.3459089,
+    "seen": 1794386534.1813402,
+    "ast_hash": "98cdfa1786472791d274c1fe76df5f4e",
+    "semantic_hash": ""
   },
   "app/Core/Auth.php": {
     "mtime": 1784088342.0,
@@ -96,10 +96,10 @@
     "semantic_hash": "d0df59fd7d4ed17d41f20a0efbdc68d9"
   },
   "app/Core/helpers.php": {
-    "mtime": 1784088342.0,
-    "seen": 1790574738.3753881,
-    "ast_hash": "5451c273d0accf133704c39e56fe20cd",
-    "semantic_hash": "5451c273d0accf133704c39e56fe20cd"
+    "mtime": 1794355392.7985365,
+    "seen": 1794386534.1813507,
+    "ast_hash": "1f8b527106570ed633ea2d93abed4ee1",
+    "semantic_hash": ""
   },
   "app/Middleware/AuthMiddleware.php": {
     "mtime": 1784088340.0,
@@ -132,10 +132,10 @@
     "semantic_hash": "802c4823a1606333bd28e487996bdd18"
   },
   "app/Models/Product.php": {
-    "mtime": 1785215826.0,
-    "seen": 1790574738.3753922,
-    "ast_hash": "f6a1c186dfc60c67cb2b0dc0230acb70",
-    "semantic_hash": "f6a1c186dfc60c67cb2b0dc0230acb70"
+    "mtime": 1794349380.416357,
+    "seen": 1794386534.1813562,
+    "ast_hash": "78fee7dccab8feb306ab7380b8be2255",
+    "semantic_hash": ""
   },
   "app/Models/ProductImage.php": {
     "mtime": 1784092459.0,
@@ -144,82 +144,82 @@
     "semantic_hash": "476ac0fbc8b021b9a04f2a9f39d4e4b5"
   },
   "app/Views/admin/dashboard.php": {
-    "mtime": 1785215274.0,
-    "seen": 1790574738.3753936,
-    "ast_hash": "7b971ab5afa541cc88c6c6b919e6eddc",
-    "semantic_hash": "7b971ab5afa541cc88c6c6b919e6eddc"
+    "mtime": 1794353048.2381184,
+    "seen": 1794386534.1813607,
+    "ast_hash": "0d360f582bfc785848eee51a43d2446b",
+    "semantic_hash": ""
   },
   "app/Views/admin/login.php": {
-    "mtime": 1785215277.0,
-    "seen": 1790574738.375394,
-    "ast_hash": "da9d7c0d73fd9f7a9858b7c3c42c6a82",
-    "semantic_hash": "da9d7c0d73fd9f7a9858b7c3c42c6a82"
+    "mtime": 1794386228.7370048,
+    "seen": 1794386534.1813617,
+    "ast_hash": "ac6b4563598cc31815ca7fbef2e0de74",
+    "semantic_hash": ""
   },
   "app/Views/admin/productos/form.php": {
-    "mtime": 1785215279.0,
-    "seen": 1790574738.3753948,
-    "ast_hash": "d320226ff3db280e25b29c59ca9a8acc",
-    "semantic_hash": "d320226ff3db280e25b29c59ca9a8acc"
+    "mtime": 1794355392.8216627,
+    "seen": 1794386534.1813624,
+    "ast_hash": "cc497795ee1374acbd3dbc0f88f22f8b",
+    "semantic_hash": ""
   },
   "app/Views/admin/productos/index.php": {
-    "mtime": 1790566405.5456913,
-    "seen": 1790574738.3753953,
-    "ast_hash": "a71a2ebc324928ca75fc6b607043dbc5",
-    "semantic_hash": "a71a2ebc324928ca75fc6b607043dbc5"
+    "mtime": 1794355392.825013,
+    "seen": 1794386534.181363,
+    "ast_hash": "9c13e4600a28530bb832a8f919a76b66",
+    "semantic_hash": ""
   },
   "app/Views/contacto/index.php": {
-    "mtime": 1785215282.0,
-    "seen": 1790574738.3753958,
-    "ast_hash": "1926ba0cde7220540a75520da6500e14",
-    "semantic_hash": "1926ba0cde7220540a75520da6500e14"
+    "mtime": 1794354954.2892158,
+    "seen": 1794386534.1813643,
+    "ast_hash": "073632264001f3966c76101b28789259",
+    "semantic_hash": ""
   },
   "app/Views/errors/404.php": {
-    "mtime": 1784088328.0,
-    "seen": 1790574738.3753965,
-    "ast_hash": "1fddb86171e06ea83732da2367704030",
-    "semantic_hash": "1fddb86171e06ea83732da2367704030"
+    "mtime": 1794355392.840905,
+    "seen": 1794386534.181365,
+    "ast_hash": "b2904ed56f8559e27db3793272f57144",
+    "semantic_hash": ""
   },
   "app/Views/home/index.php": {
-    "mtime": 1785215284.0,
-    "seen": 1790574738.3753972,
-    "ast_hash": "b6d6a97adc66eaea181be59a5c7590bf",
-    "semantic_hash": "b6d6a97adc66eaea181be59a5c7590bf"
+    "mtime": 1794354940.5120757,
+    "seen": 1794386534.1813655,
+    "ast_hash": "4f91817952daabe122af703671e05d80",
+    "semantic_hash": ""
   },
   "app/Views/layouts/admin-guest.php": {
-    "mtime": 1784088333.0,
-    "seen": 1790574738.3753977,
-    "ast_hash": "9a8b7da02e7602a16d78adb85fab1868",
-    "semantic_hash": "9a8b7da02e7602a16d78adb85fab1868"
+    "mtime": 1794355392.843311,
+    "seen": 1794386534.1813688,
+    "ast_hash": "c934c74f650fd89c358a97aa5d4e3aa6",
+    "semantic_hash": ""
   },
   "app/Views/layouts/admin.php": {
-    "mtime": 1785215286.0,
-    "seen": 1790574738.3753984,
-    "ast_hash": "909cf76e04e8249583e6d8aa54fd1b0d",
-    "semantic_hash": "909cf76e04e8249583e6d8aa54fd1b0d"
+    "mtime": 1794355392.8453307,
+    "seen": 1794386534.1813695,
+    "ast_hash": "ae0d89dbed25c6951acaf4905f71f644",
+    "semantic_hash": ""
   },
   "app/Views/layouts/main.php": {
-    "mtime": 1785219678.0,
-    "seen": 1790574738.3753989,
-    "ast_hash": "7ace6ce76744b342713921fcc98c8c95",
-    "semantic_hash": "7ace6ce76744b342713921fcc98c8c95"
+    "mtime": 1794355392.8381267,
+    "seen": 1794386534.1813703,
+    "ast_hash": "1e2de25b59f7ebd8c497207646d5e154",
+    "semantic_hash": ""
   },
   "app/Views/productos/_card.php": {
-    "mtime": 1785215290.0,
-    "seen": 1790574738.3753994,
-    "ast_hash": "320db61d3f92f3491ad5767a81313304",
-    "semantic_hash": "320db61d3f92f3491ad5767a81313304"
+    "mtime": 1794355081.8116198,
+    "seen": 1794386534.1813731,
+    "ast_hash": "ac870d898e88868bad231bfcc9efe58f",
+    "semantic_hash": ""
   },
   "app/Views/productos/index.php": {
-    "mtime": 1785215830.0,
-    "seen": 1790574738.3754003,
-    "ast_hash": "90ec618efb4bd71bdb028fa4565e2810",
-    "semantic_hash": "90ec618efb4bd71bdb028fa4565e2810"
+    "mtime": 1794355081.8159893,
+    "seen": 1794386534.1813738,
+    "ast_hash": "9cf3a3a905d17697745cda86e5a8635e",
+    "semantic_hash": ""
   },
   "app/Views/productos/show.php": {
-    "mtime": 1785218027.0,
-    "seen": 1790574738.3754008,
-    "ast_hash": "c72c8ebfc77f4464651f44b767dd9c8e",
-    "semantic_hash": "c72c8ebfc77f4464651f44b767dd9c8e"
+    "mtime": 1794355081.8199375,
+    "seen": 1794386534.1813745,
+    "ast_hash": "25150416b2f2f984c8b373ca704ff4b4",
+    "semantic_hash": ""
   },
   "database/create_admin.php": {
     "mtime": 1784088348.0,
@@ -240,22 +240,22 @@
     "semantic_hash": "08437c30f0e3d01d425f0ab53ca6af0c"
   },
   "public_html/assets/js/admin-confirm.js": {
-    "mtime": 1784092966.0,
-    "seen": 1790574738.375403,
-    "ast_hash": "3d2e91ae27bff7ff4f72fc8353d6c18b",
-    "semantic_hash": "3d2e91ae27bff7ff4f72fc8353d6c18b"
+    "mtime": 1794339910.2601497,
+    "seen": 1794386534.1813872,
+    "ast_hash": "6799f10f0903947a5a385cd401c8bf15",
+    "semantic_hash": ""
   },
   "public_html/assets/js/admin-productos.js": {
-    "mtime": 1790566075.9586668,
-    "seen": 1790574738.375404,
-    "ast_hash": "6167643afe40442b0de39db22e24fb41",
-    "semantic_hash": "6167643afe40442b0de39db22e24fb41"
+    "mtime": 1794339933.8140213,
+    "seen": 1794386534.1813881,
+    "ast_hash": "dc2bfc1d372fd67f37f637efc21f1e93",
+    "semantic_hash": ""
   },
   "public_html/assets/js/admin.js": {
-    "mtime": 1784091118.0,
-    "seen": 1790574738.3754044,
-    "ast_hash": "d8eeade331cb5276588c442178107db9",
-    "semantic_hash": "d8eeade331cb5276588c442178107db9"
+    "mtime": 1794339902.7462995,
+    "seen": 1794386534.1813889,
+    "ast_hash": "55d11711472798428759be5754610f4f",
+    "semantic_hash": ""
   },
   "public_html/assets/js/catalogo.js": {
     "mtime": 1784094340.0,
@@ -264,291 +264,4197 @@
     "semantic_hash": "e6f76447ae23695baee2a2d90895dc9c"
   },
   "public_html/assets/js/galeria.js": {
+    "mtime": 1794354886.0775526,
+    "seen": 1794386534.1813903,
+    "ast_hash": "9ebbe6ae4739aa65bbfdb28f4a49220b",
+    "semantic_hash": ""
+  },
+  "public_html/assets/js/menu.js": {
+    "mtime": 1794354857.556834,
+    "seen": 1794386534.181391,
+    "ast_hash": "850994e184a46370822ee51af83fcdc9",
+    "semantic_hash": ""
+  },
+  "public_html/index.php": {
+    "mtime": 1794353048.2379568,
+    "seen": 1794386534.1813939,
+    "ast_hash": "4446553aeccbd4244c8c065a00b517fc",
+    "semantic_hash": ""
+  },
+  "assets/js/admin-confirm.js": {
+    "mtime": 1784092966.0,
+    "seen": 1792016824.6309032,
+    "ast_hash": "3d2e91ae27bff7ff4f72fc8353d6c18b",
+    "semantic_hash": "3d2e91ae27bff7ff4f72fc8353d6c18b"
+  },
+  "assets/js/admin-productos.js": {
+    "mtime": 1790566075.9586668,
+    "seen": 1792016824.6309054,
+    "ast_hash": "6167643afe40442b0de39db22e24fb41",
+    "semantic_hash": "6167643afe40442b0de39db22e24fb41"
+  },
+  "assets/js/admin.js": {
+    "mtime": 1784091118.0,
+    "seen": 1792016824.630907,
+    "ast_hash": "d8eeade331cb5276588c442178107db9",
+    "semantic_hash": "d8eeade331cb5276588c442178107db9"
+  },
+  "assets/js/catalogo.js": {
+    "mtime": 1784094340.0,
+    "seen": 1792016824.630909,
+    "ast_hash": "e6f76447ae23695baee2a2d90895dc9c",
+    "semantic_hash": "e6f76447ae23695baee2a2d90895dc9c"
+  },
+  "assets/js/galeria.js": {
     "mtime": 1784089823.0,
-    "seen": 1790574738.375406,
+    "seen": 1792016824.6309106,
     "ast_hash": "b03340b5fa68a652801745ff2e28bbff",
     "semantic_hash": "b03340b5fa68a652801745ff2e28bbff"
   },
-  "public_html/assets/js/menu.js": {
+  "assets/js/menu.js": {
     "mtime": 1784089819.0,
-    "seen": 1790574738.3754065,
+    "seen": 1792016824.6309123,
     "ast_hash": "4d37dbbf97092805e1657565bcae2ea0",
     "semantic_hash": "4d37dbbf97092805e1657565bcae2ea0"
   },
-  "public_html/index.php": {
+  "index.php": {
     "mtime": 1784092463.0,
-    "seen": 1790574738.3754072,
+    "seen": 1792016824.631034,
     "ast_hash": "e2930681101e13479b4b54d6fefffbbd",
     "semantic_hash": "e2930681101e13479b4b54d6fefffbbd"
   },
-  "public_html_legacy_20260715/404.php": {
-    "mtime": 1743842797.0,
-    "seen": 1790574738.3754077,
-    "ast_hash": "32dbbb6f60c76e06ebdf0481507189d5",
-    "semantic_hash": "32dbbb6f60c76e06ebdf0481507189d5"
+  "CLAUDE.md": {
+    "mtime": 1790574814.0945249,
+    "seen": 1794233171.1473737,
+    "ast_hash": "da8318bd26bb2dbf735c37f99650a8d9",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/agregar-producto.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754084,
-    "ast_hash": "509c6e6fdd68db80d236160d2601d367",
-    "semantic_hash": "509c6e6fdd68db80d236160d2601d367"
+  "DOCUMENTACION_SENA_CHECKLIST.md": {
+    "mtime": 1792032779.898872,
+    "seen": 1794233171.1473758,
+    "ast_hash": "558b21445adf6c39487d83cdf7d11d7b",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/auth_check.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.375409,
-    "ast_hash": "d23b6a8574db7264376170c3b00b45ba",
-    "semantic_hash": "d23b6a8574db7264376170c3b00b45ba"
+  "PENDIENTES_SENA.md": {
+    "mtime": 1792032169.1926568,
+    "seen": 1794233171.1473777,
+    "ast_hash": "7f84562a5b9e471c1c7544282f6b0209",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/crear-ejemplo.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754094,
-    "ast_hash": "e5f512bf6b8fb9ff1e8278ad01d43ba8",
-    "semantic_hash": "e5f512bf6b8fb9ff1e8278ad01d43ba8"
+  "docs/sena/01-bpmn-proceso-negocio.md": {
+    "mtime": 1792032762.9682012,
+    "seen": 1794233171.1473792,
+    "ast_hash": "3ae23091b22ecc7561a20f1b73b580a5",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/editar-producto.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.37541,
-    "ast_hash": "03ad11cd44cfa91ac8245b5ac2e59ba4",
-    "semantic_hash": "03ad11cd44cfa91ac8245b5ac2e59ba4"
+  "docs/sena/02-casos-de-uso.md": {
+    "mtime": 1792032762.973201,
+    "seen": 1794233171.1473806,
+    "ast_hash": "54eef84f265bb9137e9be7f20e6cd573",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/eliminar-imagen.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754108,
-    "ast_hash": "bdbcf4837cf78eb41fb7bce72e74d146",
-    "semantic_hash": "bdbcf4837cf78eb41fb7bce72e74d146"
+  "docs/sena/03-historias-usuario.md": {
+    "mtime": 1792032762.978201,
+    "seen": 1794233171.1473818,
+    "ast_hash": "630fe3e496e22cd757a70cfba6948318",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/eliminar-producto.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754113,
-    "ast_hash": "48ef0b0ddd1d429bf273b288ecdef68a",
-    "semantic_hash": "48ef0b0ddd1d429bf273b288ecdef68a"
+  "docs/sena/04-diagrama-clases.md": {
+    "mtime": 1792032762.983201,
+    "seen": 1794233171.147383,
+    "ast_hash": "e005dc9ae546dba8c0308b8beddf4ce1",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/eliminar-video.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.375412,
-    "ast_hash": "d136ee07dee34245fb9b2002e876e0d0",
-    "semantic_hash": "d136ee07dee34245fb9b2002e876e0d0"
+  "docs/sena/05-diagrama-despliegue.md": {
+    "mtime": 1792032762.987201,
+    "seen": 1794233171.1473842,
+    "ast_hash": "a1ab725ea5f8e161ecd3b7d39cc0fc70",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/includes/footer.php": {
-    "mtime": 1743842799.0,
-    "seen": 1790574738.3754125,
-    "ast_hash": "77914e5acbb409991dae08ca504f4290",
-    "semantic_hash": "77914e5acbb409991dae08ca504f4290"
+  "docs/sena/06-api.md": {
+    "mtime": 1792032762.9922009,
+    "seen": 1794233171.1473854,
+    "ast_hash": "67f73725069664e2ca598338648eaa3f",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/includes/header.php": {
-    "mtime": 1743842799.0,
-    "seen": 1790574738.375413,
-    "ast_hash": "4c807a116aa1c09b0a186b43bbf4da24",
-    "semantic_hash": "4c807a116aa1c09b0a186b43bbf4da24"
+  "docs/sena/07-manual-instalacion.md": {
+    "mtime": 1792032762.9962008,
+    "seen": 1794233171.1473866,
+    "ast_hash": "484c5bebc47a586ad1120fd55ecaf1b1",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/index.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754137,
-    "ast_hash": "20420f737995ec87ab0e1f02ca4ef67a",
-    "semantic_hash": "20420f737995ec87ab0e1f02ca4ef67a"
+  "docs/sena/08-manual-tecnico.md": {
+    "mtime": 1792032763.0002007,
+    "seen": 1794233171.1473877,
+    "ast_hash": "4b7aaf6bd0d5e29b9b261b927b2fb07e",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/login-process.php": {
-    "mtime": 1743842799.0,
-    "seen": 1790574738.3754144,
-    "ast_hash": "c1917945e3775291e9792c2a2707cce6",
-    "semantic_hash": "c1917945e3775291e9792c2a2707cce6"
+  "docs/sena/09-manual-usuario.md": {
+    "mtime": 1792032763.0042007,
+    "seen": 1794233171.1473892,
+    "ast_hash": "b9af5a9f965d3b8c029d7778a5af6b2d",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/login.php": {
-    "mtime": 1743842799.0,
-    "seen": 1790574738.3754148,
-    "ast_hash": "23eab0c0f227265ed9bc93fa9eda3cb1",
-    "semantic_hash": "23eab0c0f227265ed9bc93fa9eda3cb1"
+  "docs/sena/10-modelo-calidad.md": {
+    "mtime": 1792032763.0082006,
+    "seen": 1794233171.1473901,
+    "ast_hash": "b58a8abe46d87d8e930149abed3fbd4d",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/logout.php": {
-    "mtime": 1743842799.0,
-    "seen": 1790574738.3754153,
-    "ast_hash": "5074259532cbda6ca702d1d011ba1102",
-    "semantic_hash": "5074259532cbda6ca702d1d011ba1102"
+  "docs/sena/11-plan-instalacion-respaldo-migracion-capacitacion.md": {
+    "mtime": 1792032763.0122006,
+    "seen": 1794233171.1473913,
+    "ast_hash": "1c7e731000bbe1711eea9c7f2c57ad59",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/admin/productos.php": {
-    "mtime": 1743842799.0,
-    "seen": 1790574738.375416,
-    "ast_hash": "b59c23958ed3809cd028f9d6dbe5f1da",
-    "semantic_hash": "b59c23958ed3809cd028f9d6dbe5f1da"
+  "docs/sena/12-recoleccion-estadistica.PENDIENTE.md": {
+    "mtime": 1792032763.0162005,
+    "seen": 1794233171.1473923,
+    "ast_hash": "daf2be19303cb3feeb39e436f58e4549",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/contacto.php": {
-    "mtime": 1784085088.0,
-    "seen": 1790574738.3754165,
-    "ast_hash": "c31f794f9fa454012a9830ecba02b869",
-    "semantic_hash": "c31f794f9fa454012a9830ecba02b869"
+  "docs/sena/13-costos-proveedores.PENDIENTE.md": {
+    "mtime": 1792032763.0202005,
+    "seen": 1794233171.1473932,
+    "ast_hash": "a8c5e452531fb6b53eedba30456c72d2",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/default.php": {
-    "mtime": 1757390269.0,
-    "seen": 1790574738.375417,
-    "ast_hash": "42d574119c483572a81c73cd5e1e5ff7",
-    "semantic_hash": "42d574119c483572a81c73cd5e1e5ff7"
+  "docs/sena/14-mockups.PENDIENTE.md": {
+    "mtime": 1792032763.0252004,
+    "seen": 1794233171.1473944,
+    "ast_hash": "ae67589fecc763c711887859cfbbf9ea",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/generate-favicon.php": {
-    "mtime": 1743842797.0,
-    "seen": 1790574738.375418,
-    "ast_hash": "7db01b897f7fa71c0589a396a4d06a90",
-    "semantic_hash": "7db01b897f7fa71c0589a396a4d06a90"
+  "private_tc/docs/ARQUITECTURA.md": {
+    "mtime": 1785220089.0,
+    "seen": 1794233171.1473956,
+    "ast_hash": "4811d300e1d8bbba9a0d5bd17185d516",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/db.php": {
-    "mtime": 1743842797.0,
-    "seen": 1790574738.3754184,
-    "ast_hash": "f156776a84382a0d4ed9d8125d92e489",
-    "semantic_hash": "f156776a84382a0d4ed9d8125d92e489"
+  "private_tc/docs/FLUJO-TECNICO.md": {
+    "mtime": 1785220091.0,
+    "seen": 1794233171.1473966,
+    "ast_hash": "f7894dc6a754ba07cbfbc129c13c66ae",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/db_functions.php": {
-    "mtime": 1744420328.0,
-    "seen": 1790574738.375419,
-    "ast_hash": "7142d4938b2f16c512024bfe4fa14754",
-    "semantic_hash": "7142d4938b2f16c512024bfe4fa14754"
+  "public_html/robots.txt": {
+    "mtime": 1794349405.3579087,
+    "seen": 1794386534.1814098,
+    "ast_hash": "1e3c487cc30cb2ff0983e874e8477a3e",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/footer.php": {
-    "mtime": 1784085075.0,
-    "seen": 1790574738.3754194,
-    "ast_hash": "fca8809c065215f014f55151fb0fb762",
-    "semantic_hash": "fca8809c065215f014f55151fb0fb762"
+  "robots.txt": {
+    "mtime": 1784088748.0,
+    "seen": 1794233171.1474,
+    "ast_hash": "183b30f407fa429eea0e4142a1b054ef",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/header.php": {
-    "mtime": 1784085260.0,
-    "seen": 1790574738.37542,
-    "ast_hash": "64bc6e82bbb59720b4c483f2c912bc0f",
-    "semantic_hash": "64bc6e82bbb59720b4c483f2c912bc0f"
+  "assets/img/apple-touch-icon.png": {
+    "mtime": 1785219425.0,
+    "seen": 1794233171.1474009,
+    "ast_hash": "d025943c29122c7adbbaff80bd430182",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/login-modal.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754206,
-    "ast_hash": "6368c91f03f03354537c612f73e6481d",
-    "semantic_hash": "6368c91f03f03354537c612f73e6481d"
+  "assets/img/banner_tacos_capital.png": {
+    "mtime": 1784088355.0,
+    "seen": 1794233171.147402,
+    "ast_hash": "4141b7daaca24916907c572c75717132",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/navbar.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754213,
-    "ast_hash": "7dd1af14232cf4862fc29ba4c0da3005",
-    "semantic_hash": "7dd1af14232cf4862fc29ba4c0da3005"
+  "assets/img/logo.jpg": {
+    "mtime": 1785219042.0,
+    "seen": 1794233171.1474037,
+    "ast_hash": "94fc4e484c275c1f6b02c505a1d78b56",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/structured_data.php": {
-    "mtime": 1784085262.0,
-    "seen": 1790574738.375422,
-    "ast_hash": "1b00d6e5398c8a83a6ba8c8aa0d2b5af",
-    "semantic_hash": "1b00d6e5398c8a83a6ba8c8aa0d2b5af"
+  "assets/img/og-image.jpg": {
+    "mtime": 1784088355.0,
+    "seen": 1794233171.1474054,
+    "ast_hash": "9afcd395ec76329f6fc80ea85dfb1893",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/includes/whatsapp-button.php": {
-    "mtime": 1743842798.0,
-    "seen": 1790574738.3754227,
-    "ast_hash": "23c41340fdf48020d409bc32e57ec470",
-    "semantic_hash": "23c41340fdf48020d409bc32e57ec470"
+  "public_html/assets/img/apple-touch-icon.png": {
+    "mtime": 1785219425.0,
+    "seen": 1794233171.147406,
+    "ast_hash": "d025943c29122c7adbbaff80bd430182",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/index.php": {
-    "mtime": 1784086100.0,
-    "seen": 1790574738.3754232,
-    "ast_hash": "d3824fb00c76332d430950e78a12173d",
-    "semantic_hash": "d3824fb00c76332d430950e78a12173d"
+  "public_html/assets/img/banner_tacos_capital.png": {
+    "mtime": 1784088355.0,
+    "seen": 1794233171.1474073,
+    "ast_hash": "4141b7daaca24916907c572c75717132",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/indexant.php": {
-    "mtime": 1743842797.0,
-    "seen": 1790574738.3754237,
-    "ast_hash": "bbe137825f5f81d4ad9f4c5c0418d88d",
-    "semantic_hash": "bbe137825f5f81d4ad9f4c5c0418d88d"
+  "public_html/assets/img/logo.jpg": {
+    "mtime": 1785219042.0,
+    "seen": 1794233171.1474085,
+    "ast_hash": "94fc4e484c275c1f6b02c505a1d78b56",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/init.php": {
-    "mtime": 1743842797.0,
-    "seen": 1790574738.3754246,
-    "ast_hash": "cc303edd0164227f18c393cc70b15c0f",
-    "semantic_hash": "cc303edd0164227f18c393cc70b15c0f"
+  "public_html/assets/img/og-image.jpg": {
+    "mtime": 1784088355.0,
+    "seen": 1794233171.1474097,
+    "ast_hash": "9afcd395ec76329f6fc80ea85dfb1893",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/productos/detalle.php": {
-    "mtime": 1784085075.0,
-    "seen": 1790574738.375425,
-    "ast_hash": "4d76efabc61c7f31d07ed6ab8e3c8e38",
-    "semantic_hash": "4d76efabc61c7f31d07ed6ab8e3c8e38"
+  "public_html/uploads/productos/1/legacy-0-imagen_1_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474106,
+    "ast_hash": "38b4939c7ddae3f5bcb345a4bb89a385",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/productos/index.php": {
-    "mtime": 1784085075.0,
-    "seen": 1790574738.3754256,
-    "ast_hash": "a6414474a5afc3f8ad486a892198fce3",
-    "semantic_hash": "a6414474a5afc3f8ad486a892198fce3"
+  "public_html/uploads/productos/1/legacy-1-imagen_2_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474118,
+    "ast_hash": "049c3e5610ce1817a803007c541a7d7b",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/productos/todos.php": {
-    "mtime": 1784085075.0,
-    "seen": 1790574738.3754263,
-    "ast_hash": "9161255c238a41188aee5c8e75b2d0b2",
-    "semantic_hash": "9161255c238a41188aee5c8e75b2d0b2"
+  "public_html/uploads/productos/1/legacy-2-imagen_3_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474128,
+    "ast_hash": "5a8d55fbffd82868bd1be37e9df621d9",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/test_storage.php": {
-    "mtime": 1743842797.0,
-    "seen": 1790574738.3754268,
-    "ast_hash": "126e0ca779c8feb10456be53ab6f4b97",
-    "semantic_hash": "126e0ca779c8feb10456be53ab6f4b97"
+  "public_html/uploads/productos/1/legacy-3-imagen_4_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474159,
+    "ast_hash": "0f504df3b31a671a2b8f7bcdadb24467",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/assets/img/servicios/vambio_virola_y_casquillos.mp4": {
-    "mtime": 1747273594.0,
-    "seen": 1790574738.3754277,
-    "ast_hash": "16fec213feb9604f4258c27799dd78da",
-    "semantic_hash": "16fec213feb9604f4258c27799dd78da"
+  "public_html/uploads/productos/1/legacy-4-imagen_5_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147417,
+    "ast_hash": "c9a4f6ada8a2533ca83e2fba02af7420",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/1_taco_astronauta_c_o_c/videos/video_1754415603.mp4": {
-    "mtime": 1754415603.0,
-    "seen": 1790574738.3754284,
-    "ast_hash": "c6c7dc73e97c7c1deb64a1bd27accb48",
-    "semantic_hash": "c6c7dc73e97c7c1deb64a1bd27accb48"
+  "public_html/uploads/productos/10/legacy-0-imagen_1_1754420414.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147418,
+    "ast_hash": "66ced3e67c820abd62d6c61424d69da5",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/1_taco_cobra_q7/videos/video_1751051115.mp4": {
-    "mtime": 1751051115.0,
-    "seen": 1790574738.3754292,
-    "ast_hash": "b6cc107d676423463aac61b5e5846656",
-    "semantic_hash": "b6cc107d676423463aac61b5e5846656"
+  "public_html/uploads/productos/10/legacy-1-imagen_2_1754420414.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474195,
+    "ast_hash": "626d25b659c55613f76a9e02bb6592a0",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/1taco_furia_rosa/videos/video_1750429732.mp4": {
-    "mtime": 1750429732.0,
-    "seen": 1790574738.3754299,
-    "ast_hash": "c36df3a74407167cdf11e4137ffd0469",
-    "semantic_hash": "c36df3a74407167cdf11e4137ffd0469"
+  "public_html/uploads/productos/10/legacy-2-imagen_3_1754420414.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474204,
+    "ast_hash": "6e4e7106091098843cfe5816cbc7b2a0",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/1taco_preoaite_negro/videos/video_1754413982.mp4": {
-    "mtime": 1754413982.0,
-    "seen": 1790574738.3754303,
-    "ast_hash": "c94add94143740e769fd19e09867b25c",
-    "semantic_hash": "c94add94143740e769fd19e09867b25c"
+  "public_html/uploads/productos/11/legacy-0-imagen_1_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474214,
+    "ast_hash": "065485dd13fecbef42600bebc1362fcf",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/2taco_negro_cruces_blancas/videos/video_1754420414.mp4": {
-    "mtime": 1754420414.0,
-    "seen": 1790574738.375431,
-    "ast_hash": "892a3d1e32b081c6a46440f926a494e3",
-    "semantic_hash": "892a3d1e32b081c6a46440f926a494e3"
+  "public_html/uploads/productos/11/legacy-1-imagen_2_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474228,
+    "ast_hash": "048aeb4cb051e5bd764fcbdbb0d3af25",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/bolas_collapsar_marmol_negro/videos/FB_VID_4757460026492277635.mp4": {
-    "mtime": 1745104736.0,
-    "seen": 1790574738.3754325,
-    "ast_hash": "74ad06f5d1d4716845988d3a05811fd6",
-    "semantic_hash": "74ad06f5d1d4716845988d3a05811fd6"
+  "public_html/uploads/productos/11/legacy-2-imagen_3_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147424,
+    "ast_hash": "eaef58bb0865633b06b0af3a9fa9f260",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/cambio_de_casquillos/videos/20250404_115053.mp4": {
-    "mtime": 1744869459.0,
-    "seen": 1790574738.3754334,
-    "ast_hash": "16fec213feb9604f4258c27799dd78da",
-    "semantic_hash": "16fec213feb9604f4258c27799dd78da"
+  "public_html/uploads/productos/11/legacy-3-imagen_4_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147425,
+    "ast_hash": "ed741720b5a4994b6907f7e04268a693",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/taco_gramax/videos/20250423_201231.mp4": {
-    "mtime": 1745457331.0,
-    "seen": 1790574738.3754342,
-    "ast_hash": "9d4d0567b6523b6ec6ba83d81aeaf586",
-    "semantic_hash": "9d4d0567b6523b6ec6ba83d81aeaf586"
+  "public_html/uploads/productos/11/legacy-4-imagen_5_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474264,
+    "ast_hash": "710551b82c4aa025186df9c57f8d62e2",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/taco_negro_sencillo/videos/video_1752453260.mp4": {
-    "mtime": 1752453260.0,
-    "seen": 1790574738.375435,
-    "ast_hash": "4f9c12b3c9959be3a3a8c5d58ffe0f6e",
-    "semantic_hash": "4f9c12b3c9959be3a3a8c5d58ffe0f6e"
+  "public_html/uploads/productos/11/legacy-5-imagen_6_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474273,
+    "ast_hash": "1ed2b7c554efe98d7801b5c0dcbfff37",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/taco_preoaidr_3_4_2_blanco/videos/20250614_121904.mp4": {
-    "mtime": 1749922434.0,
-    "seen": 1790574738.3754356,
-    "ast_hash": "5f1a45502e8b4e28da9e533c89d9bbdc",
-    "semantic_hash": "5f1a45502e8b4e28da9e533c89d9bbdc"
+  "public_html/uploads/productos/12/legacy-0-imagen_1_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474285,
+    "ast_hash": "ff8cc065578ce0ce6e49a3123db9bcb4",
+    "semantic_hash": ""
   },
-  "public_html_legacy_20260715/storage/productos/virola_escama_de_dragon/images/20250108_132617.mp4": {
-    "mtime": 1744867934.0,
-    "seen": 1790574738.3754363,
-    "ast_hash": "96ff10673ae416c36bb444dce7c28bd6",
-    "semantic_hash": "96ff10673ae416c36bb444dce7c28bd6"
+  "public_html/uploads/productos/12/legacy-1-imagen_2_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14743,
+    "ast_hash": "dea0411f8a6e96d8edff3a85931cc852",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/12/legacy-2-imagen_3_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147431,
+    "ast_hash": "56309b7a2a5c8f39aa6882871b016722",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/12/legacy-3-imagen_4_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147432,
+    "ast_hash": "7b74f1b8d0f507041417059552809f0a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/13/legacy-0-imagen_1_1745456500.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147433,
+    "ast_hash": "2dae4dbe2fa3467fede9e5c80d9a7f82",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/13/legacy-1-imagen_2_1745456500.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474342,
+    "ast_hash": "a1a76fed8264c6fe1f59104514beebd9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/14/legacy-0-imagen_1_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474354,
+    "ast_hash": "4dd2843bd2dd5e2c3a357a61b89edcc1",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/14/legacy-1-imagen_2_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474366,
+    "ast_hash": "37e77466d3ce1f681ffaf329a4c4530f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/14/legacy-2-imagen_3_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474376,
+    "ast_hash": "41af66d6661011d7cf6022b2eaf2e2ff",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/14/legacy-3-imagen_4_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474385,
+    "ast_hash": "137a859218dd44d2adae99233270af58",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/14/legacy-4-imagen_5_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14744,
+    "ast_hash": "164dff266b99e7d3e639c66d185b9ccd",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/15/legacy-0-imagen_1_1745456227.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474411,
+    "ast_hash": "99e03bcfa976ed649b9562ffc3cfe584",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/15/legacy-1-imagen_2_1745456227.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147442,
+    "ast_hash": "83700ed2292dedb5b5762b23c9eb327d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/16/legacy-0-imagen_1_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474435,
+    "ast_hash": "6215ca8222c362db5dfda215d55cd167",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/16/legacy-1-imagen_2_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474447,
+    "ast_hash": "2725c9b856929b227f67376e21b647e7",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/16/legacy-2-imagen_3_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147446,
+    "ast_hash": "974cea408faab61830d32a8df0bc1771",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/16/legacy-3-imagen_4_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474524,
+    "ast_hash": "57fa84b9cb0cb4ef42bf6d638315fa72",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/16/legacy-4-imagen_5_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474535,
+    "ast_hash": "b282cf84ce0a87379ca7c64cc79fcd3e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/17/legacy-0-IMG-20250419-WA0032.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474545,
+    "ast_hash": "2f41b710979b7aed09445fb2506264b5",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/17/legacy-1-IMG-20250419-WA0033.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474557,
+    "ast_hash": "9277f2bdc905c79d52a123a1e1a0ce05",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/17/legacy-2-b91717eefabee9c5da59d9d7aee76017.w300.h300.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147457,
+    "ast_hash": "a252e5efadaa0efa92c4845d1e2d552e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/18/legacy-0-imagen_1_1744423854.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474578,
+    "ast_hash": "676f281419862cc3fac03eb92d25457a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/19/legacy-0-imagen_1_1744416935.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147459,
+    "ast_hash": "c7c49fc0741e7cdbdb75d3dcced3854c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/2/legacy-0-imagen_1_1754415603.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474605,
+    "ast_hash": "3339fe3a69b35d0577caadbe9ca54ea9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/2/legacy-1-imagen_2_1754415603.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474617,
+    "ast_hash": "dedddc1ddfb54057be706b1e7c9e0c0a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/2/legacy-2-imagen_3_1754415603.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1474626,
+    "ast_hash": "db96ca79278408d8165f781aa3bc3872",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/20/legacy-0-imagen_1_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474633,
+    "ast_hash": "023a424d4ffab7398a97add8851f3fc4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/20/legacy-1-imagen_2_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474643,
+    "ast_hash": "1f49e31826d319934e9cb4ceb3b4f359",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/20/legacy-2-imagen_3_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474655,
+    "ast_hash": "38fb441ce882a9b58be0b822a0f4c016",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/20/legacy-3-imagen_4_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474664,
+    "ast_hash": "2bdeeaba8dec7228ef15b70a8722fbd0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/21/legacy-0-imagen_1_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474676,
+    "ast_hash": "098520535749148f1e0a5b78c5a49d07",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/21/legacy-1-imagen_2_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474686,
+    "ast_hash": "71103ebe70ef91af74539997e65e4d07",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/21/legacy-2-imagen_3_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474695,
+    "ast_hash": "a2a71b370ea60bbbd70a3ecba4cf1d7c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/21/legacy-3-imagen_4_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474705,
+    "ast_hash": "43e276044bc85df01930db9f53592ae3",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/22/legacy-0-20250510_121455.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147472,
+    "ast_hash": "1067e7e4dada720331109ec2afbc0922",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/22/legacy-1-20250510_121502.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147473,
+    "ast_hash": "f581fd49e7f51fdec3023385cfa64882",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/22/legacy-2-20250510_121520.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474745,
+    "ast_hash": "7d4605bb4e5b9182997194ee9ded1803",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/22/legacy-3-20250510_121532.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474755,
+    "ast_hash": "2ebcc74cdba94993995c80c203398c43",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/23/legacy-0-imagen_1_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474764,
+    "ast_hash": "4893d01298479008ca4326787996ec66",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/23/legacy-1-imagen_2_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474779,
+    "ast_hash": "199e4fcaeb17d3a886175bdec67adc18",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/23/legacy-2-imagen_3_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147479,
+    "ast_hash": "addaf77d9660b6af5d26997346d2614a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/23/legacy-3-imagen_4_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.14748,
+    "ast_hash": "2778c2b98d46980603654aed6f2d169a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/23/legacy-4-imagen_5_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474814,
+    "ast_hash": "b753d55247357a96ea505fa116136a6b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/24/legacy-0-imagen_1_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474822,
+    "ast_hash": "c3f04e4a8fc3b7a4879ec4770a3d7eb9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/24/legacy-1-imagen_2_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147483,
+    "ast_hash": "a7a866787d3a9337cd6b60bb00beb61c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/24/legacy-2-imagen_3_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147484,
+    "ast_hash": "3020c7a0c9c0b182c53f2c182a85433b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/24/legacy-3-imagen_4_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474853,
+    "ast_hash": "a2dd9e916b2ef0d1c945ef297987526f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/25/legacy-0-imagen_1_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474864,
+    "ast_hash": "370339383be7c3c2c47214bb5470f390",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/25/legacy-1-imagen_2_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474874,
+    "ast_hash": "5a84b20937f767a4c00c047d488c639c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/25/legacy-2-imagen_3_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474886,
+    "ast_hash": "82b27e547469f338eaf2fa64f439217a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/25/legacy-3-imagen_4_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474895,
+    "ast_hash": "633e36008ad49d9dd4725132b567ca7f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/26/legacy-0-20250510_121434.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474907,
+    "ast_hash": "d8303231a08f42a5be54f741342b1f38",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/26/legacy-1-20250510_121444.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147492,
+    "ast_hash": "6742e261ccc38cb0d3ec447dfdfca311",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-0-imagen_1_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147493,
+    "ast_hash": "b42940f9a4dc3f3f4a2d059582f5005b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-1-imagen_2_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474938,
+    "ast_hash": "44e31ea40f0364b69655d2ff96e161f9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-2-imagen_3_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474946,
+    "ast_hash": "b757068993bd2a7d545833ebda0d4770",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-3-imagen_4_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1474957,
+    "ast_hash": "2af2d3ab381f8e1d02faf679d485c89c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-4-imagen_5_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147497,
+    "ast_hash": "fcd32f2dec2e7992a04e278f375fe76e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-5-imagen_6_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147498,
+    "ast_hash": "4e0a9ef0485f93a7a244d853b29a6277",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/27/legacy-6-imagen_7_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147499,
+    "ast_hash": "71817e24d8466d8599bd1d56089d6f2d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-0-20241016_152911.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1475,
+    "ast_hash": "18391c3f17931f4185789ce811446c09",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-1-20241016_152929.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147501,
+    "ast_hash": "3dcccd373d0bbba07653abc72000298a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-10-20250108_125728.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475022,
+    "ast_hash": "372a588703b36bdc0570deda6507841f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-11-20250108_130651.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475034,
+    "ast_hash": "53d477fe3e3e7d63cc9de453c030d996",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-12-20250108_133016.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475046,
+    "ast_hash": "3033b4625a3e5ef9b07887ce026125fd",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-13-Imagen de WhatsApp 2025-04-11 a las 14.55.01_00a924dc.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475058,
+    "ast_hash": "57c5f88e37541dcbc115545a303ded7d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-2-20241016_153033.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1475077,
+    "ast_hash": "baa2093c0f5f79d29b8f0df1eaa53542",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-3-20241016_153053.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147509,
+    "ast_hash": "9ceafb1302e5cc484306446f69f2c3cf",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-4-20241016_153116.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1475103,
+    "ast_hash": "5d0708cef25015f382a62e9cf2cd153c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-5-20241026_125416.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1475115,
+    "ast_hash": "903784cea4db9b21ee82eee0d35861c2",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-6-20241026_125420.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147513,
+    "ast_hash": "2ef4a2d8c27f2453b839de532fef3986",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-7-20241114_173638.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1475139,
+    "ast_hash": "e3b19c648b4792afbdc0bdd25b07c091",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-8-20250105_195620.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475148,
+    "ast_hash": "68c02f8bdf254198f9cdf09b813076ae",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/28/legacy-9-20250108_104042.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475163,
+    "ast_hash": "0fea28ee21be8176342665910d3dc658",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/29/legacy-0-imagen_1_1750206129.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475196,
+    "ast_hash": "e85cc4e5f933e5c8686a4496b17d0baa",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-0-imagen_1_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475208,
+    "ast_hash": "8a79e1ea97444d99e8fb6e0049ba3d0c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-1-imagen_2_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147522,
+    "ast_hash": "edf58801bba373e8199a9bce24f7fb7d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-2-imagen_3_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475232,
+    "ast_hash": "ff98d15e41aa08c65170865d11defea1",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-3-imagen_4_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147524,
+    "ast_hash": "5e157058301d0ac47b96b9a67c2eee42",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-4-imagen_5_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475253,
+    "ast_hash": "4612f533ba4e311500c1d256736e6ea6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-5-imagen_6_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475265,
+    "ast_hash": "0ccc758bdd19be010f455f3ee4c050b6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-6-imagen_7_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475277,
+    "ast_hash": "0fcd84d85e8d3af353b760652d80196a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-7-imagen_8_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475286,
+    "ast_hash": "9af13c132e31ab1851fdf641899a64c9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/3/legacy-8-imagen_9_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14753,
+    "ast_hash": "9ef4c0caa33d86d119ec84b50e097c01",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-0-imagen_10_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147531,
+    "ast_hash": "945e4a30ff938f4fb289d7dfd5ec6fc0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-1-imagen_1_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475322,
+    "ast_hash": "b180df8bfae43fb8797c1a9f62856915",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-2-imagen_2_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475334,
+    "ast_hash": "495e03763f46036389b3fdda9225d486",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-3-imagen_3_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147535,
+    "ast_hash": "0152500fe63e5828f91708a16f003798",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-4-imagen_4_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475358,
+    "ast_hash": "7aeb985612b3715ed44ecffd7d08a56f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-5-imagen_5_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147537,
+    "ast_hash": "2b21f466e2adc154635e6eec6bd67552",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-6-imagen_6_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147538,
+    "ast_hash": "9b08776ab6a5ca7d3ba194d9f5beef26",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-7-imagen_7_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475391,
+    "ast_hash": "1ed489da2982b20c73cd0af5285e4091",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-8-imagen_8_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475406,
+    "ast_hash": "3f7a66f612122eb47c9ecb028765bf3a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/30/legacy-9-imagen_9_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475422,
+    "ast_hash": "61d235acf0668bdede0532bd52f82511",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/31/legacy-0-imagen_1_1744416512.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475437,
+    "ast_hash": "d68719f43133d793684483c4e40ec1bd",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/32/legacy-0-imagen_1_1754419361.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475446,
+    "ast_hash": "c75f2d011242095c931d5d6948df0f7f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/33/legacy-0-imagen_1_1744417401.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147546,
+    "ast_hash": "84a8b8b337e46c5428f4c2af5588e40c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/34/legacy-0-imagen_1_1754419139.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475468,
+    "ast_hash": "17c3a39db906d868dc50157cefc8e668",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/35/legacy-0-imagen_1_1754419304.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475482,
+    "ast_hash": "b8ae752fe4bdc50760fbfd1d5ee43a1a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/36/legacy-0-imagen_1_1754419230.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475494,
+    "ast_hash": "2f1fde33d533c223d88fcdd50c7929bd",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/37/legacy-0-imagen_1_1744416447.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475506,
+    "ast_hash": "09ae0763f6b4047fd39c4b4dfdb7f4a6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/38/legacy-0-imagen_1_1745456467.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475515,
+    "ast_hash": "8c8380f8d343e84b0c3c8336e3ba6ba0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/38/legacy-1-imagen_2_1745456467.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475527,
+    "ast_hash": "dfbdfec0f292fcdf045ffccf05dfc32d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/39/legacy-0-imagen_1_1744868962.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475537,
+    "ast_hash": "2f9b6245a8dc83e4f7008d060a3a6854",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/39/legacy-1-imagen_2_1744868962.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475549,
+    "ast_hash": "bbf3e91e5561d0785909eb08d9d65bcb",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/39/legacy-2-imagen_3_1744868962.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475558,
+    "ast_hash": "9121aa196c9cbd8827fbe2323df87995",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/4/legacy-0-imagen_1_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147557,
+    "ast_hash": "6ed9d6259cbc992a979a6817ae9f92e8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/4/legacy-1-imagen_2_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475582,
+    "ast_hash": "718879e4f3b4b42d5adc80ef9694c4e4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/4/legacy-2-imagen_3_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475592,
+    "ast_hash": "e1d3c41e5371a26b7ac0e586adbdc7a6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/4/legacy-3-imagen_4_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475601,
+    "ast_hash": "eb9e5f2a8b296acaf7ee4791424843e5",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/4/legacy-4-imagen_5_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475618,
+    "ast_hash": "921a19fbe02d95ef42cc5ff0ff26a944",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/4/legacy-5-imagen_6_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1475627,
+    "ast_hash": "c7571cf3a045e643d83b6c7131416779",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/40/legacy-0-imagen_1_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147564,
+    "ast_hash": "4ab27490744d5d9130cc2326cb25f060",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/40/legacy-1-imagen_2_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475654,
+    "ast_hash": "5a813b81c32aac2547e72a9e1ab167e9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/40/legacy-2-imagen_3_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475663,
+    "ast_hash": "55176e81f04c8048f8157881db0d9ccb",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/40/legacy-3-imagen_4_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475673,
+    "ast_hash": "6bf65f571a775341b4e287a15a3a9469",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/41/legacy-0-imagen_1_1745457062.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475687,
+    "ast_hash": "835cb224201ff6faae960113c49b6a9f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/42/legacy-0-IMG-20250419-WA0027.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475697,
+    "ast_hash": "1f04fabe20ff84ffcf9a7ee49d8eee34",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/42/legacy-1-IMG-20250419-WA0029.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475708,
+    "ast_hash": "603df527cf86d2221f443f34fe41eb5f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/43/legacy-0-imagen_1_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475723,
+    "ast_hash": "74b53c39f5577802cdcad21a8f86ba59",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/43/legacy-1-imagen_2_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475735,
+    "ast_hash": "1b4dc89619a478a1400f4ac9361d7619",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/43/legacy-2-imagen_3_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475744,
+    "ast_hash": "d895c1723db7c2e9c8c6d2e388d3cc78",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/43/legacy-3-imagen_4_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475759,
+    "ast_hash": "11d2093b3b111d5c681b082815b47a6a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/43/legacy-4-imagen_5_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475768,
+    "ast_hash": "2d0da4586b7653e2b65a643acc9cd709",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-0-imagen_12_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475778,
+    "ast_hash": "739e073894fe43f9d72c8b63a899dfa4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-1-imagen_13_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475792,
+    "ast_hash": "55b494218597ec77db9972f442b069cd",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-10-imagen_3_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475801,
+    "ast_hash": "2fd14519a35cade1fa7db6d807be3909",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-11-imagen_4_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147581,
+    "ast_hash": "1ba66d3a927505b5dc866eababd6eccf",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-12-imagen_5_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475823,
+    "ast_hash": "9ded604bea3ff09b7d98335d831db193",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-13-imagen_6_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475832,
+    "ast_hash": "c73e3b909b1709a2232f0b903853128d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-14-imagen_7_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475842,
+    "ast_hash": "5b43996610a79bda2c1bd7ae74244a39",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-15-imagen_8_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475854,
+    "ast_hash": "15163946690eac20801e05fbb5f92a42",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-16-imagen_9_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475863,
+    "ast_hash": "3f14d0ba7ea7af90c41c187229873bf3",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-2-imagen_14_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475873,
+    "ast_hash": "7ef25a8813091b82086824bc14a8c985",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-3-imagen_15_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475883,
+    "ast_hash": "d167d7a71af7962819804c79ef831375",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-4-imagen_16_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475894,
+    "ast_hash": "2b8ad2a4638f63790929474dee27ac47",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-5-imagen_17_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475904,
+    "ast_hash": "a4694598c5627b68ccaca62cf03d40e8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-6-imagen_18_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475914,
+    "ast_hash": "e799e1df438d7bd88cd237e265b82222",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-7-imagen_19_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1475928,
+    "ast_hash": "81eb4d0913d8cffaa784832098fb1bc3",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-8-imagen_1_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475935,
+    "ast_hash": "3175cfaf21ab0f4596128d6c74d93140",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/44/legacy-9-imagen_2_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475945,
+    "ast_hash": "f0ecf2759523cda7af768d3859750a5f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/45/legacy-0-imagen_1_1745452947.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147596,
+    "ast_hash": "49423825c7f44f28f42537596f12b038",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/45/legacy-1-imagen_2_1745452947.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475968,
+    "ast_hash": "02114ebc22bb50bc7827aeecee3c8df4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-0-imagen_1_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147598,
+    "ast_hash": "2dd57a0c497de0ad8bdc0a1e42d2a6e8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-1-imagen_2_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1475995,
+    "ast_hash": "52deb10ac0fec4bbfce1de49e659f467",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-2-imagen_3_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476004,
+    "ast_hash": "bb6fc45505f7475b2af7a09cb4a9b30c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-3-imagen_4_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476014,
+    "ast_hash": "d99702c41500e4093649e25c8ed31afe",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-4-imagen_5_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476028,
+    "ast_hash": "f56bc4186779eeac7cc64f22476e385c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-5-imagen_6_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147604,
+    "ast_hash": "f45cb552b5a7249ac40c81d0ae8388a4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-6-imagen_7_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476052,
+    "ast_hash": "50dd55134f6c86d59403ec36c00d9185",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-7-imagen_8_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476064,
+    "ast_hash": "9da190c39d14e6bcefcae94f5135702c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/46/legacy-8-imagen_9_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476076,
+    "ast_hash": "66ae77d8a11c080bd35adebe2dee3ea6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/47/legacy-0-imagen_1_1745556083.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476085,
+    "ast_hash": "a74209d84a44613994043e0693f7dac5",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/47/legacy-1-imagen_2_1745556083.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476097,
+    "ast_hash": "c6d59d5ed2a1bc492d74f3e725ede47d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/47/legacy-2-imagen_3_1745556083.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476107,
+    "ast_hash": "3f308e52280aa2588c8ce40216165d07",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/48/legacy-0-imagen_1_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476119,
+    "ast_hash": "a9ca49faaf5f3efd5c8e4f88598a623b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/48/legacy-1-imagen_2_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476128,
+    "ast_hash": "6e806583194c2a096e66ab84088dd4f6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/48/legacy-2-imagen_3_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147614,
+    "ast_hash": "02ffe3e2048f138df79ecf697bbb492c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/48/legacy-3-imagen_4_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147615,
+    "ast_hash": "f0697227c0cdb5a24456cae9b2f009a2",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/49/legacy-0-imagen_1_1745452855.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147616,
+    "ast_hash": "6f29910e3eba3e06a32b7ca4bcbc7d5a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/49/legacy-1-imagen_2_1745452855.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147617,
+    "ast_hash": "9eae66c495a0749237dcf08cf4856e78",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/5/legacy-0-IMG-20250805-WA0028.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1476183,
+    "ast_hash": "7c8c631a88b0a295dc482338ac6733ba",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/5/legacy-1-IMG-20250805-WA0029.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1476195,
+    "ast_hash": "4b67d06cc3650711d9924dc67b47bc6b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/5/legacy-2-IMG-20250805-WA0030.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1476207,
+    "ast_hash": "8b5a9ebe28f20074fb15476550395aa8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-0-imagen_10_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476219,
+    "ast_hash": "867d7ea1d6e5c08bfdd76155acab183b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-1-imagen_1_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147623,
+    "ast_hash": "bcc4ae889fb6b7d294e1e846d9af12c2",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-2-imagen_2_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476243,
+    "ast_hash": "71d64081f5fa71f0b95568275371acc3",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-3-imagen_3_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476254,
+    "ast_hash": "b0555416ffd280e23bcc4948b9e874de",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-4-imagen_4_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476266,
+    "ast_hash": "e77d17c82e541e14bed705c7c7aaa1d7",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-5-imagen_5_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476278,
+    "ast_hash": "0c38940d532bdc3d48158668c57be51e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-6-imagen_6_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147629,
+    "ast_hash": "767eaf7fff672da3c326fc6c4d2bc274",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-7-imagen_7_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.14763,
+    "ast_hash": "c92b3a2397daf7fe2844dcbb799ee7d6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-8-imagen_8_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476314,
+    "ast_hash": "ea1801c63c33aab783d156e591d88a08",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/50/legacy-9-imagen_9_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476324,
+    "ast_hash": "fa0b7fb07aa6a164525025e6c7bf16ff",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/51/legacy-0-imagen_1_1745454104.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476333,
+    "ast_hash": "cb1aa4d60c8c1d6b0b0efbb56eae7a5a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/51/legacy-1-imagen_2_1745454104.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147635,
+    "ast_hash": "b9553c520f4d0e6646e4b89038638011",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/51/legacy-2-imagen_3_1745454104.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147636,
+    "ast_hash": "c742de5efd405c8d3873a69a29c7e980",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-0-20250514_171445.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147637,
+    "ast_hash": "fd743fe3ad1257504afba6457597c386",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-1-20250514_171454.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147638,
+    "ast_hash": "1e05588f9a4733f9491263d9a8f0ad15",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-2-20250514_171506.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476393,
+    "ast_hash": "285dcf615c534d0b349dfb28517bf37e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-3-20250514_171517.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476402,
+    "ast_hash": "56d3507276c2d4af84521ab14daa54b8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-4-20250514_171536.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476417,
+    "ast_hash": "0058500e812e5b46d0c2fa27aff973c4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-5-20250514_171542.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476426,
+    "ast_hash": "484cb14b6f719db253654b43b635245f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-6-20250514_171612.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476436,
+    "ast_hash": "8b4097c5eb35c6fcf73037888ac001fe",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/52/legacy-7-IMG-20250514-WA0032.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147645,
+    "ast_hash": "edbb3583bfe84e01b8b90d2d4a5cdf53",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/53/legacy-0-20250502_143131.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476457,
+    "ast_hash": "6a6af8d46a9c564a8567b87e32bf1f07",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/53/legacy-1-20250502_143135.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476471,
+    "ast_hash": "7745c7439b459a362f18e721652317a4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/53/legacy-2-20250502_143139.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476483,
+    "ast_hash": "3cb2dccd1618c45e06fc84688d89c92a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/53/legacy-3-20250502_143142.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476495,
+    "ast_hash": "acf49b32318b32f5ba6a15586f81ec1b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/53/legacy-4-20250502_143147.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1476507,
+    "ast_hash": "94ae990c486fbb249612777c6aeb16f8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/53/legacy-5-20250502_143155.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147652,
+    "ast_hash": "42cd426912263f033179330513eb6112",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/54/legacy-0-imagen_1_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147653,
+    "ast_hash": "1c611a23281984eeaa2866256df40aaa",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/54/legacy-1-imagen_2_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476543,
+    "ast_hash": "6b8a866fbc998f9157a5c33fe0d8cb10",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/54/legacy-2-imagen_3_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476555,
+    "ast_hash": "d1a6eadf62c4a41bc79a94594c34fdd0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/54/legacy-3-imagen_4_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476567,
+    "ast_hash": "93bf6d6531133c37693a386418c1aa5f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/54/legacy-4-imagen_5_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476576,
+    "ast_hash": "fcb69612cacb4637bfef67bcdf388a2b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/54/legacy-5-imagen_6_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476588,
+    "ast_hash": "5b7c2e745f6c36772ff10ca7a0b52985",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/55/legacy-0-imagen_1_1747168123.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.14766,
+    "ast_hash": "907010b141685755ddc0fc116a13e513",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/55/legacy-1-imagen_2_1747168123.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147661,
+    "ast_hash": "efd9a0ba054fd7d6ca544e367549a909",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/55/legacy-2-imagen_3_1747168123.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476626,
+    "ast_hash": "7d2bfaa038d066faa268b802132d7a19",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/56/legacy-0-20250423_201245.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476636,
+    "ast_hash": "baaef243f218a0851f85d0e6c4f6ed66",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/56/legacy-1-20250423_201249.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476648,
+    "ast_hash": "1a7f9c711767c0a347718a42cd74fe7a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/56/legacy-2-20250423_201305.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147666,
+    "ast_hash": "53f731f47e6beb6aacdf9f1f0785e92a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/56/legacy-3-20250423_201313.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147667,
+    "ast_hash": "89a976475b1819e4f584e3630bd87982",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/56/legacy-4-20250423_201316.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147668,
+    "ast_hash": "ae34dd74f27623c1ef896565501c188e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-0-imagen_1_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147669,
+    "ast_hash": "1810769ee306020ec186453c5515c468",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-1-imagen_2_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476703,
+    "ast_hash": "972bf1e66da2a21598c01d367a88c37b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-2-imagen_3_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476715,
+    "ast_hash": "fa292b642ff02ed32b7c165c1711c04d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-3-imagen_4_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476727,
+    "ast_hash": "dda0a5daba24595223eafd246693b8ed",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-4-imagen_5_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476736,
+    "ast_hash": "e125762d4615e88578d105313fb0c9d8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-5-imagen_6_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476748,
+    "ast_hash": "2553f3e458093263dcf6c247a69ca2e8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-6-imagen_7_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147676,
+    "ast_hash": "93e41a1d770bf634dadff277b331e1f4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/57/legacy-7-imagen_8_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147677,
+    "ast_hash": "623e1df4d8bf7e832d0d43b3d537f21c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-0-imagen_10_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147678,
+    "ast_hash": "fddcc04c3f7e22eeb6a2f3bdc7d85635",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-1-imagen_11_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476793,
+    "ast_hash": "d436a102c9df41e52de67ef5365d3467",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-10-imagen_1_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476808,
+    "ast_hash": "9b7dcf834d38b7c417c24eff11b90335",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-11-imagen_20_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476817,
+    "ast_hash": "b7e1a7aaedaa6e7393bb628ca284746d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-12-imagen_2_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476831,
+    "ast_hash": "639fe90d206fb6f7434a180da916b0b0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-13-imagen_3_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.147684,
+    "ast_hash": "ee017abcf0fc9bd19a2c1e3c04b55246",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-14-imagen_4_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476853,
+    "ast_hash": "d1705c1d04de3bb99ac1dfda1885296d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-15-imagen_5_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476865,
+    "ast_hash": "f54f3b208167a9a89861f23017144648",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-16-imagen_6_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476874,
+    "ast_hash": "c833ad6f24f915fd9905736a6571e976",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-17-imagen_7_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476884,
+    "ast_hash": "e0f1ab6e81e2baf9afd9ad1e6aad85ec",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-18-imagen_8_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476896,
+    "ast_hash": "5cc59b4c90dec33f7fa0e09163a170a0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-19-imagen_9_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476903,
+    "ast_hash": "7c84a0494fc9d49166e7f792e61a2b97",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-2-imagen_12_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476912,
+    "ast_hash": "16fec24eee04377b7f7b243658eb60db",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-3-imagen_13_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476922,
+    "ast_hash": "82ce76e644d23c32ff12a42553a0bba4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-4-imagen_14_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476934,
+    "ast_hash": "4793bf0ac943a6d18cfadc3b4b1502cf",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-5-imagen_15_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476943,
+    "ast_hash": "182e1283b82e53c0b4e57387d84db710",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-6-imagen_16_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476955,
+    "ast_hash": "924b7adcd3a87ddf57710f5679a5b45a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-7-imagen_17_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476967,
+    "ast_hash": "b22910628be66d065dd11daed06a89b6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-8-imagen_18_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476977,
+    "ast_hash": "98edccb99bdb31d50c8726feecdd1e2d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/58/legacy-9-imagen_19_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476986,
+    "ast_hash": "85da96db04ea973d81c11ae2e9bfa53b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/59/legacy-0-20250107_231951.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1476996,
+    "ast_hash": "cc1dfc13aaa28b3bde52d46763927a85",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/59/legacy-1-20250327_170744.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477005,
+    "ast_hash": "26dbb6c3d80fa00edb343682b17ea944",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/6/legacy-0-imagen_1_1754857815.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477017,
+    "ast_hash": "077ce17ee0b193aefbf981f08f8fe78c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/6/legacy-1-imagen_2_1754857815.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477027,
+    "ast_hash": "418e5c8a5ce5202f9fd790fea9d2767f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/6/legacy-2-imagen_3_1754857815.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147704,
+    "ast_hash": "d08785a0a604125dba6ec8d174ebc826",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/60/legacy-0-20250714_130214.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477048,
+    "ast_hash": "84729577f72f978717a5c76e98357732",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/60/legacy-1-20250714_130240.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147706,
+    "ast_hash": "a88476b0a1c025fbf1d3b75c3bc3c01d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/60/legacy-2-20250714_132638.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477072,
+    "ast_hash": "179af678ba91530222ceeae85ca78b7f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/60/legacy-3-20250714_132640.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477084,
+    "ast_hash": "5983ee7162049630c0cd5b87f88a0a2b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/60/legacy-4-20250714_132643.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477094,
+    "ast_hash": "a4e4b1dd0ada3310bcda7b644139ede2",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/60/legacy-5-20250714_132647.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477108,
+    "ast_hash": "9b91ac6fe4f3430a11356f778bed7813",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-0-20250614_121943.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477118,
+    "ast_hash": "8e5a6e3d08a62b389269748fa365e114",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-1-20250614_121948.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147715,
+    "ast_hash": "1ffaf724f6334a9c6a3017d3bef431d0",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-2-20250614_121951.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147716,
+    "ast_hash": "82d9f74b242bd3a6ecd70fa0e5c22b6c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-3-20250614_121953.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477175,
+    "ast_hash": "0649e72ef7457756ea0037005122dfe8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-4-20250614_122017.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477184,
+    "ast_hash": "d381c768a1800ce661fd876c289c7ba4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-5-20250614_122021.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477194,
+    "ast_hash": "f04e720af694ca12064e3c42a49044a2",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/61/legacy-6-20250614_122024.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477208,
+    "ast_hash": "50633d2e5181c25914a90d6f4451c5b7",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-0-imagen_1_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147722,
+    "ast_hash": "1a9bb4ec5fc6d0cc5f5283764a302c68",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-1-imagen_2_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147723,
+    "ast_hash": "b579918ad9c72917a18528a575dd939b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-2-imagen_3_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477244,
+    "ast_hash": "c45962d61480f7ed27be72c70d53190b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-3-imagen_4_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477253,
+    "ast_hash": "f3e549ff98e9ba446c8d0483b68b677e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-4-imagen_5_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477263,
+    "ast_hash": "58478b9fa9e022e1ae6f44722a880f3d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-5-imagen_6_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477273,
+    "ast_hash": "b4d5234219ed9466bfccfaa0b90c06e5",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-6-imagen_7_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477287,
+    "ast_hash": "d1e04404876fd677d968912b9d433502",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/62/legacy-7-imagen_8_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477296,
+    "ast_hash": "44e2c7d58220cbc5e9e3451125d0428c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/63/legacy-0-imagen_1_1745556472.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477306,
+    "ast_hash": "dc78efc8b19f20c4d7a445c540041c92",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/63/legacy-1-imagen_2_1745556472.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477318,
+    "ast_hash": "0cd072290d48e7c243351946f2454b62",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/63/legacy-2-imagen_3_1745556472.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147733,
+    "ast_hash": "22d5c6f26c0d88350b0badb93c0e2105",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/64/legacy-0-imagen_1_1744417013.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147734,
+    "ast_hash": "5ad153fc2a63e98951af640be5e87116",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/65/legacy-0-imagen_1_1744416384.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147735,
+    "ast_hash": "26db006a41960d833ea1f0512ece46c4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-0-imagen_10_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147736,
+    "ast_hash": "c463797026ce5ac0f44d4ecd4ed0e011",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-1-imagen_1_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477373,
+    "ast_hash": "8973509928aee2ecd301996524db7554",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-2-imagen_2_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477385,
+    "ast_hash": "806229990d6f7dbce9983b9737222209",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-3-imagen_3_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477396,
+    "ast_hash": "73e17de322a41aae22c7dd5236d7cf4d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-4-imagen_4_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477406,
+    "ast_hash": "3d583058342627b56f4a0fff5b8d7de4",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-5-imagen_5_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477418,
+    "ast_hash": "0c17fcbf2b9dff0f5db5356033826c30",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-6-imagen_6_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477427,
+    "ast_hash": "60539b6bffb53cb4618ed9c4fa69d560",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-7-imagen_7_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477437,
+    "ast_hash": "f09fb73a9db20cce18a79ba78a453d70",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-8-imagen_8_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477451,
+    "ast_hash": "f6caf0821295a4a177e66af2d11b6d78",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/66/legacy-9-imagen_9_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.147746,
+    "ast_hash": "faea1e239c6dcf94623329a92432d7b9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-0-IMG-20250805-WA0088.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477473,
+    "ast_hash": "fde31622a461e2a0afdec5709770f989",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-1-Screenshot_20240816_105337_Temu.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1477487,
+    "ast_hash": "cb5150a4f85a6460929d41e14b762fbc",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-2-Screenshot_20240816_105344_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1477497,
+    "ast_hash": "0fb6c9b3000cd40c24c2f3b459fcab3a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-3-Screenshot_20240816_105349_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1477509,
+    "ast_hash": "cd73582ddc4eb2a69ee3739ce4ee930a",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-4-Screenshot_20240816_105353_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1477523,
+    "ast_hash": "33dfeb84935c0e036ffca7cef4303443",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-5-Screenshot_20240816_105357_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1477535,
+    "ast_hash": "fd1af26186050296fcf7951ed5fedef3",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-6-Screenshot_20240816_105402_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1477547,
+    "ast_hash": "bab8a7717b8412a843eded0d7f2c2925",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/67/legacy-7-Screenshot_20250204_140128_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.147756,
+    "ast_hash": "874feb12d4c149692e95fd4d1005921b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/68/imagen-0-5df5f3393405.webp": {
+    "mtime": 1784094632.0,
+    "seen": 1794233171.1477573,
+    "ast_hash": "807794f03a951f1b0d79e399535bd529",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/68/imagen-0-5df5f3393405_thumb.webp": {
+    "mtime": 1784094632.0,
+    "seen": 1794233171.1477585,
+    "ast_hash": "bfa240ee2dd097d455f7900db16ca0be",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/68/imagen-1-39f64fa6936c.webp": {
+    "mtime": 1784094634.0,
+    "seen": 1794233171.1477597,
+    "ast_hash": "b751b3ff9a34e61a15112d161714dbbc",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/68/imagen-1-39f64fa6936c_thumb.webp": {
+    "mtime": 1784094634.0,
+    "seen": 1794233171.1477609,
+    "ast_hash": "c9234d8b7555571c08982879fea817f6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/68/imagen-2-b46217c2207e.webp": {
+    "mtime": 1784094636.0,
+    "seen": 1794233171.147762,
+    "ast_hash": "f90ea882e8181282c0b14d578fca7fa8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/68/imagen-2-b46217c2207e_thumb.webp": {
+    "mtime": 1784094636.0,
+    "seen": 1794233171.1477635,
+    "ast_hash": "6243cf35be5fda017bfb233306f753c9",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/7/legacy-0-imagen_1_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477644,
+    "ast_hash": "540abf74ae2629ee0ca2f5ecb1865599",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/7/legacy-1-imagen_2_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477654,
+    "ast_hash": "f3ff80fb3fba8f8dfc3bc82c4d20c899",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/7/legacy-2-imagen_3_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477666,
+    "ast_hash": "27701aec74ee97f3fc07ff49ab0c8060",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/7/legacy-3-imagen_4_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477675,
+    "ast_hash": "2fea0c2e84ebe24efe10d6e1671178f7",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/7/legacy-4-imagen_5_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477687,
+    "ast_hash": "36845d193a62dcb3a483dcb9a21bb3d6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/7/legacy-5-imagen_6_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477702,
+    "ast_hash": "903784cea4db9b21ee82eee0d35861c2",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-0-imagen_10_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477716,
+    "ast_hash": "71e9392c88f1aa476dbe30c3ae772ed6",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-1-imagen_11_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147773,
+    "ast_hash": "e70edbacd4669035bc8a3269acf4811c",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-10-imagen_9_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477742,
+    "ast_hash": "6885633d522e5530947c852134115c0f",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-2-imagen_1_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477754,
+    "ast_hash": "79c22c3e7c6ed08828d6be19192b0530",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-3-imagen_2_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477768,
+    "ast_hash": "f5c869bf2da7d471138915f71884882d",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-4-imagen_3_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477776,
+    "ast_hash": "39959da74a058f36b0a761d816deeddd",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-5-imagen_4_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477787,
+    "ast_hash": "9902c5d0e6376428be7eed74d0648513",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-6-imagen_5_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14778,
+    "ast_hash": "bddc97cc4feae2d2141df14567d087d1",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-7-imagen_6_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147781,
+    "ast_hash": "ce03053a7969faeb15b69555f5c4169e",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-8-imagen_7_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477818,
+    "ast_hash": "5aa26261c13ab8125d9409ac9df84033",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/8/legacy-9-imagen_8_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477833,
+    "ast_hash": "12a24575fba02f95ab5adb36679c328b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/9/legacy-0-imagen_1_1754413982.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477842,
+    "ast_hash": "8b5a9ebe28f20074fb15476550395aa8",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/9/legacy-1-imagen_2_1754413982.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477852,
+    "ast_hash": "4b67d06cc3650711d9924dc67b47bc6b",
+    "semantic_hash": ""
+  },
+  "public_html/uploads/productos/9/legacy-2-imagen_3_1754413982.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477861,
+    "ast_hash": "7c8c631a88b0a295dc482338ac6733ba",
+    "semantic_hash": ""
+  },
+  "uploads/productos/1/legacy-0-imagen_1_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477873,
+    "ast_hash": "38b4939c7ddae3f5bcb345a4bb89a385",
+    "semantic_hash": ""
+  },
+  "uploads/productos/1/legacy-1-imagen_2_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477885,
+    "ast_hash": "049c3e5610ce1817a803007c541a7d7b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/1/legacy-2-imagen_3_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477892,
+    "ast_hash": "5a8d55fbffd82868bd1be37e9df621d9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/1/legacy-3-imagen_4_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477907,
+    "ast_hash": "0f504df3b31a671a2b8f7bcdadb24467",
+    "semantic_hash": ""
+  },
+  "uploads/productos/1/legacy-4-imagen_5_1750291806.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477916,
+    "ast_hash": "c9a4f6ada8a2533ca83e2fba02af7420",
+    "semantic_hash": ""
+  },
+  "uploads/productos/10/legacy-0-imagen_1_1754420414.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477926,
+    "ast_hash": "66ced3e67c820abd62d6c61424d69da5",
+    "semantic_hash": ""
+  },
+  "uploads/productos/10/legacy-1-imagen_2_1754420414.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477938,
+    "ast_hash": "626d25b659c55613f76a9e02bb6592a0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/10/legacy-2-imagen_3_1754420414.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147795,
+    "ast_hash": "6e4e7106091098843cfe5816cbc7b2a0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/11/legacy-0-imagen_1_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147796,
+    "ast_hash": "065485dd13fecbef42600bebc1362fcf",
+    "semantic_hash": ""
+  },
+  "uploads/productos/11/legacy-1-imagen_2_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477973,
+    "ast_hash": "048aeb4cb051e5bd764fcbdbb0d3af25",
+    "semantic_hash": ""
+  },
+  "uploads/productos/11/legacy-2-imagen_3_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477983,
+    "ast_hash": "eaef58bb0865633b06b0af3a9fa9f260",
+    "semantic_hash": ""
+  },
+  "uploads/productos/11/legacy-3-imagen_4_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1477995,
+    "ast_hash": "ed741720b5a4994b6907f7e04268a693",
+    "semantic_hash": ""
+  },
+  "uploads/productos/11/legacy-4-imagen_5_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478007,
+    "ast_hash": "710551b82c4aa025186df9c57f8d62e2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/11/legacy-5-imagen_6_1749656093.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478019,
+    "ast_hash": "1ed2b7c554efe98d7801b5c0dcbfff37",
+    "semantic_hash": ""
+  },
+  "uploads/productos/12/legacy-0-imagen_1_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478028,
+    "ast_hash": "ff8cc065578ce0ce6e49a3123db9bcb4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/12/legacy-1-imagen_2_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478043,
+    "ast_hash": "dea0411f8a6e96d8edff3a85931cc852",
+    "semantic_hash": ""
+  },
+  "uploads/productos/12/legacy-2-imagen_3_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478055,
+    "ast_hash": "56309b7a2a5c8f39aa6882871b016722",
+    "semantic_hash": ""
+  },
+  "uploads/productos/12/legacy-3-imagen_4_1749656938.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478066,
+    "ast_hash": "7b74f1b8d0f507041417059552809f0a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/13/legacy-0-imagen_1_1745456500.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478078,
+    "ast_hash": "2dae4dbe2fa3467fede9e5c80d9a7f82",
+    "semantic_hash": ""
+  },
+  "uploads/productos/13/legacy-1-imagen_2_1745456500.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478088,
+    "ast_hash": "a1a76fed8264c6fe1f59104514beebd9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/14/legacy-0-imagen_1_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14781,
+    "ast_hash": "4dd2843bd2dd5e2c3a357a61b89edcc1",
+    "semantic_hash": ""
+  },
+  "uploads/productos/14/legacy-1-imagen_2_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478112,
+    "ast_hash": "37e77466d3ce1f681ffaf329a4c4530f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/14/legacy-2-imagen_3_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478124,
+    "ast_hash": "41af66d6661011d7cf6022b2eaf2e2ff",
+    "semantic_hash": ""
+  },
+  "uploads/productos/14/legacy-3-imagen_4_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478136,
+    "ast_hash": "137a859218dd44d2adae99233270af58",
+    "semantic_hash": ""
+  },
+  "uploads/productos/14/legacy-4-imagen_5_1743844898.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478148,
+    "ast_hash": "164dff266b99e7d3e639c66d185b9ccd",
+    "semantic_hash": ""
+  },
+  "uploads/productos/15/legacy-0-imagen_1_1745456227.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147816,
+    "ast_hash": "99e03bcfa976ed649b9562ffc3cfe584",
+    "semantic_hash": ""
+  },
+  "uploads/productos/15/legacy-1-imagen_2_1745456227.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478167,
+    "ast_hash": "83700ed2292dedb5b5762b23c9eb327d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/16/legacy-0-imagen_1_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147818,
+    "ast_hash": "6215ca8222c362db5dfda215d55cd167",
+    "semantic_hash": ""
+  },
+  "uploads/productos/16/legacy-1-imagen_2_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478188,
+    "ast_hash": "2725c9b856929b227f67376e21b647e7",
+    "semantic_hash": ""
+  },
+  "uploads/productos/16/legacy-2-imagen_3_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478198,
+    "ast_hash": "974cea408faab61830d32a8df0bc1771",
+    "semantic_hash": ""
+  },
+  "uploads/productos/16/legacy-3-imagen_4_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478207,
+    "ast_hash": "57fa84b9cb0cb4ef42bf6d638315fa72",
+    "semantic_hash": ""
+  },
+  "uploads/productos/16/legacy-4-imagen_5_1745456307.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478217,
+    "ast_hash": "b282cf84ce0a87379ca7c64cc79fcd3e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/17/legacy-0-IMG-20250419-WA0032.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478226,
+    "ast_hash": "2f41b710979b7aed09445fb2506264b5",
+    "semantic_hash": ""
+  },
+  "uploads/productos/17/legacy-1-IMG-20250419-WA0033.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478236,
+    "ast_hash": "9277f2bdc905c79d52a123a1e1a0ce05",
+    "semantic_hash": ""
+  },
+  "uploads/productos/17/legacy-2-b91717eefabee9c5da59d9d7aee76017.w300.h300.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478245,
+    "ast_hash": "a252e5efadaa0efa92c4845d1e2d552e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/18/legacy-0-imagen_1_1744423854.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147826,
+    "ast_hash": "676f281419862cc3fac03eb92d25457a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/19/legacy-0-imagen_1_1744416935.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478271,
+    "ast_hash": "c7c49fc0741e7cdbdb75d3dcced3854c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/2/legacy-0-imagen_1_1754415603.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478286,
+    "ast_hash": "3339fe3a69b35d0577caadbe9ca54ea9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/2/legacy-1-imagen_2_1754415603.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478295,
+    "ast_hash": "dedddc1ddfb54057be706b1e7c9e0c0a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/2/legacy-2-imagen_3_1754415603.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478305,
+    "ast_hash": "db96ca79278408d8165f781aa3bc3872",
+    "semantic_hash": ""
+  },
+  "uploads/productos/20/legacy-0-imagen_1_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478314,
+    "ast_hash": "023a424d4ffab7398a97add8851f3fc4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/20/legacy-1-imagen_2_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478326,
+    "ast_hash": "1f49e31826d319934e9cb4ceb3b4f359",
+    "semantic_hash": ""
+  },
+  "uploads/productos/20/legacy-2-imagen_3_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478333,
+    "ast_hash": "38fb441ce882a9b58be0b822a0f4c016",
+    "semantic_hash": ""
+  },
+  "uploads/productos/20/legacy-3-imagen_4_1745453822.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478343,
+    "ast_hash": "2bdeeaba8dec7228ef15b70a8722fbd0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/21/legacy-0-imagen_1_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478357,
+    "ast_hash": "098520535749148f1e0a5b78c5a49d07",
+    "semantic_hash": ""
+  },
+  "uploads/productos/21/legacy-1-imagen_2_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478367,
+    "ast_hash": "71103ebe70ef91af74539997e65e4d07",
+    "semantic_hash": ""
+  },
+  "uploads/productos/21/legacy-2-imagen_3_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478376,
+    "ast_hash": "a2a71b370ea60bbbd70a3ecba4cf1d7c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/21/legacy-3-imagen_4_1745453887.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478388,
+    "ast_hash": "43e276044bc85df01930db9f53592ae3",
+    "semantic_hash": ""
+  },
+  "uploads/productos/22/legacy-0-20250510_121455.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478398,
+    "ast_hash": "1067e7e4dada720331109ec2afbc0922",
+    "semantic_hash": ""
+  },
+  "uploads/productos/22/legacy-1-20250510_121502.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147841,
+    "ast_hash": "f581fd49e7f51fdec3023385cfa64882",
+    "semantic_hash": ""
+  },
+  "uploads/productos/22/legacy-2-20250510_121520.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478424,
+    "ast_hash": "7d4605bb4e5b9182997194ee9ded1803",
+    "semantic_hash": ""
+  },
+  "uploads/productos/22/legacy-3-20250510_121532.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478436,
+    "ast_hash": "2ebcc74cdba94993995c80c203398c43",
+    "semantic_hash": ""
+  },
+  "uploads/productos/23/legacy-0-imagen_1_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478446,
+    "ast_hash": "4893d01298479008ca4326787996ec66",
+    "semantic_hash": ""
+  },
+  "uploads/productos/23/legacy-1-imagen_2_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147846,
+    "ast_hash": "199e4fcaeb17d3a886175bdec67adc18",
+    "semantic_hash": ""
+  },
+  "uploads/productos/23/legacy-2-imagen_3_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147847,
+    "ast_hash": "addaf77d9660b6af5d26997346d2614a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/23/legacy-3-imagen_4_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478481,
+    "ast_hash": "2778c2b98d46980603654aed6f2d169a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/23/legacy-4-imagen_5_1749657017.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478493,
+    "ast_hash": "b753d55247357a96ea505fa116136a6b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/24/legacy-0-imagen_1_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478503,
+    "ast_hash": "c3f04e4a8fc3b7a4879ec4770a3d7eb9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/24/legacy-1-imagen_2_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478512,
+    "ast_hash": "a7a866787d3a9337cd6b60bb00beb61c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/24/legacy-2-imagen_3_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478527,
+    "ast_hash": "3020c7a0c9c0b182c53f2c182a85433b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/24/legacy-3-imagen_4_1749657107.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478536,
+    "ast_hash": "a2dd9e916b2ef0d1c945ef297987526f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/25/legacy-0-imagen_1_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478546,
+    "ast_hash": "370339383be7c3c2c47214bb5470f390",
+    "semantic_hash": ""
+  },
+  "uploads/productos/25/legacy-1-imagen_2_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478555,
+    "ast_hash": "5a84b20937f767a4c00c047d488c639c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/25/legacy-2-imagen_3_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478567,
+    "ast_hash": "82b27e547469f338eaf2fa64f439217a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/25/legacy-3-imagen_4_1750206012.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478574,
+    "ast_hash": "633e36008ad49d9dd4725132b567ca7f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/26/legacy-0-20250510_121434.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478584,
+    "ast_hash": "d8303231a08f42a5be54f741342b1f38",
+    "semantic_hash": ""
+  },
+  "uploads/productos/26/legacy-1-20250510_121444.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478596,
+    "ast_hash": "6742e261ccc38cb0d3ec447dfdfca311",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-0-imagen_1_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478603,
+    "ast_hash": "b42940f9a4dc3f3f4a2d059582f5005b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-1-imagen_2_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478612,
+    "ast_hash": "44e31ea40f0364b69655d2ff96e161f9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-2-imagen_3_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478622,
+    "ast_hash": "b757068993bd2a7d545833ebda0d4770",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-3-imagen_4_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478634,
+    "ast_hash": "2af2d3ab381f8e1d02faf679d485c89c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-4-imagen_5_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147864,
+    "ast_hash": "fcd32f2dec2e7992a04e278f375fe76e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-5-imagen_6_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147865,
+    "ast_hash": "4e0a9ef0485f93a7a244d853b29a6277",
+    "semantic_hash": ""
+  },
+  "uploads/productos/27/legacy-6-imagen_7_1745557348.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147866,
+    "ast_hash": "71817e24d8466d8599bd1d56089d6f2d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-0-20241016_152911.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147867,
+    "ast_hash": "18391c3f17931f4185789ce811446c09",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-1-20241016_152929.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478682,
+    "ast_hash": "3dcccd373d0bbba07653abc72000298a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-10-20250108_125728.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147869,
+    "ast_hash": "372a588703b36bdc0570deda6507841f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-11-20250108_130651.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478703,
+    "ast_hash": "53d477fe3e3e7d63cc9de453c030d996",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-12-20250108_133016.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478713,
+    "ast_hash": "3033b4625a3e5ef9b07887ce026125fd",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-13-Imagen de WhatsApp 2025-04-11 a las 14.55.01_00a924dc.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478722,
+    "ast_hash": "57c5f88e37541dcbc115545a303ded7d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-2-20241016_153033.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478736,
+    "ast_hash": "baa2093c0f5f79d29b8f0df1eaa53542",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-3-20241016_153053.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478746,
+    "ast_hash": "9ceafb1302e5cc484306446f69f2c3cf",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-4-20241016_153116.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478758,
+    "ast_hash": "5d0708cef25015f382a62e9cf2cd153c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-5-20241026_125416.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147877,
+    "ast_hash": "903784cea4db9b21ee82eee0d35861c2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-6-20241026_125420.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.147878,
+    "ast_hash": "2ef4a2d8c27f2453b839de532fef3986",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-7-20241114_173638.jpg": {
+    "mtime": 1784088945.0,
+    "seen": 1794233171.1478791,
+    "ast_hash": "e3b19c648b4792afbdc0bdd25b07c091",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-8-20250105_195620.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478806,
+    "ast_hash": "68c02f8bdf254198f9cdf09b813076ae",
+    "semantic_hash": ""
+  },
+  "uploads/productos/28/legacy-9-20250108_104042.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478815,
+    "ast_hash": "0fea28ee21be8176342665910d3dc658",
+    "semantic_hash": ""
+  },
+  "uploads/productos/29/legacy-0-imagen_1_1750206129.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478825,
+    "ast_hash": "e85cc4e5f933e5c8686a4496b17d0baa",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-0-imagen_1_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478834,
+    "ast_hash": "8a79e1ea97444d99e8fb6e0049ba3d0c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-1-imagen_2_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478848,
+    "ast_hash": "edf58801bba373e8199a9bce24f7fb7d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-2-imagen_3_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478858,
+    "ast_hash": "ff98d15e41aa08c65170865d11defea1",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-3-imagen_4_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478868,
+    "ast_hash": "5e157058301d0ac47b96b9a67c2eee42",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-4-imagen_5_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147888,
+    "ast_hash": "4612f533ba4e311500c1d256736e6ea6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-5-imagen_6_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478891,
+    "ast_hash": "0ccc758bdd19be010f455f3ee4c050b6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-6-imagen_7_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14789,
+    "ast_hash": "0fcd84d85e8d3af353b760652d80196a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-7-imagen_8_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478913,
+    "ast_hash": "9af13c132e31ab1851fdf641899a64c9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/3/legacy-8-imagen_9_1751051115.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1478927,
+    "ast_hash": "9ef4c0caa33d86d119ec84b50e097c01",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-0-imagen_10_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478937,
+    "ast_hash": "945e4a30ff938f4fb289d7dfd5ec6fc0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-1-imagen_1_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478949,
+    "ast_hash": "b180df8bfae43fb8797c1a9f62856915",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-2-imagen_2_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478956,
+    "ast_hash": "495e03763f46036389b3fdda9225d486",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-3-imagen_3_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478968,
+    "ast_hash": "0152500fe63e5828f91708a16f003798",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-4-imagen_4_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147898,
+    "ast_hash": "7aeb985612b3715ed44ecffd7d08a56f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-5-imagen_5_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147899,
+    "ast_hash": "2b21f466e2adc154635e6eec6bd67552",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-6-imagen_6_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1478999,
+    "ast_hash": "9b08776ab6a5ca7d3ba194d9f5beef26",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-7-imagen_7_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479013,
+    "ast_hash": "1ed489da2982b20c73cd0af5285e4091",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-8-imagen_8_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147902,
+    "ast_hash": "3f7a66f612122eb47c9ecb028765bf3a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/30/legacy-9-imagen_9_1744871417.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147903,
+    "ast_hash": "61d235acf0668bdede0532bd52f82511",
+    "semantic_hash": ""
+  },
+  "uploads/productos/31/legacy-0-imagen_1_1744416512.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479042,
+    "ast_hash": "d68719f43133d793684483c4e40ec1bd",
+    "semantic_hash": ""
+  },
+  "uploads/productos/32/legacy-0-imagen_1_1754419361.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147905,
+    "ast_hash": "c75f2d011242095c931d5d6948df0f7f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/33/legacy-0-imagen_1_1744417401.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147906,
+    "ast_hash": "84a8b8b337e46c5428f4c2af5588e40c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/34/legacy-0-imagen_1_1754419139.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147907,
+    "ast_hash": "17c3a39db906d868dc50157cefc8e668",
+    "semantic_hash": ""
+  },
+  "uploads/productos/35/legacy-0-imagen_1_1754419304.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479082,
+    "ast_hash": "b8ae752fe4bdc50760fbfd1d5ee43a1a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/36/legacy-0-imagen_1_1754419230.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147909,
+    "ast_hash": "2f1fde33d533c223d88fcdd50c7929bd",
+    "semantic_hash": ""
+  },
+  "uploads/productos/37/legacy-0-imagen_1_1744416447.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.14791,
+    "ast_hash": "09ae0763f6b4047fd39c4b4dfdb7f4a6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/38/legacy-0-imagen_1_1745456467.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147911,
+    "ast_hash": "8c8380f8d343e84b0c3c8336e3ba6ba0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/38/legacy-1-imagen_2_1745456467.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479123,
+    "ast_hash": "dfbdfec0f292fcdf045ffccf05dfc32d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/39/legacy-0-imagen_1_1744868962.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479132,
+    "ast_hash": "2f9b6245a8dc83e4f7008d060a3a6854",
+    "semantic_hash": ""
+  },
+  "uploads/productos/39/legacy-1-imagen_2_1744868962.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479142,
+    "ast_hash": "bbf3e91e5561d0785909eb08d9d65bcb",
+    "semantic_hash": ""
+  },
+  "uploads/productos/39/legacy-2-imagen_3_1744868962.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479154,
+    "ast_hash": "9121aa196c9cbd8827fbe2323df87995",
+    "semantic_hash": ""
+  },
+  "uploads/productos/4/legacy-0-imagen_1_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479166,
+    "ast_hash": "6ed9d6259cbc992a979a6817ae9f92e8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/4/legacy-1-imagen_2_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479173,
+    "ast_hash": "718879e4f3b4b42d5adc80ef9694c4e4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/4/legacy-2-imagen_3_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479187,
+    "ast_hash": "e1d3c41e5371a26b7ac0e586adbdc7a6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/4/legacy-3-imagen_4_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479197,
+    "ast_hash": "eb9e5f2a8b296acaf7ee4791424843e5",
+    "semantic_hash": ""
+  },
+  "uploads/productos/4/legacy-4-imagen_5_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479208,
+    "ast_hash": "921a19fbe02d95ef42cc5ff0ff26a944",
+    "semantic_hash": ""
+  },
+  "uploads/productos/4/legacy-5-imagen_6_1750199119.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.147922,
+    "ast_hash": "c7571cf3a045e643d83b6c7131416779",
+    "semantic_hash": ""
+  },
+  "uploads/productos/40/legacy-0-imagen_1_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147923,
+    "ast_hash": "4ab27490744d5d9130cc2326cb25f060",
+    "semantic_hash": ""
+  },
+  "uploads/productos/40/legacy-1-imagen_2_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479237,
+    "ast_hash": "5a813b81c32aac2547e72a9e1ab167e9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/40/legacy-2-imagen_3_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147925,
+    "ast_hash": "55176e81f04c8048f8157881db0d9ccb",
+    "semantic_hash": ""
+  },
+  "uploads/productos/40/legacy-3-imagen_4_1749656846.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147926,
+    "ast_hash": "6bf65f571a775341b4e287a15a3a9469",
+    "semantic_hash": ""
+  },
+  "uploads/productos/41/legacy-0-imagen_1_1745457062.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479273,
+    "ast_hash": "835cb224201ff6faae960113c49b6a9f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/42/legacy-0-IMG-20250419-WA0027.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479282,
+    "ast_hash": "1f04fabe20ff84ffcf9a7ee49d8eee34",
+    "semantic_hash": ""
+  },
+  "uploads/productos/42/legacy-1-IMG-20250419-WA0029.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479297,
+    "ast_hash": "603df527cf86d2221f443f34fe41eb5f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/43/legacy-0-imagen_1_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479306,
+    "ast_hash": "74b53c39f5577802cdcad21a8f86ba59",
+    "semantic_hash": ""
+  },
+  "uploads/productos/43/legacy-1-imagen_2_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479313,
+    "ast_hash": "1b4dc89619a478a1400f4ac9361d7619",
+    "semantic_hash": ""
+  },
+  "uploads/productos/43/legacy-2-imagen_3_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479325,
+    "ast_hash": "d895c1723db7c2e9c8c6d2e388d3cc78",
+    "semantic_hash": ""
+  },
+  "uploads/productos/43/legacy-3-imagen_4_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479335,
+    "ast_hash": "11d2093b3b111d5c681b082815b47a6a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/43/legacy-4-imagen_5_1750291951.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479347,
+    "ast_hash": "2d0da4586b7653e2b65a643acc9cd709",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-0-imagen_12_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479356,
+    "ast_hash": "739e073894fe43f9d72c8b63a899dfa4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-1-imagen_13_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479368,
+    "ast_hash": "55b494218597ec77db9972f442b069cd",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-10-imagen_3_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479378,
+    "ast_hash": "2fd14519a35cade1fa7db6d807be3909",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-11-imagen_4_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479385,
+    "ast_hash": "1ba66d3a927505b5dc866eababd6eccf",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-12-imagen_5_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.14794,
+    "ast_hash": "9ded604bea3ff09b7d98335d831db193",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-13-imagen_6_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147941,
+    "ast_hash": "c73e3b909b1709a2232f0b903853128d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-14-imagen_7_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147942,
+    "ast_hash": "5b43996610a79bda2c1bd7ae74244a39",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-15-imagen_8_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479435,
+    "ast_hash": "15163946690eac20801e05fbb5f92a42",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-16-imagen_9_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479447,
+    "ast_hash": "3f14d0ba7ea7af90c41c187229873bf3",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-2-imagen_14_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479456,
+    "ast_hash": "7ef25a8813091b82086824bc14a8c985",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-3-imagen_15_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.147947,
+    "ast_hash": "d167d7a71af7962819804c79ef831375",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-4-imagen_16_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479483,
+    "ast_hash": "2b8ad2a4638f63790929474dee27ac47",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-5-imagen_17_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479492,
+    "ast_hash": "a4694598c5627b68ccaca62cf03d40e8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-6-imagen_18_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479504,
+    "ast_hash": "e799e1df438d7bd88cd237e265b82222",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-7-imagen_19_1744869722.jpg": {
+    "mtime": 1784088946.0,
+    "seen": 1794233171.1479514,
+    "ast_hash": "81eb4d0913d8cffaa784832098fb1bc3",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-8-imagen_1_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479526,
+    "ast_hash": "3175cfaf21ab0f4596128d6c74d93140",
+    "semantic_hash": ""
+  },
+  "uploads/productos/44/legacy-9-imagen_2_1744869722.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479537,
+    "ast_hash": "f0ecf2759523cda7af768d3859750a5f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/45/legacy-0-imagen_1_1745452947.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147955,
+    "ast_hash": "49423825c7f44f28f42537596f12b038",
+    "semantic_hash": ""
+  },
+  "uploads/productos/45/legacy-1-imagen_2_1745452947.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147956,
+    "ast_hash": "02114ebc22bb50bc7827aeecee3c8df4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-0-imagen_1_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147957,
+    "ast_hash": "2dd57a0c497de0ad8bdc0a1e42d2a6e8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-1-imagen_2_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147958,
+    "ast_hash": "52deb10ac0fec4bbfce1de49e659f467",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-2-imagen_3_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479592,
+    "ast_hash": "bb6fc45505f7475b2af7a09cb4a9b30c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-3-imagen_4_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.14796,
+    "ast_hash": "d99702c41500e4093649e25c8ed31afe",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-4-imagen_5_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479611,
+    "ast_hash": "f56bc4186779eeac7cc64f22476e385c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-5-imagen_6_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147962,
+    "ast_hash": "f45cb552b5a7249ac40c81d0ae8388a4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-6-imagen_7_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479633,
+    "ast_hash": "50dd55134f6c86d59403ec36c00d9185",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-7-imagen_8_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479645,
+    "ast_hash": "9da190c39d14e6bcefcae94f5135702c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/46/legacy-8-imagen_9_1744867554.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479657,
+    "ast_hash": "66ae77d8a11c080bd35adebe2dee3ea6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/47/legacy-0-imagen_1_1745556083.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479666,
+    "ast_hash": "a74209d84a44613994043e0693f7dac5",
+    "semantic_hash": ""
+  },
+  "uploads/productos/47/legacy-1-imagen_2_1745556083.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147968,
+    "ast_hash": "c6d59d5ed2a1bc492d74f3e725ede47d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/47/legacy-2-imagen_3_1745556083.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479692,
+    "ast_hash": "3f308e52280aa2588c8ce40216165d07",
+    "semantic_hash": ""
+  },
+  "uploads/productos/48/legacy-0-imagen_1_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479702,
+    "ast_hash": "a9ca49faaf5f3efd5c8e4f88598a623b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/48/legacy-1-imagen_2_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479716,
+    "ast_hash": "6e806583194c2a096e66ab84088dd4f6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/48/legacy-2-imagen_3_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479726,
+    "ast_hash": "02ffe3e2048f138df79ecf697bbb492c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/48/legacy-3-imagen_4_1745557016.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479738,
+    "ast_hash": "f0697227c0cdb5a24456cae9b2f009a2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/49/legacy-0-imagen_1_1745452855.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147975,
+    "ast_hash": "6f29910e3eba3e06a32b7ca4bcbc7d5a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/49/legacy-1-imagen_2_1745452855.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479762,
+    "ast_hash": "9eae66c495a0749237dcf08cf4856e78",
+    "semantic_hash": ""
+  },
+  "uploads/productos/5/legacy-0-IMG-20250805-WA0028.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479778,
+    "ast_hash": "7c8c631a88b0a295dc482338ac6733ba",
+    "semantic_hash": ""
+  },
+  "uploads/productos/5/legacy-1-IMG-20250805-WA0029.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479788,
+    "ast_hash": "4b67d06cc3650711d9924dc67b47bc6b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/5/legacy-2-IMG-20250805-WA0030.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1479797,
+    "ast_hash": "8b5a9ebe28f20074fb15476550395aa8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-0-imagen_10_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479812,
+    "ast_hash": "867d7ea1d6e5c08bfdd76155acab183b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-1-imagen_1_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479824,
+    "ast_hash": "bcc4ae889fb6b7d294e1e846d9af12c2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-2-imagen_2_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479836,
+    "ast_hash": "71d64081f5fa71f0b95568275371acc3",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-3-imagen_3_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147985,
+    "ast_hash": "b0555416ffd280e23bcc4948b9e874de",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-4-imagen_4_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147986,
+    "ast_hash": "e77d17c82e541e14bed705c7c7aaa1d7",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-5-imagen_5_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147987,
+    "ast_hash": "0c38940d532bdc3d48158668c57be51e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-6-imagen_6_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479883,
+    "ast_hash": "767eaf7fff672da3c326fc6c4d2bc274",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-7-imagen_7_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479893,
+    "ast_hash": "c92b3a2397daf7fe2844dcbb799ee7d6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-8-imagen_8_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479905,
+    "ast_hash": "ea1801c63c33aab783d156e591d88a08",
+    "semantic_hash": ""
+  },
+  "uploads/productos/50/legacy-9-imagen_9_1744869400.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479917,
+    "ast_hash": "fa0b7fb07aa6a164525025e6c7bf16ff",
+    "semantic_hash": ""
+  },
+  "uploads/productos/51/legacy-0-imagen_1_1745454104.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479926,
+    "ast_hash": "cb1aa4d60c8c1d6b0b0efbb56eae7a5a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/51/legacy-1-imagen_2_1745454104.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479938,
+    "ast_hash": "b9553c520f4d0e6646e4b89038638011",
+    "semantic_hash": ""
+  },
+  "uploads/productos/51/legacy-2-imagen_3_1745454104.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147995,
+    "ast_hash": "c742de5efd405c8d3873a69a29c7e980",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-0-20250514_171445.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147996,
+    "ast_hash": "fd743fe3ad1257504afba6457597c386",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-1-20250514_171454.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.147997,
+    "ast_hash": "1e05588f9a4733f9491263d9a8f0ad15",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-2-20250514_171506.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479979,
+    "ast_hash": "285dcf615c534d0b349dfb28517bf37e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-3-20250514_171517.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1479993,
+    "ast_hash": "56d3507276c2d4af84521ab14daa54b8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-4-20250514_171536.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480002,
+    "ast_hash": "0058500e812e5b46d0c2fa27aff973c4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-5-20250514_171542.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480014,
+    "ast_hash": "484cb14b6f719db253654b43b635245f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-6-20250514_171612.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480029,
+    "ast_hash": "8b4097c5eb35c6fcf73037888ac001fe",
+    "semantic_hash": ""
+  },
+  "uploads/productos/52/legacy-7-IMG-20250514-WA0032.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480038,
+    "ast_hash": "edbb3583bfe84e01b8b90d2d4a5cdf53",
+    "semantic_hash": ""
+  },
+  "uploads/productos/53/legacy-0-20250502_143131.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.148005,
+    "ast_hash": "6a6af8d46a9c564a8567b87e32bf1f07",
+    "semantic_hash": ""
+  },
+  "uploads/productos/53/legacy-1-20250502_143135.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480064,
+    "ast_hash": "7745c7439b459a362f18e721652317a4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/53/legacy-2-20250502_143139.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480074,
+    "ast_hash": "3cb2dccd1618c45e06fc84688d89c92a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/53/legacy-3-20250502_143142.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480086,
+    "ast_hash": "acf49b32318b32f5ba6a15586f81ec1b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/53/legacy-4-20250502_143147.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.14801,
+    "ast_hash": "94ae990c486fbb249612777c6aeb16f8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/53/legacy-5-20250502_143155.jpg": {
+    "mtime": 1784088947.0,
+    "seen": 1794233171.1480112,
+    "ast_hash": "42cd426912263f033179330513eb6112",
+    "semantic_hash": ""
+  },
+  "uploads/productos/54/legacy-0-imagen_1_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480124,
+    "ast_hash": "1c611a23281984eeaa2866256df40aaa",
+    "semantic_hash": ""
+  },
+  "uploads/productos/54/legacy-1-imagen_2_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480136,
+    "ast_hash": "6b8a866fbc998f9157a5c33fe0d8cb10",
+    "semantic_hash": ""
+  },
+  "uploads/productos/54/legacy-2-imagen_3_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480145,
+    "ast_hash": "d1a6eadf62c4a41bc79a94594c34fdd0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/54/legacy-3-imagen_4_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480165,
+    "ast_hash": "93bf6d6531133c37693a386418c1aa5f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/54/legacy-4-imagen_5_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480174,
+    "ast_hash": "fcb69612cacb4637bfef67bcdf388a2b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/54/legacy-5-imagen_6_1746215331.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480184,
+    "ast_hash": "5b7c2e745f6c36772ff10ca7a0b52985",
+    "semantic_hash": ""
+  },
+  "uploads/productos/55/legacy-0-imagen_1_1747168123.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480198,
+    "ast_hash": "907010b141685755ddc0fc116a13e513",
+    "semantic_hash": ""
+  },
+  "uploads/productos/55/legacy-1-imagen_2_1747168123.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480207,
+    "ast_hash": "efd9a0ba054fd7d6ca544e367549a909",
+    "semantic_hash": ""
+  },
+  "uploads/productos/55/legacy-2-imagen_3_1747168123.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480217,
+    "ast_hash": "7d2bfaa038d066faa268b802132d7a19",
+    "semantic_hash": ""
+  },
+  "uploads/productos/56/legacy-0-20250423_201245.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480234,
+    "ast_hash": "baaef243f218a0851f85d0e6c4f6ed66",
+    "semantic_hash": ""
+  },
+  "uploads/productos/56/legacy-1-20250423_201249.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480243,
+    "ast_hash": "1a7f9c711767c0a347718a42cd74fe7a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/56/legacy-2-20250423_201305.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480255,
+    "ast_hash": "53f731f47e6beb6aacdf9f1f0785e92a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/56/legacy-3-20250423_201313.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148027,
+    "ast_hash": "89a976475b1819e4f584e3630bd87982",
+    "semantic_hash": ""
+  },
+  "uploads/productos/56/legacy-4-20250423_201316.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480281,
+    "ast_hash": "ae34dd74f27623c1ef896565501c188e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-0-imagen_1_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148029,
+    "ast_hash": "1810769ee306020ec186453c5515c468",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-1-imagen_2_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480305,
+    "ast_hash": "972bf1e66da2a21598c01d367a88c37b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-2-imagen_3_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480317,
+    "ast_hash": "fa292b642ff02ed32b7c165c1711c04d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-3-imagen_4_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480327,
+    "ast_hash": "dda0a5daba24595223eafd246693b8ed",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-4-imagen_5_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148034,
+    "ast_hash": "e125762d4615e88578d105313fb0c9d8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-5-imagen_6_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480353,
+    "ast_hash": "2553f3e458093263dcf6c247a69ca2e8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-6-imagen_7_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480362,
+    "ast_hash": "93e41a1d770bf634dadff277b331e1f4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/57/legacy-7-imagen_8_1744867088.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480377,
+    "ast_hash": "623e1df4d8bf7e832d0d43b3d537f21c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-0-imagen_10_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480386,
+    "ast_hash": "fddcc04c3f7e22eeb6a2f3bdc7d85635",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-1-imagen_11_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480403,
+    "ast_hash": "d436a102c9df41e52de67ef5365d3467",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-10-imagen_1_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480415,
+    "ast_hash": "9b7dcf834d38b7c417c24eff11b90335",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-11-imagen_20_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480424,
+    "ast_hash": "b7e1a7aaedaa6e7393bb628ca284746d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-12-imagen_2_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480436,
+    "ast_hash": "639fe90d206fb6f7434a180da916b0b0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-13-imagen_3_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480448,
+    "ast_hash": "ee017abcf0fc9bd19a2c1e3c04b55246",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-14-imagen_4_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480458,
+    "ast_hash": "d1705c1d04de3bb99ac1dfda1885296d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-15-imagen_5_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480467,
+    "ast_hash": "f54f3b208167a9a89861f23017144648",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-16-imagen_6_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480482,
+    "ast_hash": "c833ad6f24f915fd9905736a6571e976",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-17-imagen_7_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148049,
+    "ast_hash": "e0f1ab6e81e2baf9afd9ad1e6aad85ec",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-18-imagen_8_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.14805,
+    "ast_hash": "5cc59b4c90dec33f7fa0e09163a170a0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-19-imagen_9_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480515,
+    "ast_hash": "7c84a0494fc9d49166e7f792e61a2b97",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-2-imagen_12_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480525,
+    "ast_hash": "16fec24eee04377b7f7b243658eb60db",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-3-imagen_13_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480536,
+    "ast_hash": "82ce76e644d23c32ff12a42553a0bba4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-4-imagen_14_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148055,
+    "ast_hash": "4793bf0ac943a6d18cfadc3b4b1502cf",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-5-imagen_15_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148056,
+    "ast_hash": "182e1283b82e53c0b4e57387d84db710",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-6-imagen_16_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480575,
+    "ast_hash": "924b7adcd3a87ddf57710f5679a5b45a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-7-imagen_17_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480587,
+    "ast_hash": "b22910628be66d065dd11daed06a89b6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-8-imagen_18_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.1480596,
+    "ast_hash": "98edccb99bdb31d50c8726feecdd1e2d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/58/legacy-9-imagen_19_1744866916.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148061,
+    "ast_hash": "85da96db04ea973d81c11ae2e9bfa53b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/59/legacy-0-20250107_231951.jpg": {
+    "mtime": 1784088948.0,
+    "seen": 1794233171.148062,
+    "ast_hash": "cc1dfc13aaa28b3bde52d46763927a85",
+    "semantic_hash": ""
+  },
+  "uploads/productos/59/legacy-1-20250327_170744.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148063,
+    "ast_hash": "26dbb6c3d80fa00edb343682b17ea944",
+    "semantic_hash": ""
+  },
+  "uploads/productos/6/legacy-0-imagen_1_1754857815.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.148064,
+    "ast_hash": "077ce17ee0b193aefbf981f08f8fe78c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/6/legacy-1-imagen_2_1754857815.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1480656,
+    "ast_hash": "418e5c8a5ce5202f9fd790fea9d2767f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/6/legacy-2-imagen_3_1754857815.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1480668,
+    "ast_hash": "d08785a0a604125dba6ec8d174ebc826",
+    "semantic_hash": ""
+  },
+  "uploads/productos/60/legacy-0-20250714_130214.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148068,
+    "ast_hash": "84729577f72f978717a5c76e98357732",
+    "semantic_hash": ""
+  },
+  "uploads/productos/60/legacy-1-20250714_130240.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148069,
+    "ast_hash": "a88476b0a1c025fbf1d3b75c3bc3c01d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/60/legacy-2-20250714_132638.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.14807,
+    "ast_hash": "179af678ba91530222ceeae85ca78b7f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/60/legacy-3-20250714_132640.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480715,
+    "ast_hash": "5983ee7162049630c0cd5b87f88a0a2b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/60/legacy-4-20250714_132643.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480725,
+    "ast_hash": "a4e4b1dd0ada3310bcda7b644139ede2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/60/legacy-5-20250714_132647.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480734,
+    "ast_hash": "9b91ac6fe4f3430a11356f778bed7813",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-0-20250614_121943.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480744,
+    "ast_hash": "8e5a6e3d08a62b389269748fa365e114",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-1-20250614_121948.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480756,
+    "ast_hash": "1ffaf724f6334a9c6a3017d3bef431d0",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-2-20250614_121951.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480768,
+    "ast_hash": "82d9f74b242bd3a6ecd70fa0e5c22b6c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-3-20250614_121953.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148078,
+    "ast_hash": "0649e72ef7457756ea0037005122dfe8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-4-20250614_122017.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480794,
+    "ast_hash": "d381c768a1800ce661fd876c289c7ba4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-5-20250614_122021.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480803,
+    "ast_hash": "f04e720af694ca12064e3c42a49044a2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/61/legacy-6-20250614_122024.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480818,
+    "ast_hash": "50633d2e5181c25914a90d6f4451c5b7",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-0-imagen_1_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148083,
+    "ast_hash": "1a9bb4ec5fc6d0cc5f5283764a302c68",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-1-imagen_2_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148084,
+    "ast_hash": "b579918ad9c72917a18528a575dd939b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-2-imagen_3_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480849,
+    "ast_hash": "c45962d61480f7ed27be72c70d53190b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-3-imagen_4_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148086,
+    "ast_hash": "f3e549ff98e9ba446c8d0483b68b677e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-4-imagen_5_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148087,
+    "ast_hash": "58478b9fa9e022e1ae6f44722a880f3d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-5-imagen_6_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148088,
+    "ast_hash": "b4d5234219ed9466bfccfaa0b90c06e5",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-6-imagen_7_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480892,
+    "ast_hash": "d1e04404876fd677d968912b9d433502",
+    "semantic_hash": ""
+  },
+  "uploads/productos/62/legacy-7-imagen_8_1752452733.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480901,
+    "ast_hash": "44e2c7d58220cbc5e9e3451125d0428c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/63/legacy-0-imagen_1_1745556472.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480908,
+    "ast_hash": "dc78efc8b19f20c4d7a445c540041c92",
+    "semantic_hash": ""
+  },
+  "uploads/productos/63/legacy-1-imagen_2_1745556472.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480923,
+    "ast_hash": "0cd072290d48e7c243351946f2454b62",
+    "semantic_hash": ""
+  },
+  "uploads/productos/63/legacy-2-imagen_3_1745556472.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480932,
+    "ast_hash": "22d5c6f26c0d88350b0badb93c0e2105",
+    "semantic_hash": ""
+  },
+  "uploads/productos/64/legacy-0-imagen_1_1744417013.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480944,
+    "ast_hash": "5ad153fc2a63e98951af640be5e87116",
+    "semantic_hash": ""
+  },
+  "uploads/productos/65/legacy-0-imagen_1_1744416384.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1480954,
+    "ast_hash": "26db006a41960d833ea1f0512ece46c4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-0-imagen_10_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481018,
+    "ast_hash": "c463797026ce5ac0f44d4ecd4ed0e011",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-1-imagen_1_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481032,
+    "ast_hash": "8973509928aee2ecd301996524db7554",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-2-imagen_2_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481042,
+    "ast_hash": "806229990d6f7dbce9983b9737222209",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-3-imagen_3_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481054,
+    "ast_hash": "73e17de322a41aae22c7dd5236d7cf4d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-4-imagen_4_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481068,
+    "ast_hash": "3d583058342627b56f4a0fff5b8d7de4",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-5-imagen_5_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481078,
+    "ast_hash": "0c17fcbf2b9dff0f5db5356033826c30",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-6-imagen_6_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.148109,
+    "ast_hash": "60539b6bffb53cb4618ed9c4fa69d560",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-7-imagen_7_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481104,
+    "ast_hash": "f09fb73a9db20cce18a79ba78a453d70",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-8-imagen_8_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481113,
+    "ast_hash": "f6caf0821295a4a177e66af2d11b6d78",
+    "semantic_hash": ""
+  },
+  "uploads/productos/66/legacy-9-imagen_9_1744868284.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481123,
+    "ast_hash": "faea1e239c6dcf94623329a92432d7b9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-0-IMG-20250805-WA0088.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481137,
+    "ast_hash": "fde31622a461e2a0afdec5709770f989",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-1-Screenshot_20240816_105337_Temu.jpg": {
+    "mtime": 1784088949.0,
+    "seen": 1794233171.1481147,
+    "ast_hash": "cb5150a4f85a6460929d41e14b762fbc",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-2-Screenshot_20240816_105344_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1481156,
+    "ast_hash": "0fb6c9b3000cd40c24c2f3b459fcab3a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-3-Screenshot_20240816_105349_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1481168,
+    "ast_hash": "cd73582ddc4eb2a69ee3739ce4ee930a",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-4-Screenshot_20240816_105353_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.148118,
+    "ast_hash": "33dfeb84935c0e036ffca7cef4303443",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-5-Screenshot_20240816_105357_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1481192,
+    "ast_hash": "fd1af26186050296fcf7951ed5fedef3",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-6-Screenshot_20240816_105402_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1481204,
+    "ast_hash": "bab8a7717b8412a843eded0d7f2c2925",
+    "semantic_hash": ""
+  },
+  "uploads/productos/67/legacy-7-Screenshot_20250204_140128_Temu.jpg": {
+    "mtime": 1784088950.0,
+    "seen": 1794233171.1481216,
+    "ast_hash": "874feb12d4c149692e95fd4d1005921b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/68/imagen-0-5df5f3393405.webp": {
+    "mtime": 1784094632.0,
+    "seen": 1794233171.1481225,
+    "ast_hash": "807794f03a951f1b0d79e399535bd529",
+    "semantic_hash": ""
+  },
+  "uploads/productos/68/imagen-0-5df5f3393405_thumb.webp": {
+    "mtime": 1784094632.0,
+    "seen": 1794233171.148124,
+    "ast_hash": "bfa240ee2dd097d455f7900db16ca0be",
+    "semantic_hash": ""
+  },
+  "uploads/productos/68/imagen-1-39f64fa6936c.webp": {
+    "mtime": 1784094634.0,
+    "seen": 1794233171.1481252,
+    "ast_hash": "b751b3ff9a34e61a15112d161714dbbc",
+    "semantic_hash": ""
+  },
+  "uploads/productos/68/imagen-1-39f64fa6936c_thumb.webp": {
+    "mtime": 1784094634.0,
+    "seen": 1794233171.1481261,
+    "ast_hash": "c9234d8b7555571c08982879fea817f6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/68/imagen-2-b46217c2207e.webp": {
+    "mtime": 1784094636.0,
+    "seen": 1794233171.1481276,
+    "ast_hash": "f90ea882e8181282c0b14d578fca7fa8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/68/imagen-2-b46217c2207e_thumb.webp": {
+    "mtime": 1784094636.0,
+    "seen": 1794233171.1481287,
+    "ast_hash": "6243cf35be5fda017bfb233306f753c9",
+    "semantic_hash": ""
+  },
+  "uploads/productos/7/legacy-0-imagen_1_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481297,
+    "ast_hash": "540abf74ae2629ee0ca2f5ecb1865599",
+    "semantic_hash": ""
+  },
+  "uploads/productos/7/legacy-1-imagen_2_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481311,
+    "ast_hash": "f3ff80fb3fba8f8dfc3bc82c4d20c899",
+    "semantic_hash": ""
+  },
+  "uploads/productos/7/legacy-2-imagen_3_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.148132,
+    "ast_hash": "27701aec74ee97f3fc07ff49ab0c8060",
+    "semantic_hash": ""
+  },
+  "uploads/productos/7/legacy-3-imagen_4_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481333,
+    "ast_hash": "2fea0c2e84ebe24efe10d6e1671178f7",
+    "semantic_hash": ""
+  },
+  "uploads/productos/7/legacy-4-imagen_5_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481345,
+    "ast_hash": "36845d193a62dcb3a483dcb9a21bb3d6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/7/legacy-5-imagen_6_1750430060.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481357,
+    "ast_hash": "903784cea4db9b21ee82eee0d35861c2",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-0-imagen_10_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481369,
+    "ast_hash": "71e9392c88f1aa476dbe30c3ae772ed6",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-1-imagen_11_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481383,
+    "ast_hash": "e70edbacd4669035bc8a3269acf4811c",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-10-imagen_9_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481392,
+    "ast_hash": "6885633d522e5530947c852134115c0f",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-2-imagen_1_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481404,
+    "ast_hash": "79c22c3e7c6ed08828d6be19192b0530",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-3-imagen_2_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481416,
+    "ast_hash": "f5c869bf2da7d471138915f71884882d",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-4-imagen_3_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481426,
+    "ast_hash": "39959da74a058f36b0a761d816deeddd",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-5-imagen_4_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481438,
+    "ast_hash": "9902c5d0e6376428be7eed74d0648513",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-6-imagen_5_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481452,
+    "ast_hash": "bddc97cc4feae2d2141df14567d087d1",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-7-imagen_6_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481464,
+    "ast_hash": "ce03053a7969faeb15b69555f5c4169e",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-8-imagen_7_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481478,
+    "ast_hash": "5aa26261c13ab8125d9409ac9df84033",
+    "semantic_hash": ""
+  },
+  "uploads/productos/8/legacy-9-imagen_8_1750429732.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.148149,
+    "ast_hash": "12a24575fba02f95ab5adb36679c328b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/9/legacy-0-imagen_1_1754413982.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.14815,
+    "ast_hash": "8b5a9ebe28f20074fb15476550395aa8",
+    "semantic_hash": ""
+  },
+  "uploads/productos/9/legacy-1-imagen_2_1754413982.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481514,
+    "ast_hash": "4b67d06cc3650711d9924dc67b47bc6b",
+    "semantic_hash": ""
+  },
+  "uploads/productos/9/legacy-2-imagen_3_1754413982.jpg": {
+    "mtime": 1784088944.0,
+    "seen": 1794233171.1481528,
+    "ast_hash": "7c8c631a88b0a295dc482338ac6733ba",
+    "semantic_hash": ""
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1794386204.2329006,
+    "seen": 1794386534.1813207,
+    "ast_hash": "7fb36c3d9abdc4b393047d1964191ad6",
+    "semantic_hash": ""
+  },
+  "app/Controllers/LandingController.php": {
+    "mtime": 1794349405.3789084,
+    "seen": 1794386534.1813378,
+    "ast_hash": "ce9dfe58c1a59be34b817849e60aa62c",
+    "semantic_hash": ""
+  },
+  "app/Models/Visit.php": {
+    "mtime": 1794353048.216116,
+    "seen": 1794386534.181359,
+    "ast_hash": "760ddf8b1479091b6d0702249a176429",
+    "semantic_hash": ""
+  },
+  "app/Views/landing/_pie.php": {
+    "mtime": 1794355039.2370558,
+    "seen": 1794386534.1813662,
+    "ast_hash": "deb012b36df30a7f7346aac76674c065",
+    "semantic_hash": ""
+  },
+  "app/Views/landing/personalizacion.php": {
+    "mtime": 1794355392.8321874,
+    "seen": 1794386534.1813672,
+    "ast_hash": "88ab76508a669e812cf277e3f70b204c",
+    "semantic_hash": ""
+  },
+  "app/Views/landing/tacos-bogota.php": {
+    "mtime": 1794355392.828546,
+    "seen": 1794386534.1813679,
+    "ast_hash": "b7c49fcefcb367003fbd5c2cd49063b5",
+    "semantic_hash": ""
+  },
+  "app/Views/landing/virolas-suelas.php": {
+    "mtime": 1794355392.8353071,
+    "seen": 1794386534.1813684,
+    "ast_hash": "a4d996c7e0f656b201d3878e460abddf",
+    "semantic_hash": ""
+  },
+  "app/Views/partials/jsonld-breadcrumb.php": {
+    "mtime": 1794349267.8236413,
+    "seen": 1794386534.1813712,
+    "ast_hash": "af6861251e1397559e1723628de3bf09",
+    "semantic_hash": ""
+  },
+  "app/Views/partials/jsonld-localbusiness.php": {
+    "mtime": 1794349267.8196414,
+    "seen": 1794386534.181372,
+    "ast_hash": "c4b04862fd9b768899b8f427350c71d3",
+    "semantic_hash": ""
+  },
+  "app/Views/partials/jsonld-product.php": {
+    "mtime": 1794349267.827641,
+    "seen": 1794386534.1813724,
+    "ast_hash": "e27f787ca7e919f1f5b9e7a7e3f00db3",
+    "semantic_hash": ""
+  },
+  "database/make_thumbs.php": {
+    "mtime": 1794385648.399597,
+    "seen": 1794386534.1813817,
+    "ast_hash": "2faa85658690fd90b9693d29988e1a2b",
+    "semantic_hash": ""
+  },
+  "database/migrate_visits.php": {
+    "mtime": 1794353048.2229404,
+    "seen": 1794386534.1813836,
+    "ast_hash": "394edac7553b60f9a5b7a28860ed7b71",
+    "semantic_hash": ""
+  },
+  "database/optimize_images.php": {
+    "mtime": 1794351656.2465403,
+    "seen": 1794386534.1813846,
+    "ast_hash": "1f285973d653a10f9238464f8c9d9307",
+    "semantic_hash": ""
+  },
+  "public_html/assets/js/public-fx-boot.js": {
+    "mtime": 1794354857.5508342,
+    "seen": 1794386534.181392,
+    "ast_hash": "7e8af2aad366847c10bc8cd1f5265e23",
+    "semantic_hash": ""
+  },
+  "public_html/assets/js/public-fx.js": {
+    "mtime": 1794354857.553834,
+    "seen": 1794386534.181393,
+    "ast_hash": "c332b685d64b7bedb393130d2d655e2f",
+    "semantic_hash": ""
+  },
+  "public_html/assets/img/addi.svg": {
+    "mtime": 1794352564.3627195,
+    "seen": 1794386534.1814146,
+    "ast_hash": "c6c7cd9469c222422fa6b9c60156377c",
+    "semantic_hash": ""
   }
 }

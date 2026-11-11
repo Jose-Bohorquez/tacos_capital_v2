@@ -2,7 +2,7 @@
 /** Landing /tacos-de-billar-bogota. Requiere: $categorias, $breadcrumbs (los entrega LandingController). */
 $waMensaje = 'Hola, estoy buscando un taco de billar en Bogotá. ¿Me pueden orientar?';
 ?>
-<link rel="stylesheet" href="/assets/css/landing.css">
+<link rel="stylesheet" href="<?= e(asset('/assets/css/landing.css')) ?>">
 <?php require __DIR__ . '/../partials/jsonld-breadcrumb.php'; ?>
 <article class="lp-wrap">
     <nav class="lp-crumbs" aria-label="Ruta"><a href="/">Inicio</a> / Tacos de billar en Bogotá</nav>

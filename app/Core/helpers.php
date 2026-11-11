@@ -77,3 +77,10 @@ function ld_json(array $datos): string
     );
     return '<script type="application/ld+json">' . $json . '</script>';
 }
+
+/** URL de asset local con ?v=<mtime>: el CDN/navegador (caché de 1 mes) recarga el archivo cuando cambia. */
+function asset(string $path): string
+{
+    $file = __DIR__ . '/../../public_html' . $path;
+    return $path . (is_file($file) ? '?v=' . filemtime($file) : '');
+}

@@ -2,7 +2,7 @@
 /** Landing /virolas-y-suelas-de-billar. Requiere: $categorias, $breadcrumbs (los entrega LandingController). */
 $waMensaje = 'Hola, quiero cambiar la virola o la suela de mi taco de billar. ¿Me ayudan?';
 ?>
-<link rel="stylesheet" href="/assets/css/landing.css">
+<link rel="stylesheet" href="<?= e(asset('/assets/css/landing.css')) ?>">
 <?php require __DIR__ . '/../partials/jsonld-breadcrumb.php'; ?>
 <article class="lp-wrap">
     <nav class="lp-crumbs" aria-label="Ruta"><a href="/">Inicio</a> / Virolas y suelas de billar</nav>

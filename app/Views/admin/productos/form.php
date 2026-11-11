@@ -1,5 +1,5 @@
 <?php /** @var array|null $producto */ ?>
-<link rel="stylesheet" href="/assets/css/admin-productos.css">
+<link rel="stylesheet" href="<?= e(asset('/assets/css/admin-productos.css')) ?>">
 <div class="mb-4">
     <a href="/admin/productos" class="ap-back"><i class="fas fa-arrow-left" aria-hidden="true">&nbsp;</i> Volver a productos</a>
     <h1 class="text-xl sm:text-2xl font-bold"><?= $producto ? 'Editar producto' : 'Agregar producto' ?></h1>
@@ -122,4 +122,4 @@
         <button type="submit" class="ap-btn ap-btn-primary"><i class="fas fa-check" aria-hidden="true"></i> Guardar</button>
     </div>
 </form>
-<script src="/assets/js/admin-productos.js"></script>
+<script src="<?= e(asset('/assets/js/admin-productos.js')) ?>"></script>

@@ -77,3 +77,13 @@
 .adm-top{list-style:none;margin:0 0 1rem;padding:0;background:#fff;border:1px solid #e5e7eb;border-radius:12px}
 .adm-top li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 1rem;min-height:44px;align-items:center;border-bottom:1px solid #f1f5f9}
 .adm-top li:last-child{border-bottom:0}
+
+/* Login mejorado */
+.adm-guest{background:radial-gradient(120% 80% at 50% 0,#1e3a8a 0,var(--a-dark) 60%)}
+.adm-login{padding:1.75rem 1.5rem}
+.adm-login .brand{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;color:#111827;margin-bottom:.5rem}.adm-login .brand span{color:#1d4ed8}
+.adm-login h1{font-size:1.4rem;font-weight:800;letter-spacing:-.01em;color:#111827}
+.adm-login .adm-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px}
+.adm-login-foot{margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb}
+.adm-login-foot .adm-btn{background:#fff;color:#1f2937;border:1px solid #d1d5db;text-decoration:none}
+.adm-login-foot .adm-btn:hover{background:#f3f4f6}

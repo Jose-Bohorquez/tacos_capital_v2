@@ -6,12 +6,12 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#111827">
     <title><?= e($titulo ?? 'Admin') ?> - Tacos Capital</title>
-    <link rel="stylesheet" href="/assets/css/app.css">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/app.css')) ?>">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="/assets/css/admin.css">
+    <link rel="stylesheet" href="<?= e(asset('/assets/css/admin.css')) ?>">
 </head>
 <body class="adm-guest">
     <?= $content ?>
-    <script src="/assets/js/admin.js"></script>
+    <script src="<?= e(asset('/assets/js/admin.js')) ?>"></script>
 </body>
 </html>

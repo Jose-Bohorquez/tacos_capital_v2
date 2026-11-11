@@ -2,7 +2,7 @@
 /** Landing /personalizacion-de-tacos-de-billar. Requiere: $categorias, $breadcrumbs (los entrega LandingController). */
 $waMensaje = 'Hola, quiero personalizar un taco de billar. ¿Me cuentan cómo es el proceso?';
 ?>
-<link rel="stylesheet" href="/assets/css/landing.css">
+<link rel="stylesheet" href="<?= e(asset('/assets/css/landing.css')) ?>">
 <?php require __DIR__ . '/../partials/jsonld-breadcrumb.php'; ?>
 <article class="lp-wrap">
     <nav class="lp-crumbs" aria-label="Ruta"><a href="/">Inicio</a> / Personalización de tacos</nav>

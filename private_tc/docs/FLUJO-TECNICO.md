@@ -232,3 +232,34 @@ pendiente si Jose lo pide.
 **Pendiente de SEO, no técnico** (sigue igual que la auditoría original de 2026-07-14): Google
 Business Profile, backlinks reales, limpieza manual de nombres/descripciones de los 68 productos
 (typos, formato de inventario) desde el admin.
+
+## 8. Contador de visitas (agregado 2026-11-10)
+
+1. `public_html/index.php` llama `Visit::registrar($metodo, $ruta)` justo antes de `$router->dispatch()`.
+2. Solo cuenta GET a rutas públicas conocidas (`/`, `/productos`, `/contacto`, `/producto/{slug}`, 3 landings);
+   ignora admin, assets, sitemap y User-Agents de bots/herramientas (curl, crawlers, lighthouse…).
+3. Inserta `(fecha, ruta, visitante)`; fecha en zona `America/Bogota`. Cualquier fallo (tabla ausente, BD caída)
+   se ignora: nunca rompe la página.
+4. `AdminDashboardController` → `Visit::resumen()`: hoy, visitantes únicos hoy, 7 días, 30 días, total,
+   barras de 7 días y top 5 páginas/productos de 30 días. Si la tabla no existe muestra un aviso.
+5. Limitación conocida: una URL `/producto/<slug-inexistente>` también suma (no se valida el slug).
+6. Crear la tabla: `php database/migrate_visits.php` (CLI, `CREATE TABLE IF NOT EXISTS`).
+
+## 9. Ficha de producto y contacto por WhatsApp (2026-11)
+
+- CTA primario "Preguntar por este producto" (`btn-wa`): mensaje prellenado con nombre, precio (si hay) y URL
+  canónica vía `whatsapp_link()`. Móvil: barra fija inferior con `safe-area`; escritorio: junto al precio.
+  Sin precio → "Consulta precio por WhatsApp".
+- Bloque de pagos: Addi (logo SVG `assets/img/addi.svg`, reconstruido desde la web pública de Addi, color
+  `#267aff`), abonos y link de pago. No hay otros métodos confirmados; no inventarlos.
+- Relacionados (`$relacionados`) en carrusel con `scroll-snap`; breadcrumb accesible.
+
+## 10. Bugs reales de 2026-11-10 (para no repetirlos)
+
+| Síntoma | Causa real | Arreglo |
+|---|---|---|
+| Botón de WhatsApp "transparente" en móvil y ficha sin CTA visible | `bg-green-700` no existía en `app.css` (Tailwind purgado) | CSS plano en `public.css`; verificar clases contra `app.css` antes de usarlas |
+| Sitio "feo y descuadrado" tras desplegar | CDN/navegador servían `public.css` viejo (caché 30 días) | `asset()` con `?v=filemtime` |
+| Catálogo lento / tarjetas en blanco | `url_thumb == url` (foto completa como miniatura) | `database/make_thumbs.php` |
+| `optimize_images.php` fallaba en la 5.ª imagen | `:v` repetido en una consulta PDO con `EMULATE_PREPARES=false` (HY093) | parámetros distintos `:v1`/`:v2` |
+| XSS en confirmación de borrado | nombre del producto sin escapar en el HTML de SweetAlert | escapado en `admin-confirm.js` |
