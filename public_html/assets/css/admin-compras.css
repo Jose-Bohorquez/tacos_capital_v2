@@ -1,0 +1,34 @@
+.ac-head{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:space-between;align-items:flex-start;margin-bottom:.5rem}
+.ac-filtros{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:1rem 0}
+.ac-filtros label,.ac-cab label,.ac-linea label{display:flex;flex-direction:column;font-size:.78rem;color:var(--a-mut);gap:.15rem}
+.ac-filtros input,.ac-filtros select,.ac-cab input,.ac-linea input,.ac-linea select{min-height:44px;padding:.4rem .6rem;border:1px solid var(--a-line);border-radius:.55rem;font:inherit;font-size:1rem;box-sizing:border-box;width:100%;color:var(--a-ink);background:#fff}
+.ac-filtros label:nth-of-type(3),.ac-filtros label:nth-of-type(4),.ac-acc{grid-column:1/-1}
+.ac-acc{display:flex;gap:.5rem}
+.ac-fila{text-decoration:none;color:inherit;grid-template-columns:1fr auto;align-items:center}
+.ac-fila.anulada{opacity:.6}
+.ac-fila.anulada .ai-nombre strong{text-decoration:line-through}
+.ac-total{white-space:nowrap}
+.ac-badge{display:inline-block;background:#fee2e2;color:#b91c1c;border-radius:999px;font-size:.72rem;padding:.1rem .6rem;font-weight:600;vertical-align:middle}
+.ac-cab{grid-template-columns:1fr 1fr;margin-bottom:.75rem}
+.ac-obs{grid-column:1/-1}
+.ac-linea{grid-template-columns:1fr 1fr}
+.ac-prod,.ac-nuevo,.ac-sub{grid-column:1/-1}
+.ac-nuevo{display:grid;grid-template-columns:1fr;gap:.5rem;background:#f9fafb;border-radius:.6rem;padding:.6rem}
+.ac-nuevo[hidden]{display:none}
+.ac-sub{display:flex;justify-content:space-between;align-items:center}
+.ac-sub .adm-btn{min-height:44px}
+.ac-total-form{margin-left:auto}
+.ac-acciones{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.ac-anular{display:flex;flex:1 1 280px;gap:.5rem}
+.ac-anular input{flex:1;min-height:48px;padding:.4rem .7rem;border:1px solid var(--a-line);border-radius:.65rem;font:inherit}
+.ac-peligro{color:#b91c1c;border-color:#fca5a5}
+.ac-linea-ro{grid-template-columns:1fr auto;align-items:center}
+@media(min-width:768px){
+  .ac-filtros{grid-template-columns:repeat(4,1fr) auto;align-items:end}
+  .ac-filtros label:nth-of-type(3),.ac-filtros label:nth-of-type(4),.ac-acc{grid-column:auto}
+  .ac-cab{grid-template-columns:200px 1fr 2fr}
+  .ac-obs{grid-column:auto}
+  .ac-linea{grid-template-columns:minmax(220px,2fr) 100px 140px 140px 180px}
+  .ac-prod{grid-column:1/-1}
+  .ac-sub{grid-column:auto}
+}

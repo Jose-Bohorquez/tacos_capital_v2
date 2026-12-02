@@ -8,7 +8,7 @@ final class Inventory extends Model
      * $costo (opcional) actualiza products.costo (último costo; el promedio ponderado llega con Compras).
      * Devuelve el stock resultante.
      */
-    public function mover(int $productId, string $tipo, int $delta, ?string $motivo, ?int $adminId, ?float $costo = null, ?string $refTipo = null, ?int $refId = null): int
+    public function mover(int $productId, string $tipo, int $delta, ?string $motivo, ?int $adminId, ?float $costo = null, ?string $refTipo = null, ?int $refId = null, ?float $costoMov = null): int
     {
         $propia = !$this->db->inTransaction();
         if ($propia) { $this->db->beginTransaction(); }
@@ -24,7 +24,7 @@ final class Inventory extends Model
             $this->db->prepare(
                 'INSERT INTO stock_movements (product_id, tipo, cantidad, stock_resultante, costo_unitario, motivo, ref_tipo, ref_id, admin_id, created_at)
                  VALUES (:p, :t, :q, :r, :cu, :m, :rt, :ri, :a, NOW())'
-            )->execute(['p' => $productId, 't' => $tipo, 'q' => $delta, 'r' => $nuevo, 'cu' => $costo, 'm' => $motivo, 'rt' => $refTipo, 'ri' => $refId, 'a' => $adminId]);
+            )->execute(['p' => $productId, 't' => $tipo, 'q' => $delta, 'r' => $nuevo, 'cu' => $costoMov ?? $costo, 'm' => $motivo, 'rt' => $refTipo, 'ri' => $refId, 'a' => $adminId]);
 
             if ($propia) { $this->db->commit(); }
             return $nuevo;
@@ -46,6 +46,66 @@ final class Inventory extends Model
             if ($actual !== false && (int) $actual !== $nuevo) {
                 $this->mover($productId, 'ajuste', $nuevo - (int) $actual, $motivo, $adminId);
             }
+            if ($propia) { $this->db->commit(); }
+        } catch (Throwable $e) {
+            if ($propia && $this->db->inTransaction()) { $this->db->rollBack(); }
+            throw $e;
+        }
+    }
+
+    /**
+     * Entrada por compra: suma stock y recalcula products.costo como promedio ponderado.
+     * Si el producto no tenía costo (o stock <= 0) el nuevo costo es el de la compra.
+     */
+    public function entradaCompra(int $productId, int $cantidad, float $costoUnit, ?int $adminId, int $compraId): void
+    {
+        $this->enTransaccion(function () use ($productId, $cantidad, $costoUnit, $adminId, $compraId) {
+            [$stock, $costo] = $this->bloquear($productId);
+            $nuevo = ($costo === null || $stock <= 0)
+                ? $costoUnit
+                : round(($stock * $costo + $cantidad * $costoUnit) / ($stock + $cantidad), 2);
+            $this->mover($productId, 'compra', $cantidad, "Compra #$compraId", $adminId, $nuevo, 'compra', $compraId, $costoUnit);
+        });
+    }
+
+    /**
+     * Reversa de una compra anulada: resta stock y deshace el promedio ponderado.
+     * shortcut: el des-promedio es exacto solo si no hubo otras compras con otro costo entre medias; si da <= 0 se conserva el costo.
+     * Lanza RuntimeException si ya se vendió parte de lo comprado (stock < cantidad).
+     */
+    public function reversaCompra(int $productId, int $cantidad, float $costoUnit, ?int $adminId, int $compraId): void
+    {
+        $this->enTransaccion(function () use ($productId, $cantidad, $costoUnit, $adminId, $compraId) {
+            [$stock, $costo] = $this->bloquear($productId);
+            if ($stock < $cantidad) {
+                throw new RuntimeException('Ya se vendió o ajustó parte de esa mercancía (stock actual ' . $stock . ', se necesitan ' . $cantidad . ').');
+            }
+            $restante = $stock - $cantidad;
+            $nuevo = $costo;
+            if ($costo !== null && $restante > 0) {
+                $calc = round(($stock * $costo - $cantidad * $costoUnit) / $restante, 2);
+                $nuevo = $calc > 0 ? $calc : $costo;
+            }
+            $this->mover($productId, 'anulacion', -$cantidad, "Anulación compra #$compraId", $adminId, $nuevo, 'compra', $compraId, $costoUnit);
+        });
+    }
+
+    /** @return array{0:int,1:?float} stock y costo con la fila bloqueada */
+    private function bloquear(int $productId): array
+    {
+        $stmt = $this->db->prepare('SELECT stock, costo FROM products WHERE id = :id FOR UPDATE');
+        $stmt->execute(['id' => $productId]);
+        $r = $stmt->fetch();
+        if (!$r) { throw new RuntimeException('Producto inexistente'); }
+        return [(int) $r['stock'], $r['costo'] === null ? null : (float) $r['costo']];
+    }
+
+    private function enTransaccion(callable $fn): void
+    {
+        $propia = !$this->db->inTransaction();
+        if ($propia) { $this->db->beginTransaction(); }
+        try {
+            $fn();
             if ($propia) { $this->db->commit(); }
         } catch (Throwable $e) {
             if ($propia && $this->db->inTransaction()) { $this->db->rollBack(); }

@@ -18,6 +18,7 @@ $ruta = Request::path();
 $enDash = $ruta === '/admin';
 $enProd = str_starts_with($ruta, '/admin/productos');
 $enInv = str_starts_with($ruta, '/admin/inventario');
+$enCom = str_starts_with($ruta, '/admin/compras');
 ?>
 <div class="adm-layout">
     <!-- Sidebar: escritorio -->
@@ -27,6 +28,7 @@ $enInv = str_starts_with($ruta, '/admin/inventario');
             <a href="/admin" <?= $enDash ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-gauge" aria-hidden="true"></i> Dashboard</a>
             <a href="/admin/productos" <?= $enProd ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-box" aria-hidden="true"></i> Productos</a>
             <a href="/admin/inventario" <?= $enInv ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-boxes-stacked" aria-hidden="true"></i> Inventario</a>
+            <a href="/admin/compras" <?= $enCom ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-cart-shopping" aria-hidden="true"></i> Compras</a>
             <a href="/" target="_blank" rel="noopener"><i class="fas fa-store" aria-hidden="true"></i> Ver tienda</a>
         </nav>
         <form action="/admin/logout" method="post">
@@ -59,6 +61,7 @@ $enInv = str_starts_with($ruta, '/admin/inventario');
     <a href="/admin" <?= $enDash ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-gauge" aria-hidden="true"></i><span>Inicio</span></a>
     <a href="/admin/productos" <?= $enProd ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-box" aria-hidden="true"></i><span>Productos</span></a>
     <a href="/admin/inventario" <?= $enInv ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-boxes-stacked" aria-hidden="true"></i><span>Inventario</span></a>
+    <a href="/admin/compras" <?= $enCom ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-cart-shopping" aria-hidden="true"></i><span>Compras</span></a>
     <form action="/admin/logout" method="post">
         <?= csrf_field() ?>
         <button type="submit" class="adm-out"><i class="fas fa-arrow-right-from-bracket" aria-hidden="true"></i><span>Salir</span></button>

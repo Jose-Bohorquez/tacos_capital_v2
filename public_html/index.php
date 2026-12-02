@@ -58,6 +58,13 @@ $router->post('/admin/productos/{id}/destacado', [AdminProductController::class,
 $router->get('/admin/inventario', [AdminInventarioController::class, 'index']);
 $router->post('/admin/inventario', [AdminInventarioController::class, 'guardar']);
 $router->get('/admin/inventario/movimientos', [AdminInventarioController::class, 'movimientos']);
+$router->get('/admin/compras', [AdminCompraController::class, 'index']);
+$router->get('/admin/compras/nueva', [AdminCompraController::class, 'create']);
+$router->post('/admin/compras', [AdminCompraController::class, 'store']);
+$router->get('/admin/compras/{id}', [AdminCompraController::class, 'show']);
+$router->get('/admin/compras/{id}/editar', [AdminCompraController::class, 'edit']);
+$router->post('/admin/compras/{id}/anular', [AdminCompraController::class, 'anular']);
+$router->post('/admin/compras/{id}', [AdminCompraController::class, 'update']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/eliminar', [AdminProductController::class, 'destroyImage']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/principal', [AdminProductController::class, 'setImagenPrincipal']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/optimizar', [AdminProductController::class, 'optimizarImagen']);
