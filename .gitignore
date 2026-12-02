@@ -22,3 +22,10 @@ DO_NOT_UPLOAD_HERE
 *.zip
 *.tar
 *.tar.gz
+
+# Duplicados sueltos en la raíz del repo (el código real vive en public_html/ y app/)
+/.htaccess
+/assets/
+/index.php
+/robots.txt
+/uploads/
