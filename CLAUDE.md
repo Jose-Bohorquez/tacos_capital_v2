@@ -107,7 +107,8 @@ Por cada parche, fix o mejora:
 - La web NO tiene carrito: las ventas "web" se registran a mano con canal=web.
 - Servicios (`Service`, tablas service_types/services/service_supplies): ingreso aparte de ventas, insumos descuentan stock (tipo `servicio`).
 - Promociones (`Promotion`, `/admin/promociones`, solo admin): nxm (2x1…), 2.ª unidad %, cantidad, combo. Se eligen al vender (`modo=promo:ID` por línea; combos aparte). El descuento de promo no cuenta como manual (sin tope de vendedor ni motivo).
-- Pendiente: dashboard/reportes/exportar, devoluciones parciales, roles ampliados.
+- Reportes (`Report`, `/admin/reportes`, solo admin): KPIs por período con comparación, series día/semana/mes/año, rentabilidad, exportar CSV (`;`, BOM) e imprimir a PDF. Zona horaria America/Bogota (PHP y sesión MySQL).
+- Pendiente: devoluciones parciales, roles ampliados, .xlsx nativo.
 
 ## Deuda técnica pendiente (real, no resuelta todavía)
 
