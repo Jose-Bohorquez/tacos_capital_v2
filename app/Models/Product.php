@@ -2,9 +2,9 @@
 
 final class Product extends Model
 {
-    public function all(string $search = '', ?int $categoryId = null, int $limite = 0, int $offset = 0): array
+    public function all(string $search = '', ?int $categoryId = null, int $limite = 0, int $offset = 0, bool $soloPublicados = false): array
     {
-        $condiciones = [];
+        $condiciones = $soloPublicados ? ['publicado = 1'] : [];
         $parametros = [];
 
         if ($search !== '') {
@@ -40,9 +40,9 @@ final class Product extends Model
      * Total de productos que coinciden con los mismos filtros de all(), sin paginar —
      * usado para calcular el número de páginas en /productos.
      */
-    public function countAll(string $search = '', ?int $categoryId = null): int
+    public function countAll(string $search = '', ?int $categoryId = null, bool $soloPublicados = false): int
     {
-        $condiciones = [];
+        $condiciones = $soloPublicados ? ['publicado = 1'] : [];
         $parametros = [];
 
         if ($search !== '') {
@@ -78,7 +78,7 @@ final class Product extends Model
     public function destacados(int $limite = 8): array
     {
         $stmt = $this->db->prepare(
-            'SELECT * FROM products WHERE destacado = 1 ORDER BY created_at DESC LIMIT :limite'
+            'SELECT * FROM products WHERE destacado = 1 AND publicado = 1 ORDER BY created_at DESC LIMIT :limite'
         );
         $stmt->bindValue('limite', $limite, PDO::PARAM_INT);
         $stmt->execute();
@@ -94,7 +94,7 @@ final class Product extends Model
     public function relacionados(int $categoryId, int $excluirId, int $limite = 4): array
     {
         $stmt = $this->db->prepare(
-            'SELECT * FROM products WHERE category_id = :category_id AND id <> :id ORDER BY created_at DESC LIMIT :limite'
+            'SELECT * FROM products WHERE category_id = :category_id AND id <> :id AND publicado = 1 ORDER BY created_at DESC LIMIT :limite'
         );
         $stmt->bindValue('category_id', $categoryId, PDO::PARAM_INT);
         $stmt->bindValue('id', $excluirId, PDO::PARAM_INT);

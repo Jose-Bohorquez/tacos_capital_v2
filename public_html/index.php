@@ -55,6 +55,9 @@ $router->get('/admin/productos/{id}/editar', [AdminProductController::class, 'ed
 $router->post('/admin/productos/{id}', [AdminProductController::class, 'update']);
 $router->post('/admin/productos/{id}/eliminar', [AdminProductController::class, 'destroy']);
 $router->post('/admin/productos/{id}/destacado', [AdminProductController::class, 'toggleDestacado']);
+$router->get('/admin/inventario', [AdminInventarioController::class, 'index']);
+$router->post('/admin/inventario', [AdminInventarioController::class, 'guardar']);
+$router->get('/admin/inventario/movimientos', [AdminInventarioController::class, 'movimientos']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/eliminar', [AdminProductController::class, 'destroyImage']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/principal', [AdminProductController::class, 'setImagenPrincipal']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/optimizar', [AdminProductController::class, 'optimizarImagen']);
