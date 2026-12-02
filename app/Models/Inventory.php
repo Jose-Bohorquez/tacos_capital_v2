@@ -90,6 +90,26 @@ final class Inventory extends Model
         });
     }
 
+    /** Salida por venta. Sin $permitirNegativo, lanza RuntimeException si no alcanza el stock. */
+    public function salidaVenta(int $productId, int $cantidad, ?int $adminId, int $ventaId, bool $permitirNegativo = false): void
+    {
+        $this->enTransaccion(function () use ($productId, $cantidad, $adminId, $ventaId, $permitirNegativo) {
+            [$stock] = $this->bloquear($productId);
+            if (!$permitirNegativo && $stock < $cantidad) {
+                $n = $this->db->prepare('SELECT nombre FROM products WHERE id = :id');
+                $n->execute(['id' => $productId]);
+                throw new RuntimeException('Stock insuficiente de "' . $n->fetchColumn() . '" (hay ' . $stock . ', pides ' . $cantidad . ').');
+            }
+            $this->mover($productId, 'venta', -$cantidad, "Venta #$ventaId", $adminId, null, 'venta', $ventaId);
+        });
+    }
+
+    /** Reingreso por venta anulada. No toca el costo del producto. */
+    public function reversaVenta(int $productId, int $cantidad, ?int $adminId, int $ventaId): void
+    {
+        $this->mover($productId, 'anulacion', $cantidad, "Anulación venta #$ventaId", $adminId, null, 'venta', $ventaId);
+    }
+
     /** @return array{0:int,1:?float} stock y costo con la fila bloqueada */
     private function bloquear(int $productId): array
     {
