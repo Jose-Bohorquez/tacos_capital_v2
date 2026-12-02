@@ -18,7 +18,7 @@
 .av-alerta.mal{color:#b91c1c}
 .av-chk{display:flex;align-items:center;gap:.5rem;min-height:44px;font-size:.95rem}
 .av-chk[hidden],.av-aviso[hidden],.av-alerta[hidden]{display:none}
-@media(min-width:768px){
+@media(min-width:1280px){
   .av-cab{grid-template-columns:150px 1fr 1fr 1fr 1fr}
   .av-linea{grid-template-columns:minmax(220px,2fr) 90px 130px 190px 120px 190px;align-items:end}
   .av-linea .ac-prod,.av-linea .ac-sub{grid-column:auto}
@@ -36,7 +36,7 @@
 .av-tipo label{display:flex;flex-direction:column;font-size:.78rem;color:var(--a-mut);gap:.15rem}
 .av-tipo .av-chk{flex-direction:row;align-items:center;font-size:.95rem;color:var(--a-ink)}
 #form-servicio #agregar-linea{margin:.5rem 0}
-@media(min-width:768px){
+@media(min-width:1280px){
   .av-insumo{grid-template-columns:minmax(260px,2fr) 110px auto;align-items:end}
   .av-insumo .ac-prod,.av-insumo .ac-sub{grid-column:auto}
   .av-tipo{grid-template-columns:2fr 140px 110px 3fr;align-items:end}

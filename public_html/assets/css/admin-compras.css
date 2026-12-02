@@ -23,7 +23,7 @@
 .ac-anular input{flex:1;min-height:48px;padding:.4rem .7rem;border:1px solid var(--a-line);border-radius:.65rem;font:inherit}
 .ac-peligro{color:#b91c1c;border-color:#fca5a5}
 .ac-linea-ro{grid-template-columns:1fr auto;align-items:center}
-@media(min-width:768px){
+@media(min-width:1280px){
   .ac-filtros{grid-template-columns:repeat(4,1fr) auto;align-items:end}
   .ac-filtros label:nth-of-type(3),.ac-filtros label:nth-of-type(4),.ac-acc{grid-column:auto}
   .ac-cab{grid-template-columns:200px 1fr 2fr}
