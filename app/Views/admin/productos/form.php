@@ -108,6 +108,56 @@
         <textarea id="descripcion" name="descripcion" rows="5"><?= e($producto['descripcion'] ?? '') ?></textarea>
     </div>
 
+    <?php
+    $variantes = $producto['variantes'] ?? [];
+    $tipoVar = $producto['variante_tipo'] ?? '';
+    $imgsProd = $producto['imagenes'] ?? [];
+    $filaVar = function (string $i, array $v) use ($imgsProd): void { ?>
+        <div class="ap-var-fila">
+            <input type="hidden" name="variantes[<?= e($i) ?>][id]" value="<?= (int) ($v['id'] ?? 0) ?>">
+            <label>Nombre
+                <input type="text" name="variantes[<?= e($i) ?>][etiqueta]" maxlength="60" autocomplete="off" placeholder="Ej: AZUL" value="<?= e($v['etiqueta'] ?? '') ?>">
+            </label>
+            <?php if ($imgsProd): ?>
+            <label>Foto existente
+                <select name="variantes[<?= e($i) ?>][image_id]">
+                    <option value="">Sin foto</option>
+                    <?php foreach ($imgsProd as $n => $img): ?>
+                        <option value="<?= (int) $img['id'] ?>" <?= (int) ($v['image_id'] ?? 0) === (int) $img['id'] ? 'selected' : '' ?>>Foto <?= $n + 1 ?></option>
+                    <?php endforeach; ?>
+                </select>
+            </label>
+            <?php endif; ?>
+            <label>Subir foto nueva
+                <input type="file" name="variante_foto[<?= e($i) ?>]" accept="image/jpeg,image/png,image/webp,image/gif">
+            </label>
+            <button type="button" class="ap-var-del" data-var-del aria-label="Quitar variante"><i class="fas fa-trash" aria-hidden="true"></i> Quitar</button>
+        </div>
+    <?php }; ?>
+    <fieldset class="ap-var" id="variantes-box">
+        <legend>Variantes</legend>
+        <label for="tiene_variantes" class="ap-check">
+            <input type="checkbox" id="tiene_variantes" name="tiene_variantes" value="1" <?= $tipoVar !== '' ? 'checked' : '' ?>>
+            <span class="text-sm font-medium">Este producto tiene variantes (colores, tamaños…)</span>
+        </label>
+        <div id="variantes-campos" <?= $tipoVar === '' ? 'hidden' : '' ?>>
+            <div class="ap-field">
+                <label for="variante_tipo">¿Qué cambia entre variantes?</label>
+                <select id="variante_tipo" name="variante_tipo">
+                    <?php foreach (Product::TIPOS_VARIANTE as $k => $t): ?>
+                        <option value="<?= $k ?>" <?= $tipoVar === $k ? 'selected' : '' ?>><?= e($t) ?></option>
+                    <?php endforeach; ?>
+                </select>
+                <p class="ap-hint">En la tienda el cliente elige una; si la variante tiene foto, la galería cambia a esa foto.</p>
+            </div>
+            <div id="variantes-lista">
+                <?php foreach ($variantes as $n => $v) { $filaVar((string) $n, $v); } ?>
+            </div>
+            <button type="button" class="ap-btn" id="variante-add"><i class="fas fa-plus" aria-hidden="true"></i> Agregar variante</button>
+            <template id="variante-tpl"><?php $filaVar('__I__', []); ?></template>
+        </div>
+    </fieldset>
+
     <div class="ap-field">
         <label for="imagenes">
             <?= $producto && !empty($producto['imagenes']) ? 'Agregar más imágenes' : 'Imágenes' ?>
@@ -123,3 +173,4 @@
     </div>
 </form>
 <script src="<?= e(asset('/assets/js/admin-productos.js')) ?>"></script>
+<script src="<?= e(asset('/assets/js/admin-variantes.js')) ?>"></script>

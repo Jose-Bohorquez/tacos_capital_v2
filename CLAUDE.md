@@ -108,6 +108,7 @@ Por cada parche, fix o mejora:
 - Servicios (`Service`, tablas service_types/services/service_supplies): ingreso aparte de ventas, insumos descuentan stock (tipo `servicio`).
 - Promociones (`Promotion`, `/admin/promociones`, solo admin): nxm (2x1…), 2.ª unidad %, cantidad, combo. Se eligen al vender (`modo=promo:ID` por línea; combos aparte). El descuento de promo no cuenta como manual (sin tope de vendedor ni motivo).
 - Reportes (`Report`, `/admin/reportes`, solo admin): KPIs por período con comparación, series día/semana/mes/año, rentabilidad, exportar CSV (`;`, BOM) e imprimir a PDF. Zona horaria America/Bogota (PHP y sesión MySQL).
+- Variantes (7a): `products.variante_tipo` + `product_variants` (color|talla|otro, foto opcional). Stock por variante llega en 7b; hoy el stock sigue en `products`. Migración `migrate_variantes.php` (idempotente, `--down`). Productos nuevos entran `publicado=1` por defecto: la carga masiva debe poner 0 explícito.
 - Pendiente: devoluciones parciales, roles ampliados, .xlsx nativo.
 
 ## Deuda técnica pendiente (real, no resuelta todavía)

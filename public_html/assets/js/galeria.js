@@ -18,6 +18,12 @@ document.addEventListener('DOMContentLoaded', () => {
         miniaturas[actual]?.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
     }
 
+    // Otros scripts (selector de variantes) piden mostrar una foto por su índice.
+    document.addEventListener('galeria:mostrar', (e) => {
+        const i = e.detail;
+        if (Number.isInteger(i) && i >= 0 && i < imagenes.length) mostrar(i);
+    });
+
     miniaturas.forEach((btn) => {
         btn.addEventListener('click', () => mostrar(parseInt(btn.dataset.indice, 10)));
     });
