@@ -1,5 +1,18 @@
 <h1 class="adm-h1">Panel de administración</h1>
-<p class="adm-sub">Resumen del catálogo</p>
+<?php if ($finanzas !== null):
+    $cop = fn($n) => '$' . number_format((float) $n, 0, ',', '.'); ?>
+<h2 class="adm-h2">Este mes <a href="/admin/reportes" class="adm-sub underline" style="font-size:.9rem;margin-left:.5rem">Ver reportes</a></h2>
+<div class="adm-cards">
+    <div class="adm-card"><div><span class="lbl">Ventas</span><span class="num" style="display:block"><?= $cop($finanzas['ventas']['total']) ?></span><small><?= (int) $finanzas['ventas']['n'] ?> ventas</small></div><i class="fas fa-sack-dollar ico" aria-hidden="true"></i></div>
+    <div class="adm-card"><div><span class="lbl">Utilidad bruta</span><span class="num" style="display:block"><?= $cop($finanzas['utilidad_bruta']) ?></span><small>Productos + servicios</small></div><i class="fas fa-chart-line ico" aria-hidden="true"></i></div>
+    <div class="adm-card"><div><span class="lbl">Inventario al costo</span><span class="num" style="display:block"><?= $cop($inventario['valor_costo']) ?></span><small><?= (int) $inventario['unidades'] ?> unidades</small></div><i class="fas fa-boxes-stacked ico" aria-hidden="true"></i></div>
+    <?php if ((int) $inventario['agotados'] + (int) $inventario['bajos'] > 0): ?>
+    <a class="adm-card warn" href="/admin/inventario?f=agotados"><div><span class="lbl">Agotados / stock bajo</span><span class="num" style="display:block"><?= (int) $inventario['agotados'] ?> / <?= (int) $inventario['bajos'] ?></span><small>Revisar inventario</small></div><i class="fas fa-triangle-exclamation ico" aria-hidden="true"></i></a>
+    <?php endif; ?>
+</div>
+<?php endif; ?>
+
+<h2 class="adm-h2">Catálogo</h2>
 
 <div class="adm-cards">
     <a class="adm-card" href="/admin/productos">

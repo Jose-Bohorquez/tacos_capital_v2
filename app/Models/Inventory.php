@@ -172,16 +172,21 @@ final class Inventory extends Model
         )->fetch();
     }
 
-    public function movimientos(int $limite = 100, ?int $productId = null): array
+    /** Historial de movimientos, más recientes primero. Filtros opcionales: producto, rango de fechas y tipo. */
+    public function movimientos(int $limite = 100, ?int $productId = null, string $desde = '', string $hasta = '', string $tipo = ''): array
     {
+        $w = [];
+        $par = [];
+        if ($productId) { $w[] = 'm.product_id = :pid'; $par['pid'] = $productId; }
+        if ($desde !== '') { $w[] = 'm.created_at >= :d'; $par['d'] = $desde . ' 00:00:00'; }
+        if ($hasta !== '') { $w[] = 'm.created_at <= :h'; $par['h'] = $hasta . ' 23:59:59'; }
+        if ($tipo !== '') { $w[] = 'm.tipo = :t'; $par['t'] = $tipo; }
         $stmt = $this->db->prepare(
             'SELECT m.*, p.nombre, a.username FROM stock_movements m
              JOIN products p ON p.id = m.product_id LEFT JOIN admins a ON a.id = m.admin_id'
-            . ($productId ? ' WHERE m.product_id = :pid' : '') . ' ORDER BY m.id DESC LIMIT :l'
+            . ($w ? ' WHERE ' . implode(' AND ', $w) : '') . ' ORDER BY m.id DESC LIMIT ' . (int) $limite
         );
-        if ($productId) { $stmt->bindValue('pid', $productId, PDO::PARAM_INT); }
-        $stmt->bindValue('l', $limite, PDO::PARAM_INT);
-        $stmt->execute();
+        $stmt->execute($par);
         return $stmt->fetchAll();
     }
 }

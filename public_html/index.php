@@ -9,6 +9,7 @@ ini_set('error_log', __DIR__ . '/../storage/logs/php_errors.log');
 
 require __DIR__ . '/../app/Core/Env.php';
 Env::load(__DIR__ . '/../.env');
+date_default_timezone_set('America/Bogota'); // el servidor está en UTC: sin esto las fechas por defecto saltan al día siguiente tras las 7 pm
 
 spl_autoload_register(function (string $class): void {
     $prefijos = [
@@ -87,6 +88,8 @@ $router->post('/admin/promociones', [AdminPromocionController::class, 'store']);
 $router->get('/admin/promociones/{id}/editar', [AdminPromocionController::class, 'edit']);
 $router->post('/admin/promociones/{id}/activar', [AdminPromocionController::class, 'activar']);
 $router->post('/admin/promociones/{id}', [AdminPromocionController::class, 'update']);
+$router->get('/admin/reportes', [AdminReporteController::class, 'index']);
+$router->get('/admin/reportes/exportar', [AdminReporteController::class, 'exportar']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/eliminar', [AdminProductController::class, 'destroyImage']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/principal', [AdminProductController::class, 'setImagenPrincipal']);
 $router->post('/admin/productos/{id}/imagenes/{imagenId}/optimizar', [AdminProductController::class, 'optimizarImagen']);

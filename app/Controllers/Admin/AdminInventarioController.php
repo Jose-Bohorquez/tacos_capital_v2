@@ -70,10 +70,14 @@ final class AdminInventarioController extends Controller
     public function movimientos(): void
     {
         AuthMiddleware::admin();
-        $pid = (int) Request::query('producto') ?: null;
+        $f = fn(string $v) => ($x = DateTime::createFromFormat('Y-m-d', $v)) && $x->format('Y-m-d') === $v ? $v : '';
+        $filtros = ['producto' => (int) Request::query('producto') ?: '', 'desde' => $f(Request::query('desde')), 'hasta' => $f(Request::query('hasta')), 'tipo' => Request::query('tipo')];
+        $inv = new Inventory();
         $this->render('admin/inventario/movimientos', [
             'titulo' => 'Movimientos de inventario',
-            'movs' => (new Inventory())->movimientos(200, $pid),
+            'movs' => $inv->movimientos(300, $filtros['producto'] ?: null, $filtros['desde'], $filtros['hasta'], $filtros['tipo']),
+            'f' => $filtros,
+            'productos' => $inv->lista(),
         ], layout: 'layouts/admin');
     }
 }
