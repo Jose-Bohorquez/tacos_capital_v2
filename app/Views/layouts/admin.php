@@ -15,20 +15,26 @@
 <body class="adm adm-body">
 <?php
 $ruta = Request::path();
-$enDash = $ruta === '/admin';
-$enProd = str_starts_with($ruta, '/admin/productos');
-$enInv = str_starts_with($ruta, '/admin/inventario');
-$enCom = str_starts_with($ruta, '/admin/compras');
+$esAdmin = Auth::esAdmin();
+// [ruta, icono, texto, solo admin]
+$menu = [
+    ['/admin', 'gauge', 'Dashboard', false],
+    ['/admin/productos', 'box', 'Productos', false],
+    ['/admin/inventario', 'boxes-stacked', 'Inventario', true],
+    ['/admin/ventas', 'sack-dollar', 'Ventas', false],
+    ['/admin/compras', 'cart-shopping', 'Compras', true],
+];
+$menu = array_values(array_filter($menu, fn($m) => $esAdmin || !$m[3]));
+$activo = fn($r) => $r === '/admin' ? Request::path() === '/admin' : str_starts_with(Request::path(), $r);
 ?>
 <div class="adm-layout">
     <!-- Sidebar: escritorio -->
     <aside class="adm-side">
         <div class="brand">Tacos Capital</div>
         <nav aria-label="Principal">
-            <a href="/admin" <?= $enDash ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-gauge" aria-hidden="true"></i> Dashboard</a>
-            <a href="/admin/productos" <?= $enProd ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-box" aria-hidden="true"></i> Productos</a>
-            <a href="/admin/inventario" <?= $enInv ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-boxes-stacked" aria-hidden="true"></i> Inventario</a>
-            <a href="/admin/compras" <?= $enCom ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-cart-shopping" aria-hidden="true"></i> Compras</a>
+            <?php foreach ($menu as [$r, $ic, $tx]): ?>
+            <a href="<?= $r ?>" <?= $activo($r) ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-<?= $ic ?>" aria-hidden="true"></i> <?= $tx ?></a>
+            <?php endforeach; ?>
             <a href="/" target="_blank" rel="noopener"><i class="fas fa-store" aria-hidden="true"></i> Ver tienda</a>
         </nav>
         <form action="/admin/logout" method="post">
@@ -41,7 +47,10 @@ $enCom = str_starts_with($ruta, '/admin/compras');
         <!-- Barra superior: móvil -->
         <header class="adm-top">
             <strong><?= e($titulo ?? 'Admin') ?></strong>
-            <a href="/" target="_blank" rel="noopener"><i class="fas fa-store" aria-hidden="true"></i> Tienda</a>
+            <span class="adm-top-acc">
+                <a href="/" target="_blank" rel="noopener"><i class="fas fa-store" aria-hidden="true"></i> Tienda</a>
+                <form action="/admin/logout" method="post"><?= csrf_field() ?><button type="submit" class="adm-top-out" aria-label="Cerrar sesión"><i class="fas fa-arrow-right-from-bracket" aria-hidden="true"></i></button></form>
+            </span>
         </header>
 
         <main class="adm-main">
@@ -57,15 +66,10 @@ $enCom = str_starts_with($ruta, '/admin/compras');
 </div>
 
 <!-- Barra inferior: móvil -->
-<nav class="adm-nav" aria-label="Principal">
-    <a href="/admin" <?= $enDash ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-gauge" aria-hidden="true"></i><span>Inicio</span></a>
-    <a href="/admin/productos" <?= $enProd ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-box" aria-hidden="true"></i><span>Productos</span></a>
-    <a href="/admin/inventario" <?= $enInv ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-boxes-stacked" aria-hidden="true"></i><span>Inventario</span></a>
-    <a href="/admin/compras" <?= $enCom ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-cart-shopping" aria-hidden="true"></i><span>Compras</span></a>
-    <form action="/admin/logout" method="post">
-        <?= csrf_field() ?>
-        <button type="submit" class="adm-out"><i class="fas fa-arrow-right-from-bracket" aria-hidden="true"></i><span>Salir</span></button>
-    </form>
+<nav class="adm-nav" aria-label="Principal" style="grid-template-columns:repeat(<?= count($menu) ?>,1fr)">
+    <?php foreach ($menu as [$r, $ic, $tx]): ?>
+    <a href="<?= $r ?>" <?= $activo($r) ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-<?= $ic ?>" aria-hidden="true"></i><span><?= $r === '/admin' ? 'Inicio' : $tx ?></span></a>
+    <?php endforeach; ?>
 </nav>
 <script src="<?= e(asset('/assets/js/admin.js')) ?>"></script>
 <script src="<?= e(asset('/assets/js/admin-confirm.js')) ?>"></script>

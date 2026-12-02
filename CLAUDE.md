@@ -97,6 +97,16 @@ Por cada parche, fix o mejora:
 - Nunca `push --force` a `main`/`PRD`. Nunca commitear basura (`.env`, backups, duplicados de raíz, `uploads/`).
 - Merge, push y despliegue se confirman con Jose antes de ejecutarse.
 
+## Módulo comercial (inventario, compras, ventas) — 2026-12
+
+- Fuente única de stock: `Inventory::mover()` + tabla `stock_movements` (stock = suma de movimientos). Nunca `UPDATE products SET stock` a mano.
+- Compras (`Purchase`) suman stock y recalculan `products.costo` (promedio ponderado). Ventas (`Sale`) descuentan y guardan snapshot de costo.
+- Anular/corregir nunca borra: anula y reingresa/revierte stock; corregir = anulada + nueva enlazada (`reemplaza_id`).
+- Roles (`admins.rol`): `admin` ve costos/utilidad, compras, inventario y anula; `vendedor` registra ventas (descuento máx. `Sale::LIMITE_DESCUENTO_VENDEDOR` %, nunca bajo costo) sin ver costos.
+- Migraciones en `database/migrate_*.php` (idempotentes, `--down`). Orden: inventario → compras → ventas. Backup antes.
+- La web NO tiene carrito: las ventas "web" se registran a mano con canal=web.
+- Pendiente: servicios, promociones (2x1, combos), dashboard/reportes/exportar, devoluciones parciales, roles ampliados.
+
 ## Deuda técnica pendiente (real, no resuelta todavía)
 
 - `public_html_legacy_20260715/` sigue en el servidor — no se ha confirmado si se puede eliminar.

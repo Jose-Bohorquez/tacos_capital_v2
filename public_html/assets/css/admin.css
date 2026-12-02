@@ -74,9 +74,9 @@
 .adm-bar-fill{width:100%;max-width:36px;background:#2563eb;border-radius:6px 6px 0 0;min-height:4px}
 .adm-bar-n{font-size:.75rem;font-weight:700;color:#1f2937}
 .adm-bar-d{font-size:.7rem;color:#4b5563}
-.adm-top{list-style:none;margin:0 0 1rem;padding:0;background:#fff;border:1px solid #e5e7eb;border-radius:12px}
-.adm-top li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 1rem;min-height:44px;align-items:center;border-bottom:1px solid #f1f5f9}
-.adm-top li:last-child{border-bottom:0}
+.adm-toplist{list-style:none;margin:0 0 1rem;padding:0;background:#fff;border:1px solid #e5e7eb;border-radius:12px}
+.adm-toplist li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 1rem;min-height:44px;align-items:center;border-bottom:1px solid #f1f5f9}
+.adm-toplist li:last-child{border-bottom:0}
 
 /* Login mejorado */
 .adm-guest{background:radial-gradient(120% 80% at 50% 0,#1e3a8a 0,var(--a-dark) 60%)}
@@ -87,3 +87,8 @@
 .adm-login-foot{margin-top:1rem;padding-top:1rem;border-top:1px solid #e5e7eb}
 .adm-login-foot .adm-btn{background:#fff;color:#1f2937;border:1px solid #d1d5db;text-decoration:none}
 .adm-login-foot .adm-btn:hover{background:#f3f4f6}
+
+/* Barra superior móvil: acciones (tienda + salir) */
+.adm-top-acc{display:inline-flex;align-items:center;gap:.25rem}
+.adm-top-acc form{margin:0}
+.adm-top-out{background:none;border:0;color:#fca5a5;min-width:44px;min-height:44px;font-size:1.1rem;cursor:pointer}

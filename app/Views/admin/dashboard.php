@@ -36,7 +36,7 @@
 </div>
 <?php if (!empty($visitas['top'])): ?>
 <h3 class="adm-h2" style="font-size:1rem">Lo más visto (30 días)</h3>
-<ul class="adm-top">
+<ul class="adm-toplist">
     <?php foreach ($visitas['top'] as $t): ?>
         <li><span><?= e($t['nombre'] ?? $t['ruta']) ?></span><strong><?= (int) $t['c'] ?></strong></li>
     <?php endforeach; ?>
