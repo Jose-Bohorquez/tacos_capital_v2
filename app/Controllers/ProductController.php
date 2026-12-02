@@ -12,7 +12,7 @@ final class ProductController extends Controller
         $categoriaActual = $categoriaSlug !== '' ? $categoryModel->findBySlug($categoriaSlug) : null;
 
         $porPagina = 24;
-        $totalProductos = $productModel->countAll($busqueda, $categoriaActual['id'] ?? null);
+        $totalProductos = $productModel->countAll($busqueda, $categoriaActual['id'] ?? null, true);
         $totalPaginas = max(1, (int) ceil($totalProductos / $porPagina));
         $pagina = max(1, min($totalPaginas, (int) Request::query('page', '1')));
 
@@ -20,7 +20,8 @@ final class ProductController extends Controller
             $busqueda,
             $categoriaActual['id'] ?? null,
             $porPagina,
-            ($pagina - 1) * $porPagina
+            ($pagina - 1) * $porPagina,
+            true
         );
 
         // El layout añade " - Tacos Capital" (16 chars): títulos <= 43 para quedar < 60.
@@ -81,7 +82,7 @@ final class ProductController extends Controller
         $productModel = new Product();
         $producto = $productModel->findBySlug($slug);
 
-        if (!$producto) {
+        if (!$producto || !(int) $producto['publicado']) {
             $this->notFound();
         }
 

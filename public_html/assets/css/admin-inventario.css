@@ -1,0 +1,24 @@
+.ai-filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.ai-filtros input[type=search]{flex:1 1 100%;min-height:44px;padding:.5rem .8rem;border:1px solid var(--a-line);border-radius:.65rem;font:inherit}
+.ai-chip{min-height:40px;padding:.3rem .85rem;border:1px solid var(--a-line);border-radius:999px;background:#fff;font:inherit;cursor:pointer}
+.ai-chip.on{background:var(--a-pri);color:#fff;border-color:var(--a-pri)}
+.ai-lista{display:flex;flex-direction:column;gap:.5rem}
+.ai-fila{background:var(--a-card);border-radius:.75rem;padding:.75rem .9rem;box-shadow:0 1px 2px rgba(0,0,0,.06);display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem .6rem;align-items:end}
+.ai-fila.agotado{border-left:4px solid #dc2626}
+.ai-nombre{grid-column:1/-1;display:flex;flex-direction:column}
+.ai-nombre small{color:var(--a-mut)}
+.ai-fila label{display:flex;flex-direction:column;font-size:.78rem;color:var(--a-mut);gap:.15rem}
+.ai-fila input[type=number],.ai-fila input[type=text]{min-height:44px;width:100%;padding:.4rem .6rem;border:1px solid var(--a-line);border-radius:.55rem;font:inherit;font-size:1rem;box-sizing:border-box;color:var(--a-ink)}
+.ai-pub{grid-column:1/-1;flex-direction:row!important;align-items:center;gap:.5rem!important;font-size:.9rem!important}
+.ai-barra{position:sticky;bottom:calc(64px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:.5rem;padding:.75rem;margin-top:.75rem;background:#fff;border:1px solid var(--a-line);border-radius:.75rem;box-shadow:0 -2px 8px rgba(0,0,0,.08)}
+.ai-barra input{flex:1 1 200px;min-height:48px;padding:.4rem .7rem;border:1px solid var(--a-line);border-radius:.65rem;font:inherit}
+.ai-mov{grid-template-columns:1fr auto auto auto;align-items:center}
+.ai-mov .ai-nombre{grid-column:auto}
+.ai-tipo{font-size:.75rem;text-transform:uppercase;color:var(--a-mut)}
+.ai-pos{color:#15803d}.ai-neg{color:#b91c1c}
+@media(min-width:768px){
+  .ai-fila{grid-template-columns:minmax(220px,1fr) 90px 90px 130px 110px}
+  .ai-nombre{grid-column:auto}
+  .ai-pub{grid-column:auto}
+  .ai-barra{bottom:0}
+}

@@ -17,6 +17,7 @@ final class Auth
         Session::regenerate();
         Session::set('admin_id', $record['id']);
         Session::set('admin_username', $record['username']);
+        Session::set('admin_rol', $record['rol'] ?? 'admin'); // sin columna 'rol' (antes de migrar) = admin
         Session::set('admin_ip', $_SERVER['REMOTE_ADDR'] ?? '');
         Session::set('admin_last_activity', time());
 
@@ -42,6 +43,11 @@ final class Auth
 
         Session::set('admin_last_activity', time());
         return true;
+    }
+
+    public static function esAdmin(): bool
+    {
+        return Session::get('admin_rol', 'admin') === 'admin';
     }
 
     public static function logout(): void

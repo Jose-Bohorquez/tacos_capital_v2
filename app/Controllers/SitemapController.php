@@ -12,7 +12,7 @@ final class SitemapController extends Controller
         header('Content-Type: application/xml; charset=utf-8');
 
         // Todos los productos de la tabla se consideran activos (no existe columna de estado).
-        $productos = (new Product())->all();
+        $productos = (new Product())->all('', null, 0, 0, true);
 
         echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
         echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";

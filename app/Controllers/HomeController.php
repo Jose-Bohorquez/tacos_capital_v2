@@ -8,7 +8,7 @@ final class HomeController extends Controller
         $productos = $productModel->destacados(8);
         if (empty($productos)) {
             // Si aún no se ha marcado ningún producto como destacado, mostramos los más recientes
-            $productos = array_slice($productModel->all(), 0, 8);
+            $productos = array_slice($productModel->all('', null, 0, 0, true), 0, 8);
         }
 
         $this->render('home/index', [

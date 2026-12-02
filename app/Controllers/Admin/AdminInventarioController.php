@@ -1,0 +1,79 @@
+<?php
+
+final class AdminInventarioController extends Controller
+{
+    public function index(): void
+    {
+        AuthMiddleware::admin();
+        $inv = new Inventory();
+        $filtro = Request::query('f');
+        $this->render('admin/inventario/index', [
+            'titulo' => 'Inventario',
+            'items' => $inv->lista(Request::query('q'), $filtro),
+            'resumen' => $inv->resumen(),
+            'filtro' => $filtro,
+            'q' => Request::query('q'),
+        ], layout: 'layouts/admin');
+    }
+
+    /** Guarda en bloque solo las filas que cambiaron: stock (movimiento 'ajuste'), costo, mínimo y publicado. */
+    public function guardar(): void
+    {
+        AuthMiddleware::admin();
+        CsrfMiddleware::verify();
+
+        $filas = $_POST['fila'] ?? [];
+        $motivo = Request::input('motivo') ?: 'Conteo físico';
+        $adminId = (int) Session::get('admin_id');
+        $db = Database::connection();
+        $inv = new Inventory();
+        $cambios = 0;
+
+        $actuales = [];
+        foreach ($inv->lista() as $r) { $actuales[(int) $r['id']] = $r; }
+
+        foreach (is_array($filas) ? $filas : [] as $id => $f) {
+            $id = (int) $id;
+            if (!isset($actuales[$id]) || !is_array($f)) { continue; }
+            $a = $actuales[$id];
+
+            $stock = max(0, (int) ($f['stock'] ?? $a['stock']));
+            $minimo = max(0, (int) ($f['stock_minimo'] ?? $a['stock_minimo']));
+            $costoRaw = trim((string) ($f['costo'] ?? ''));
+            $costo = $costoRaw === '' ? null : max(0.0, (float) str_replace(['.', ','], ['', '.'], $costoRaw));
+            $publicado = isset($f['publicado']) ? 1 : 0;
+
+            $mismoCosto = ($costo === null && $a['costo'] === null) || ($costo !== null && $a['costo'] !== null && abs($costo - (float) $a['costo']) < 0.005);
+            if ($stock === (int) $a['stock'] && $minimo === (int) $a['stock_minimo'] && $mismoCosto && $publicado === (int) $a['publicado']) {
+                continue;
+            }
+
+            $db->beginTransaction();
+            try {
+                $db->prepare('UPDATE products SET costo = :c, stock_minimo = :m, publicado = :p WHERE id = :id')
+                    ->execute(['c' => $costo, 'm' => $minimo, 'p' => $publicado, 'id' => $id]);
+                $inv->fijarStock($id, $stock, $motivo, $adminId);
+                $db->commit();
+                $cambios++;
+            } catch (Throwable $e) {
+                if ($db->inTransaction()) { $db->rollBack(); }
+                error_log('inventario guardar: ' . $e->getMessage());
+                Session::flash('error', 'Error guardando "' . $a['nombre'] . '". Revisa y reintenta.');
+                $this->redirect('/admin/inventario');
+            }
+        }
+
+        Session::flash('exito', $cambios ? "Inventario actualizado: $cambios producto(s)." : 'No había cambios que guardar.');
+        $this->redirect('/admin/inventario');
+    }
+
+    public function movimientos(): void
+    {
+        AuthMiddleware::admin();
+        $pid = (int) Request::query('producto') ?: null;
+        $this->render('admin/inventario/movimientos', [
+            'titulo' => 'Movimientos de inventario',
+            'movs' => (new Inventory())->movimientos(200, $pid),
+        ], layout: 'layouts/admin');
+    }
+}
