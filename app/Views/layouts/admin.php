@@ -36,6 +36,7 @@ $activo = fn($r) => $r === '/admin' ? Request::path() === '/admin' : str_starts_
             <?php foreach ($menu as [$r, $ic, $tx]): ?>
             <a href="<?= $r ?>" <?= $activo($r) ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-<?= $ic ?>" aria-hidden="true"></i> <?= $tx ?></a>
             <?php endforeach; ?>
+            <?php if ($esAdmin): ?><a href="/admin/promociones" <?= $activo('/admin/promociones') ? 'class="is-active" aria-current="page"' : '' ?>><i class="fas fa-tags" aria-hidden="true"></i> Promociones</a><?php endif; ?>
             <a href="/" target="_blank" rel="noopener"><i class="fas fa-store" aria-hidden="true"></i> Ver tienda</a>
         </nav>
         <form action="/admin/logout" method="post">

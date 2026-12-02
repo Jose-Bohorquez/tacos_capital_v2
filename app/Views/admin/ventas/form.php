@@ -7,9 +7,11 @@ $v = $venta ?? [];
 $limite = Sale::LIMITE_DESCUENTO_VENDEDOR;
 $cop = fn($n) => '$' . number_format((float) $n, 0, ',', '.');
 // Una línea. $i = índice (o __i__ en la plantilla), $it = datos previos (al corregir).
-$linea = function (string $i, ?array $it) use ($productos, $esAdmin, $cop) {
+$linea = function (string $i, ?array $it) use ($productos, $esAdmin, $cop, $promos) {
     $modo = 'ninguno'; $valor = '';
-    if ($it && (float) $it['descuento'] > 0) { // al corregir se reconstruye como precio final unitario
+    if ($it && !empty($it['promotion_id']) && ($it['promo_tipo'] ?? '') !== 'combo') {
+        $modo = 'promo:' . (int) $it['promotion_id'];
+    } elseif ($it && (float) $it['descuento'] > 0) { // al corregir (y en combos) se reconstruye como precio final unitario
         $modo = 'precio_final'; $valor = round((float) $it['subtotal'] / max(1, (int) $it['cantidad']), 2);
     }
     ?>
@@ -29,12 +31,20 @@ $linea = function (string $i, ?array $it) use ($productos, $esAdmin, $cop) {
                 <option value="valor">Valor $ (de la línea)</option>
                 <option value="porcentaje">Porcentaje %</option>
                 <option value="precio_final" <?= $modo === 'precio_final' ? 'selected' : '' ?>>Precio final unitario</option>
+                <?php $lineaPromos = array_filter($promos, fn($x) => $x['tipo'] !== 'combo'); if ($lineaPromos): ?>
+                <optgroup label="Promociones">
+                    <?php foreach ($lineaPromos as $pr): ?>
+                    <option value="promo:<?= (int) $pr['id'] ?>" data-promo data-tipo="<?= e($pr['tipo']) ?>" data-lleva="<?= (int) $pr['lleva'] ?>" data-paga="<?= (int) $pr['paga'] ?>" data-pct="<?= (float) $pr['pct'] ?>" data-min="<?= (int) $pr['cant_min'] ?>" data-producto="<?= (int) $pr['product_id'] ?>" <?= $modo === 'promo:' . (int) $pr['id'] ? 'selected' : '' ?>><?= e($pr['nombre']) ?> (<?= e(Promotion::etiqueta($pr)) ?>)</option>
+                    <?php endforeach; ?>
+                </optgroup>
+                <?php endif; ?>
             </select></label>
         <label>Valor<input type="number" min="0" step="any" inputmode="decimal" name="items[<?= $i ?>][valor]" value="<?= $valor ?>" data-valor></label>
         <div class="ac-sub"><span>Subtotal: <strong data-sub>$0</strong> <em class="av-alerta" data-alerta hidden></em></span><button type="button" class="adm-btn" data-quitar aria-label="Quitar línea"><i class="fas fa-trash" aria-hidden="true"></i></button></div>
     </div>
 <?php };
 $sel = fn($a, $b) => $a === $b ? 'selected' : '';
+$productosPorId = array_column($productos, null, 'id');
 ?>
 <p class="adm-sub"><a href="<?= $edit ? '/admin/ventas/' . (int) $venta['id'] : '/admin/ventas' ?>" class="underline">← Volver</a></p>
 <h1 class="adm-h1"><?= e($titulo) ?></h1>
@@ -58,6 +68,28 @@ $sel = fn($a, $b) => $a === $b ? 'selected' : '';
         <?php if ($edit) { foreach ($venta['items'] as $n => $it) { $linea((string) $n, $it); } } else { $linea('0', null); } ?>
     </div>
     <template id="tpl-linea"><?php $linea('__i__', null); ?></template>
+
+    <?php $combosVig = array_values(array_filter($promos, fn($x) => $x['tipo'] === 'combo')); if ($combosVig): ?>
+    <h2 class="adm-h2">Combos</h2>
+    <div class="ai-lista" id="combos"></div>
+    <template id="tpl-combo">
+        <div class="ai-fila av-insumo" data-combo>
+            <label class="ac-prod">Combo
+                <select name="combos[__j__][promo]" data-combo-sel>
+                    <?php foreach ($combosVig as $cb):
+                        $cat = 0.0; $cos = 0.0; $cosOk = true;
+                        foreach ($cb['componentes'] as $c) { $cat += (float) $c['precio'] * $c['cantidad']; $cos += 0; }
+                        if ($esAdmin) { foreach ($cb['componentes'] as $c) { $cr = $productosPorId[$c['product_id']]['costo'] ?? null; if ($cr === null) { $cosOk = false; } else { $cos += (float) $cr * $c['cantidad']; } } }
+                        ?>
+                        <option value="<?= (int) $cb['id'] ?>" data-precio="<?= (float) $cb['combo_precio'] ?>" data-catalogo="<?= $cat ?>"<?= $esAdmin && $cosOk ? ' data-costo="' . $cos . '"' : '' ?>><?= e($cb['nombre']) ?> — <?= e(Promotion::etiqueta($cb)) ?> (<?= e(implode(' + ', array_map(fn($c) => $c['cantidad'] . '× ' . $c['nombre'], $cb['componentes']))) ?>)</option>
+                    <?php endforeach; ?>
+                </select></label>
+            <label>Cantidad<input type="number" min="1" step="1" inputmode="numeric" name="combos[__j__][cantidad]" value="1" data-combo-cant></label>
+            <div class="ac-sub"><button type="button" class="adm-btn" data-quitar-combo aria-label="Quitar combo"><i class="fas fa-trash" aria-hidden="true"></i></button></div>
+        </div>
+    </template>
+    <button type="button" class="adm-btn" id="agregar-combo"><i class="fas fa-plus" aria-hidden="true"></i> Agregar combo</button>
+    <?php endif; ?>
 
     <div class="ai-fila av-global">
         <label>Descuento sobre el total

@@ -145,8 +145,14 @@ final class AdminProductController extends Controller
         CsrfMiddleware::verify();
 
         $productId = (int) $id;
+        try {
+            (new Product())->delete($productId);
+        } catch (PDOException $e) {
+            // FK: el producto ya tiene compras, ventas, servicios o es parte de un combo. No se borra nada (ni sus fotos).
+            Session::flash('error', 'No se puede eliminar: el producto tiene movimientos (compras, ventas o combos). Quita "En la web" en Inventario para ocultarlo.');
+            $this->redirect('/admin/productos');
+        }
         (new ProductImage())->eliminarCarpetaProducto($productId);
-        (new Product())->delete($productId);
 
         Session::flash('exito', 'Producto eliminado.');
         $this->redirect('/admin/productos');

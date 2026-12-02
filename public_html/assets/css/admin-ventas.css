@@ -43,3 +43,11 @@
   .av-tipo .ac-obs{grid-column:auto}
 }
 [hidden]{display:none!important}
+
+/* Promociones */
+.ac-cab label.av-chk{flex-direction:row;align-items:center;font-size:.95rem;color:var(--a-ink)}
+.av-chk input[type=checkbox]{width:auto;min-height:0}
+.ap-fila{grid-template-columns:1fr;align-items:center}
+.ap-fila .ac-acc{flex-wrap:wrap}
+.ap-fila form{margin:0}
+@media(min-width:768px){.ap-fila{grid-template-columns:1fr auto}}

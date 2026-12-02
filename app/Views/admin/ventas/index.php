@@ -9,7 +9,7 @@
 
 <div class="adm-cards">
     <div class="adm-card"><div><span class="lbl">Total vendido</span><span class="num" style="display:block"><?= $cop($resumen['total']) ?></span><small><?= (int) $resumen['n'] ?> ventas activas (según filtros)</small></div><i class="fas fa-sack-dollar ico" aria-hidden="true"></i></div>
-    <div class="adm-card"><div><span class="lbl">Descuentos otorgados</span><span class="num" style="display:block"><?= $cop($resumen['descuentos']) ?></span></div><i class="fas fa-percent ico" aria-hidden="true"></i></div>
+    <div class="adm-card"><div><span class="lbl">Descuentos otorgados</span><span class="num" style="display:block"><?= $cop($resumen['descuentos']) ?></span><small>De ellos <?= $cop($resumen['por_promos']) ?> por promociones</small></div><i class="fas fa-percent ico" aria-hidden="true"></i></div>
     <?php if ($esAdmin): ?>
     <div class="adm-card"><div><span class="lbl">Utilidad bruta</span><span class="num" style="display:block"><?= $cop($resumen['total'] - $resumen['costo']) ?></span><small><?= (int) $resumen['sin_costo'] ? (int) $resumen['sin_costo'] . ' líneas sin costo (sobrestima)' : 'Total − costo de lo vendido' ?></small></div><i class="fas fa-chart-line ico" aria-hidden="true"></i></div>
     <?php endif; ?>

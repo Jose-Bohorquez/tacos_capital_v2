@@ -102,6 +102,7 @@ final class AdminVentaController extends Controller
             'venta' => $venta,
             'productos' => $productos,
             'esAdmin' => $esAdmin,
+            'promos' => (new Promotion())->vigentes(date('Y-m-d')),
         ], layout: 'layouts/admin');
     }
 
@@ -118,6 +119,7 @@ final class AdminVentaController extends Controller
             'motivo_descuento' => mb_substr(Request::input('motivo_descuento'), 0, 255),
             'modo_global' => in_array($modo, ['valor', 'porcentaje'], true) ? $modo : 'ninguno',
             'valor_global' => (float) Request::input('valor_global'),
+            'combos' => $this->combos(),
         ];
     }
 
@@ -126,13 +128,24 @@ final class AdminVentaController extends Controller
         $out = [];
         foreach ((array) ($_POST['items'] ?? []) as $r) {
             if (!is_array($r) || (int) ($r['producto'] ?? 0) <= 0) { continue; }
-            $modo = $r['modo'] ?? 'ninguno';
+            $modo = (string) ($r['modo'] ?? 'ninguno');
+            $promoId = str_starts_with($modo, 'promo:') ? (int) substr($modo, 6) : 0; // "promo:ID" = promoción preconfigurada
             $out[] = [
                 'product_id' => (int) $r['producto'],
                 'cantidad' => (int) ($r['cantidad'] ?? 0),
-                'modo' => in_array($modo, ['valor', 'porcentaje', 'precio_final'], true) ? $modo : 'ninguno',
+                'modo' => $promoId ? 'promo' : (in_array($modo, ['valor', 'porcentaje', 'precio_final'], true) ? $modo : 'ninguno'),
                 'valor' => (float) ($r['valor'] ?? 0),
+                'promo_id' => $promoId,
             ];
+        }
+        return $out;
+    }
+
+    private function combos(): array
+    {
+        $out = [];
+        foreach ((array) ($_POST['combos'] ?? []) as $r) {
+            if (is_array($r) && (int) ($r['promo'] ?? 0) > 0) { $out[] = ['promo_id' => (int) $r['promo'], 'cantidad' => (int) ($r['cantidad'] ?? 1)]; }
         }
         return $out;
     }
