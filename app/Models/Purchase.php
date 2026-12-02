@@ -141,17 +141,4 @@ final class Purchase extends Model
         return [$w ? 'WHERE ' . implode(' AND ', $w) : '', $par];
     }
 
-    private function enTransaccion(callable $fn): mixed
-    {
-        $propia = !$this->db->inTransaction();
-        if ($propia) { $this->db->beginTransaction(); }
-        try {
-            $r = $fn();
-            if ($propia) { $this->db->commit(); }
-            return $r;
-        } catch (Throwable $e) {
-            if ($propia && $this->db->inTransaction()) { $this->db->rollBack(); }
-            throw $e;
-        }
-    }
 }

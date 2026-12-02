@@ -103,9 +103,10 @@ Por cada parche, fix o mejora:
 - Compras (`Purchase`) suman stock y recalculan `products.costo` (promedio ponderado). Ventas (`Sale`) descuentan y guardan snapshot de costo.
 - Anular/corregir nunca borra: anula y reingresa/revierte stock; corregir = anulada + nueva enlazada (`reemplaza_id`).
 - Roles (`admins.rol`): `admin` ve costos/utilidad, compras, inventario y anula; `vendedor` registra ventas (descuento máx. `Sale::LIMITE_DESCUENTO_VENDEDOR` %, nunca bajo costo) sin ver costos.
-- Migraciones en `database/migrate_*.php` (idempotentes, `--down`). Orden: inventario → compras → ventas. Backup antes.
+- Migraciones en `database/migrate_*.php` (idempotentes, `--down`). Orden: inventario → compras → ventas → servicios. Backup antes.
 - La web NO tiene carrito: las ventas "web" se registran a mano con canal=web.
-- Pendiente: servicios, promociones (2x1, combos), dashboard/reportes/exportar, devoluciones parciales, roles ampliados.
+- Servicios (`Service`, tablas service_types/services/service_supplies): ingreso aparte de ventas, insumos descuentan stock (tipo `servicio`).
+- Pendiente: promociones (2x1, combos), dashboard/reportes/exportar, devoluciones parciales, roles ampliados.
 
 ## Deuda técnica pendiente (real, no resuelta todavía)
 

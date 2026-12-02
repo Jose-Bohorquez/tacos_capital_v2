@@ -23,6 +23,7 @@ $menu = [
     ['/admin/inventario', 'boxes-stacked', 'Inventario', true],
     ['/admin/ventas', 'sack-dollar', 'Ventas', false],
     ['/admin/compras', 'cart-shopping', 'Compras', true],
+    ['/admin/servicios', 'screwdriver-wrench', 'Servicios', false],
 ];
 $menu = array_values(array_filter($menu, fn($m) => $esAdmin || !$m[3]));
 $activo = fn($r) => $r === '/admin' ? Request::path() === '/admin' : str_starts_with(Request::path(), $r);

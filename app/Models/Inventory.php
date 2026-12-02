@@ -104,6 +104,26 @@ final class Inventory extends Model
         });
     }
 
+    /** Insumo consumido por un servicio. Mismas reglas de stock que salidaVenta(). */
+    public function salidaServicio(int $productId, int $cantidad, ?int $adminId, int $servicioId, bool $permitirNegativo = false): void
+    {
+        $this->enTransaccion(function () use ($productId, $cantidad, $adminId, $servicioId, $permitirNegativo) {
+            [$stock] = $this->bloquear($productId);
+            if (!$permitirNegativo && $stock < $cantidad) {
+                $n = $this->db->prepare('SELECT nombre FROM products WHERE id = :id');
+                $n->execute(['id' => $productId]);
+                throw new RuntimeException('Stock insuficiente del insumo "' . $n->fetchColumn() . '" (hay ' . $stock . ', se usan ' . $cantidad . ').');
+            }
+            $this->mover($productId, 'servicio', -$cantidad, "Servicio #$servicioId", $adminId, null, 'servicio', $servicioId);
+        });
+    }
+
+    /** Reingreso de insumos de un servicio anulado. */
+    public function reversaServicio(int $productId, int $cantidad, ?int $adminId, int $servicioId): void
+    {
+        $this->mover($productId, 'anulacion', $cantidad, "Anulación servicio #$servicioId", $adminId, null, 'servicio', $servicioId);
+    }
+
     /** Reingreso por venta anulada. No toca el costo del producto. */
     public function reversaVenta(int $productId, int $cantidad, ?int $adminId, int $ventaId): void
     {
@@ -120,18 +140,6 @@ final class Inventory extends Model
         return [(int) $r['stock'], $r['costo'] === null ? null : (float) $r['costo']];
     }
 
-    private function enTransaccion(callable $fn): void
-    {
-        $propia = !$this->db->inTransaction();
-        if ($propia) { $this->db->beginTransaction(); }
-        try {
-            $fn();
-            if ($propia) { $this->db->commit(); }
-        } catch (Throwable $e) {
-            if ($propia && $this->db->inTransaction()) { $this->db->rollBack(); }
-            throw $e;
-        }
-    }
 
     public function lista(string $busqueda = '', string $filtro = ''): array
     {
