@@ -126,6 +126,7 @@ $mapsUrl = 'https://www.google.com/maps/search/?api=1&amp;query=Tacos+Capital+Cr
 
 <script src="<?= e(asset('/assets/js/menu.js')) ?>"></script>
 <script src="<?= e(asset('/assets/js/galeria.js')) ?>"></script>
+<script src="<?= e(asset('/assets/js/variantes.js')) ?>"></script>
 <script src="<?= e(asset('/assets/js/catalogo.js')) ?>"></script>
 <script src="<?= e(asset('/assets/js/public-fx.js')) ?>" defer></script>
 </body>

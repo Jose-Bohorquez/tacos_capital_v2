@@ -121,3 +121,13 @@
  .pc-card:hover,.pc-card:active,.pc-btn-wa:hover,.pc-btn-wa:active,.pc-pager__btn:active{transform:none!important}
  .pc-card:hover .pc-card__media img,.pc-gal:hover img.is-active{transform:none!important}
 }
+
+/* Selector de variantes en la ficha */
+.pc-var{margin:.9rem 0 1rem}
+.pc-var__t{margin:0 0 .5rem;font-size:.95rem;color:#4b5563}
+.pc-var__t strong{color:#111827}
+.pc-var__ops{display:flex;flex-wrap:wrap;gap:.5rem}
+.pc-var__op{min-height:44px;min-width:44px;padding:.4rem .9rem;border:1.5px solid #d1d5db;border-radius:.65rem;background:#fff;color:#111827;font:inherit;font-size:.95rem;cursor:pointer}
+.pc-var__op:hover{border-color:#93c5fd}
+.pc-var__op.is-active{border-color:#1d4ed8;background:#eff6ff;color:#1e3a8a;font-weight:700;box-shadow:0 0 0 2px #bfdbfe}
+.pc-var__op:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
