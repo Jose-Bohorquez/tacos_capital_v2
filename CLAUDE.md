@@ -82,6 +82,21 @@ dentro de `public_html/` — sería una regresión de seguridad real, no una lim
   `php -l` en servidor, verificar con `curl` y capturas `google-chrome --headless=new --screenshot`.
 - **Repo público en GitHub** (`origin`): nunca commitear `.env`, contraseñas ni datos de clientes.
 
+## Flujo Git y despliegue (obligatorio)
+
+Ramas: `DEV` (integración) → `QA` (prueba local) → `PRE-PRD` (despliegue de prueba en Hostinger) → `PRD`/`main` (producción estable).
+`main` y `PRD` apuntan al mismo commit; se avanzan juntas.
+
+Por cada parche, fix o mejora:
+1. Rama de trabajo desde `DEV`: `feature/<área>-<desc>`, `fix/…`, `hotfix/…`, `chore/…`, `docs/…`. Commits pequeños.
+2. Merge a `DEV`.
+3. `QA`: merge de `DEV`; probar en local (`php -S` o Docker `php:8.2-cli`, `php -l`, capturas headless).
+4. `PRE-PRD`: merge de `QA`; subir esa rama a Hostinger (md5 diff, respaldo `_bk_deploy_*`, `tar | ssh htg`, `php -l` remoto, curl).
+5. Si PRE-PRD verifica OK: merge a `PRD` y `main`, push. Si falla: arreglar en rama `fix/*` desde `DEV` y repetir.
+- `hotfix/*` sale de `main`; al cerrar, se baja a `DEV`.
+- Nunca `push --force` a `main`/`PRD`. Nunca commitear basura (`.env`, backups, duplicados de raíz, `uploads/`).
+- Merge, push y despliegue se confirman con Jose antes de ejecutarse.
+
 ## Deuda técnica pendiente (real, no resuelta todavía)
 
 - `public_html_legacy_20260715/` sigue en el servidor — no se ha confirmado si se puede eliminar.
