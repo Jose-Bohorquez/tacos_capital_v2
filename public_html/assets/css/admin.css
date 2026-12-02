@@ -93,3 +93,15 @@
 .adm-top-acc form{margin:0}
 .adm-top-out{background:none;border:0;color:#fca5a5;min-width:44px;min-height:44px;font-size:1.1rem;cursor:pointer}
 .adm-nav span{font-size:.68rem}
+
+/* Guía del dashboard */
+.adm-guia{background:var(--a-card);border-radius:.85rem;padding:.9rem 1.15rem;box-shadow:0 1px 2px rgba(0,0,0,.06);margin:.5rem 0 1rem}
+.adm-guia summary{cursor:pointer;font-weight:600;font-size:1.02rem}
+.adm-guia summary i{color:#1d4ed8;margin-right:.35rem}
+.adm-guia .adm-sub{margin:.6rem 0 .8rem}
+.adm-guia-grid{display:grid;grid-template-columns:1fr;gap:.6rem}
+.adm-guia-item{display:flex;flex-direction:column;gap:.2rem;padding:.7rem .85rem;border:1px solid #e5e7eb;border-radius:.7rem;color:inherit;text-decoration:none}
+.adm-guia-item:hover{border-color:#93c5fd;background:#f8fafc}
+.adm-guia-item span{font-size:.88rem;color:var(--a-mut)}
+.adm-guia-item em{font-size:.84rem;font-style:normal;color:#1e40af;background:#eff6ff;border-radius:.5rem;padding:.35rem .5rem;margin-top:.2rem}
+@media (min-width:768px){.adm-guia-grid{grid-template-columns:repeat(2,1fr)}}
