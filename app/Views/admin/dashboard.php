@@ -1,4 +1,30 @@
 <h1 class="adm-h1">Panel de administración</h1>
+<?php
+$guia = [
+    ['/admin/productos', 'box', 'Productos', 'Lo que el cliente ve en la tienda: nombre, precio, fotos y destacados. No maneja stock.', 'Llegó un taco nuevo: lo creas aquí con su foto y precio de venta para que aparezca en la web.', false],
+    ['/admin/inventario', 'boxes-stacked', 'Inventario', 'Cuántas unidades hay de cada producto y el historial de entradas y salidas.', 'Hiciste el conteo físico y hay 3 tacos "Pro" en vez de 1: corriges el stock y queda registrado.', false],
+    ['/admin/ventas', 'sack-dollar', 'Ventas', 'Registra cada venta de producto (web, tienda física o redes) y descuenta el stock solo.', 'Un cliente por WhatsApp compra un taco y una funda: registras la venta con canal "Redes" y el stock baja.', false],
+    ['/admin/servicios', 'screwdriver-wrench', 'Servicios', 'Trabajos que haces con tus manos (no son productos): reparar, cambiar virola o suela, personalizar.', 'Un cliente trae un taco para cambio de suela: registras el servicio y se descuenta la suela usada.', false],
+    ['/admin/compras', 'cart-shopping', 'Compras', 'Mercancía que le compras al proveedor. Suma stock y calcula cuánto te cuesta cada producto.', 'Compraste 10 tacos a tu proveedor: los registras y ya quedan en inventario con su costo.', true],
+    ['/admin/promociones', 'tags', 'Promociones', 'Ofertas listas para elegir al vender: 2x1, descuento por cantidad, combos.', 'Combo "taco + estuche" a precio fijo en diciembre: lo creas una vez y lo eliges al vender.', true],
+    ['/admin/reportes', 'chart-line', 'Reportes', 'Cuánto vendiste, cuánto ganaste y qué se mueve. Exporta a Excel o PDF.', 'Quieres saber si noviembre fue mejor que octubre y cuál taco deja más utilidad.', true],
+];
+$esAdminGuia = $finanzas !== null;
+?>
+<details class="adm-guia" open>
+    <summary><i class="fas fa-circle-question" aria-hidden="true"></i> ¿Para qué sirve cada sección?</summary>
+    <p class="adm-sub">Orden normal de trabajo: <strong>Compras</strong> (entra mercancía) → <strong>Inventario</strong> (qué hay) → <strong>Ventas / Servicios</strong> (sale) → <strong>Reportes</strong> (cuánto ganaste).</p>
+    <div class="adm-guia-grid">
+    <?php foreach ($guia as [$url, $ico, $titulo, $para, $ej, $soloAdmin]): if ($soloAdmin && !$esAdminGuia) { continue; } ?>
+        <a class="adm-guia-item" href="<?= $url ?>">
+            <strong><i class="fas fa-<?= $ico ?>" aria-hidden="true"></i> <?= e($titulo) ?></strong>
+            <span><?= e($para) ?></span>
+            <em>Ejemplo: <?= e($ej) ?></em>
+        </a>
+    <?php endforeach; ?>
+    </div>
+</details>
+
 <?php if ($finanzas !== null):
     $cop = fn($n) => '$' . number_format((float) $n, 0, ',', '.'); ?>
 <h2 class="adm-h2">Este mes <a href="/admin/reportes" class="adm-sub underline" style="font-size:.9rem;margin-left:.5rem">Ver reportes</a></h2>
