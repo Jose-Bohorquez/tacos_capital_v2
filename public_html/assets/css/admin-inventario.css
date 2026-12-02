@@ -16,7 +16,7 @@
 .ai-mov .ai-nombre{grid-column:auto}
 .ai-tipo{font-size:.75rem;text-transform:uppercase;color:var(--a-mut)}
 .ai-pos{color:#15803d}.ai-neg{color:#b91c1c}
-@media(min-width:768px){
+@media(min-width:1280px){
   .ai-fila{grid-template-columns:minmax(220px,1fr) 90px 90px 130px 110px}
   .ai-nombre{grid-column:auto}
   .ai-pub{grid-column:auto}

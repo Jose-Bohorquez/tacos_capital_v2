@@ -49,7 +49,7 @@
 .adm-pw .adm-input{padding-right:3.5rem}
 .adm-pw button{position:absolute;right:0;top:0;width:52px;height:52px;background:none;border:0;color:var(--a-mut);font-size:1.1rem;cursor:pointer}
 .adm-login .adm-btn{width:100%}
-@media(min-width:768px){
+@media(min-width:1024px){
  .adm-layout{display:flex;min-height:100vh}
  .adm-side{display:flex;flex-direction:column;width:15rem;flex-shrink:0;background:var(--a-dark);color:#fff;position:sticky;top:0;height:100vh}
  .adm-side .brand{padding:1.5rem;font-size:1.25rem;font-weight:700;border-bottom:1px solid #1f2937}
@@ -62,7 +62,9 @@
  .adm-top,.adm-nav{display:none}
  .adm-wrap{flex:1;min-width:0}
  .adm-main{padding:1.75rem;padding-bottom:2rem}
- .adm-cards{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:768px){
+ .adm-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
  .adm-card{flex-direction:row-reverse;justify-content:flex-end}
  .adm-actions{grid-template-columns:repeat(3,max-content)}
 }
