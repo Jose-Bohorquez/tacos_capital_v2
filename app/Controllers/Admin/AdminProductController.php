@@ -46,6 +46,11 @@ final class AdminProductController extends Controller
         $id = $productModel->create($nombre, $slug, $descripcion, $precio, $destacado, $categoryId);
 
         $this->guardarImagenes($id);
+        $errorVar = $this->guardarVariantesForm($id);
+        if ($errorVar !== null) {
+            Session::flash('error', 'Producto creado, pero las variantes no se guardaron: ' . $errorVar);
+            $this->redirect('/admin/productos/' . $id . '/editar');
+        }
 
         Session::flash('exito', 'Producto creado correctamente.');
         $this->redirect('/admin/productos');
@@ -90,6 +95,11 @@ final class AdminProductController extends Controller
 
         $productModel->update((int) $id, $nombre, $descripcion, $precio, $destacado, $categoryId);
         $this->guardarImagenes((int) $id);
+        $errorVar = $this->guardarVariantesForm((int) $id);
+        if ($errorVar !== null) {
+            Session::flash('error', 'Producto actualizado, pero las variantes no se guardaron: ' . $errorVar);
+            $this->redirect('/admin/productos/' . $id . '/editar');
+        }
 
         Session::flash('exito', 'Producto actualizado correctamente.');
         $this->redirect('/admin/productos');
@@ -185,5 +195,35 @@ final class AdminProductController extends Controller
             $imageModel->agregarDesdeUpload($productId, $archivo, $orden);
             $orden++;
         }
+    }
+
+    /** Lee las variantes del formulario (con fotos nuevas opcionales por fila) y las guarda. Devuelve el error o null. */
+    private function guardarVariantesForm(int $productId): ?string
+    {
+        $tipo = Request::input('tiene_variantes') === '1' ? Request::input('variante_tipo') : null;
+        $filas = [];
+        $crudas = isset($_POST['variantes']) && is_array($_POST['variantes']) ? $_POST['variantes'] : [];
+        $imageModel = new ProductImage();
+        $orden = count((new Product())->findById($productId)['imagenes'] ?? []);
+        $subidas = $_FILES['variante_foto'] ?? null;
+        foreach ($crudas as $k => $v) {
+            if (!is_array($v)) { continue; }
+            $imgId = (int) ($v['image_id'] ?? 0) ?: null;
+            if ($tipo !== null && $subidas && ($subidas['error'][$k] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_OK) {
+                $nueva = $imageModel->agregarDesdeUpload($productId, [
+                    'name' => $subidas['name'][$k], 'tmp_name' => $subidas['tmp_name'][$k],
+                    'size' => $subidas['size'][$k], 'error' => $subidas['error'][$k],
+                ], $orden);
+                if ($nueva !== null) { $imgId = $nueva['id']; $orden++; }
+            }
+            if ($tipo === null) { continue; }
+            $filas[] = ['id' => (int) ($v['id'] ?? 0), 'etiqueta' => (string) ($v['etiqueta'] ?? ''), 'image_id' => $imgId];
+        }
+        try {
+            (new Product())->guardarVariantes($productId, $tipo, $filas);
+        } catch (InvalidArgumentException $e) {
+            return $e->getMessage();
+        }
+        return null;
     }
 }

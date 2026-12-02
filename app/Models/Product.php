@@ -72,6 +72,7 @@ final class Product extends Model
         }
 
         $producto['imagenes'] = $this->imagenesDe((int) $producto['id']);
+        $producto['variantes'] = $this->variantesDe((int) $producto['id']);
         return $producto;
     }
 
@@ -119,6 +120,7 @@ final class Product extends Model
         }
 
         $producto['imagenes'] = $this->imagenesDe($id);
+        $producto['variantes'] = $this->variantesDe($id);
         return $producto;
     }
 
@@ -195,5 +197,71 @@ final class Product extends Model
             $slug = $base . '-' . (++$i);
         }
         return $slug;
+    }
+
+    public const TIPOS_VARIANTE = ['color' => 'Color', 'talla' => 'Tamaño / talla', 'otro' => 'Otro'];
+
+    /** Variantes de un producto (vacío si no tiene). */
+    public function variantesDe(int $productId): array
+    {
+        $stmt = $this->db->prepare('SELECT * FROM product_variants WHERE product_id = :id ORDER BY orden, id');
+        $stmt->execute(['id' => $productId]);
+        return $stmt->fetchAll();
+    }
+
+    /**
+     * Reemplaza las variantes de un producto. $tipo null = sin variantes (borra las existentes).
+     * $filas: [['id' => int|0, 'etiqueta' => string, 'image_id' => int|null]]. Las que no vengan se borran.
+     * Lanza InvalidArgumentException si hay etiquetas repetidas, vacías o ninguna fila con tipo definido.
+     */
+    public function guardarVariantes(int $productId, ?string $tipo, array $filas): void
+    {
+        if ($tipo !== null && !isset(self::TIPOS_VARIANTE[$tipo])) { throw new InvalidArgumentException('Tipo de variante inválido.'); }
+        if ($tipo === null) { $filas = []; }
+        $vistas = [];
+        foreach ($filas as $f) {
+            $et = trim((string) $f['etiqueta']);
+            if ($et === '') { throw new InvalidArgumentException('Hay una variante sin nombre.'); }
+            if (mb_strlen($et) > 60) { throw new InvalidArgumentException('El nombre de una variante supera 60 caracteres.'); }
+            $k = mb_strtolower($et);
+            if (isset($vistas[$k])) { throw new InvalidArgumentException('Variante repetida: ' . $et . '.'); }
+            $vistas[$k] = true;
+        }
+        if ($tipo !== null && !$filas) { throw new InvalidArgumentException('Agrega al menos una variante o desmarca "Tiene variantes".'); }
+
+        $this->enTransaccion(function () use ($productId, $tipo, $filas) {
+            $this->db->prepare('UPDATE products SET variante_tipo = :t WHERE id = :id')->execute(['t' => $tipo, 'id' => $productId]);
+            $conservar = [];
+            foreach ($filas as $orden => $f) {
+                $img = !empty($f['image_id']) ? (int) $f['image_id'] : null;
+                if ($img !== null) { // la foto debe ser de este producto
+                    $chk = $this->db->prepare('SELECT COUNT(*) FROM product_images WHERE id = :i AND product_id = :p');
+                    $chk->execute(['i' => $img, 'p' => $productId]);
+                    if (!(int) $chk->fetchColumn()) { $img = null; }
+                }
+                $et = trim((string) $f['etiqueta']);
+                $id = (int) ($f['id'] ?? 0);
+                if ($id > 0) {
+                    $own = $this->db->prepare('SELECT COUNT(*) FROM product_variants WHERE id = :i AND product_id = :p');
+                    $own->execute(['i' => $id, 'p' => $productId]);
+                    if (!(int) $own->fetchColumn()) { $id = 0; }
+                }
+                if ($id > 0) {
+                    // Evita el choque de UNIQUE al intercambiar nombres entre filas: se renombra en dos pasos.
+                    $this->db->prepare('UPDATE product_variants SET etiqueta = CONCAT("~", id, "~"), orden = :o WHERE id = :i')->execute(['o' => $orden, 'i' => $id]);
+                    $conservar[] = ['id' => $id, 'et' => $et, 'img' => $img];
+                } else {
+                    $this->db->prepare('INSERT INTO product_variants (product_id, etiqueta, image_id, orden, created_at) VALUES (:p, :e, :i, :o, NOW())')
+                        ->execute(['p' => $productId, 'e' => '~new' . $orden . '~', 'i' => $img, 'o' => $orden]);
+                    $conservar[] = ['id' => (int) $this->db->lastInsertId(), 'et' => $et, 'img' => $img];
+                }
+            }
+            $ids = array_column($conservar, 'id');
+            $sql = 'DELETE FROM product_variants WHERE product_id = ?' . ($ids ? ' AND id NOT IN (' . implode(',', array_fill(0, count($ids), '?')) . ')' : '');
+            $this->db->prepare($sql)->execute(array_merge([$productId], $ids));
+            foreach ($conservar as $c) {
+                $this->db->prepare('UPDATE product_variants SET etiqueta = :e, image_id = :i WHERE id = :id')->execute(['e' => $c['et'], 'i' => $c['img'], 'id' => $c['id']]);
+            }
+        });
     }
 }

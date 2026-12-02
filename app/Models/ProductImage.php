@@ -45,7 +45,7 @@ final class ProductImage extends Model
             'principal' => $orden === 0 ? 1 : 0,
         ]);
 
-        return ['url' => $urlPrincipal, 'url_thumb' => $urlThumb];
+        return ['id' => (int) $this->db->lastInsertId(), 'url' => $urlPrincipal, 'url_thumb' => $urlThumb];
     }
 
     public function eliminar(int $imagenId, int $productId): void

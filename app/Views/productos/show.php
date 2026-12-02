@@ -60,7 +60,21 @@ $waCompartir = 'https://wa.me/?text=' . rawurlencode('Mira este taco de billar e
                 <?php else: ?>
                     <p class="pc-price pc-price--ask">Consulta precio por WhatsApp</p>
                 <?php endif; ?>
-                <a href="<?= e($waProducto) ?>" target="_blank" rel="noopener" class="btn-wa wa-inline pc-btn-wa">
+                <?php if (!empty($producto['variantes']) && !empty($producto['variante_tipo'])):
+                    $tipoTxt = ['color' => 'Color', 'talla' => 'Tamaño', 'otro' => 'Opción'][$producto['variante_tipo']] ?? 'Opción';
+                    $indicePorImg = [];
+                    foreach ($producto['imagenes'] as $ix => $im) { $indicePorImg[(int) $im['id']] = $ix; } ?>
+                <div class="pc-var" data-variantes data-tipo="<?= e($tipoTxt) ?>">
+                    <p class="pc-var__t" id="var-titulo"><?= e($tipoTxt) ?>: <strong data-var-actual>elige una opción</strong></p>
+                    <div class="pc-var__ops" role="radiogroup" aria-labelledby="var-titulo">
+                        <?php foreach ($producto['variantes'] as $v): if (!(int) $v['activo']) { continue; }
+                            $ix = isset($v['image_id'], $indicePorImg[(int) $v['image_id']]) ? $indicePorImg[(int) $v['image_id']] : -1; ?>
+                            <button type="button" role="radio" aria-checked="false" class="pc-var__op" data-var="<?= e($v['etiqueta']) ?>" data-imagen="<?= $ix ?>"><?= e($v['etiqueta']) ?></button>
+                        <?php endforeach; ?>
+                    </div>
+                </div>
+                <?php endif; ?>
+                <a href="<?= e($waProducto) ?>" target="_blank" rel="noopener" class="btn-wa wa-inline pc-btn-wa" data-wa-var>
                     <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i> Preguntar por este producto
                 </a>
             </div>
@@ -94,7 +108,7 @@ $waCompartir = 'https://wa.me/?text=' . rawurlencode('Mira este taco de billar e
 </section>
 
 <div class="wa-bar">
-    <a href="<?= e($waProducto) ?>" target="_blank" rel="noopener" class="btn-wa w-full">
+    <a href="<?= e($waProducto) ?>" target="_blank" rel="noopener" class="btn-wa w-full" data-wa-var>
         <i class="fab fa-whatsapp text-xl" aria-hidden="true"></i> Preguntar por este producto
     </a>
 </div>
