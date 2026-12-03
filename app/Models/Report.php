@@ -89,7 +89,7 @@ final class Report extends Model
             case 'ventas':
                 $stmt = $this->db->prepare(
                     "SELECT s.id, s.fecha, s.canal, s.medio_pago, s.cliente_nombre, s.cliente_contacto,
-                            (SELECT GROUP_CONCAT(CONCAT(i.cantidad, 'x ', p.nombre) SEPARATOR ' + ') FROM sale_items i JOIN products p ON p.id = i.product_id WHERE i.sale_id = s.id) AS productos,
+                            (SELECT GROUP_CONCAT(CONCAT(i.cantidad, 'x ', p.nombre, IFNULL(CONCAT(' (', pv.etiqueta, ')'), '')) SEPARATOR ' + ') FROM sale_items i JOIN products p ON p.id = i.product_id LEFT JOIN product_variants pv ON pv.id = i.variant_id WHERE i.sale_id = s.id) AS productos,
                             s.bruto, GREATEST(s.bruto - s.total, 0) AS descuento, s.motivo_descuento, s.total, s.costo_total, s.lineas_sin_costo,
                             s.total - s.costo_total AS utilidad, s.estado, a.username AS usuario
                      FROM sales s LEFT JOIN admins a ON a.id = s.admin_id WHERE s.fecha BETWEEN ? AND ? ORDER BY s.fecha, s.id"
@@ -98,7 +98,7 @@ final class Report extends Model
             case 'compras':
                 $stmt = $this->db->prepare(
                     "SELECT p.id, p.fecha, p.proveedor,
-                            (SELECT GROUP_CONCAT(CONCAT(i.cantidad, 'x ', pr.nombre, ' @', i.costo_unitario) SEPARATOR ' + ') FROM purchase_items i JOIN products pr ON pr.id = i.product_id WHERE i.purchase_id = p.id) AS productos,
+                            (SELECT GROUP_CONCAT(CONCAT(i.cantidad, 'x ', pr.nombre, IFNULL(CONCAT(' (', pv.etiqueta, ')'), ''), ' @', i.costo_unitario) SEPARATOR ' + ') FROM purchase_items i JOIN products pr ON pr.id = i.product_id LEFT JOIN product_variants pv ON pv.id = i.variant_id WHERE i.purchase_id = p.id) AS productos,
                             p.total, p.estado, a.username AS usuario, p.observaciones
                      FROM purchases p LEFT JOIN admins a ON a.id = p.admin_id WHERE p.fecha BETWEEN ? AND ? ORDER BY p.fecha, p.id"
                 );
@@ -119,14 +119,15 @@ final class Report extends Model
                 return [['Producto', 'Unidades vendidas', 'Ingresos (tras descuento de línea)', 'Utilidad (líneas con costo)', 'Margen %', 'Líneas sin costo'], $filas];
             case 'inventario':
                 $stmt = $this->db->query(
-                    "SELECT p.nombre, c.nombre AS categoria, p.stock, p.stock_minimo, p.costo, p.precio, p.stock * p.costo AS valor_costo, p.stock * p.precio AS valor_venta, IF(p.publicado, 'Sí', 'No') AS publicado
+                    "SELECT p.nombre, c.nombre AS categoria, p.stock, p.stock_minimo, p.costo, p.precio, p.stock * p.costo AS valor_costo, p.stock * p.precio AS valor_venta, IF(p.publicado, 'Sí', 'No') AS publicado,
+                            (SELECT GROUP_CONCAT(CONCAT(v.etiqueta, ': ', v.stock) ORDER BY v.orden, v.id SEPARATOR ' | ') FROM product_variants v WHERE v.product_id = p.id AND v.activo = 1) AS variantes
                      FROM products p LEFT JOIN categories c ON c.id = p.category_id ORDER BY p.nombre"
                 );
-                return [['Producto', 'Categoría', 'Stock', 'Mínimo', 'Costo unitario', 'Precio venta', 'Valor al costo', 'Valor de venta', 'Publicado en web'], array_map('array_values', $stmt->fetchAll())];
+                return [['Producto', 'Categoría', 'Stock', 'Mínimo', 'Costo unitario', 'Precio venta', 'Valor al costo', 'Valor de venta', 'Publicado en web', 'Variantes (stock)'], array_map('array_values', $stmt->fetchAll())];
             case 'movimientos':
                 $m = (new Inventory())->movimientos(100000, $extra['producto'] ?? null, $d, $h, $extra['tipo'] ?? '');
-                return [['Fecha', 'Producto', 'Tipo', 'Cantidad', 'Stock resultante', 'Costo unitario', 'Usuario', 'Motivo'],
-                    array_map(fn($r) => [$r['created_at'], $r['nombre'], $r['tipo'], $r['cantidad'], $r['stock_resultante'], $r['costo_unitario'], $r['username'] ?? 'sistema', $r['motivo']], $m)];
+                return [['Fecha', 'Producto', 'Variante', 'Tipo', 'Cantidad', 'Stock resultante', 'Costo unitario', 'Usuario', 'Motivo'],
+                    array_map(fn($r) => [$r['created_at'], $r['nombre'], $r['variante'] ?? '', $r['tipo'], $r['cantidad'], $r['stock_resultante'], $r['costo_unitario'], $r['username'] ?? 'sistema', $r['motivo']], $m)];
         }
         return null;
     }

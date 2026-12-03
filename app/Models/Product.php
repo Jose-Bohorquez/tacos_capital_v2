@@ -257,6 +257,15 @@ final class Product extends Model
                 }
             }
             $ids = array_column($conservar, 'id');
+            $q = 'SELECT v.etiqueta, v.stock, (SELECT COUNT(*) FROM stock_movements m WHERE m.variant_id = v.id) AS movs FROM product_variants v WHERE v.product_id = ?'
+                . ($ids ? ' AND v.id NOT IN (' . implode(',', array_fill(0, count($ids), '?')) . ')' : '');
+            $aBorrar = $this->db->prepare($q);
+            $aBorrar->execute(array_merge([$productId], $ids));
+            foreach ($aBorrar->fetchAll() as $b) {
+                if ((int) $b['movs'] > 0 || (int) $b['stock'] !== 0) {
+                    throw new InvalidArgumentException('No se puede quitar la variante "' . $b['etiqueta'] . '": tiene stock o historial de movimientos. Déjala en el producto.');
+                }
+            }
             $sql = 'DELETE FROM product_variants WHERE product_id = ?' . ($ids ? ' AND id NOT IN (' . implode(',', array_fill(0, count($ids), '?')) . ')' : '');
             $this->db->prepare($sql)->execute(array_merge([$productId], $ids));
             foreach ($conservar as $c) {

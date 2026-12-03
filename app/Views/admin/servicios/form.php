@@ -8,13 +8,17 @@ $limite = Sale::LIMITE_DESCUENTO_VENDEDOR;
 $sel = fn($a, $b) => (string) $a === (string) $b ? 'selected' : '';
 $linea = function (string $i, ?array $it) use ($productos, $esAdmin) { ?>
     <div class="ai-fila av-insumo" data-linea>
-        <label class="ac-prod">Insumo del inventario
+        <div class="ac-prod av-prodcol">
+        <label>Insumo del inventario
             <select name="insumos[<?= $i ?>][producto]" data-producto>
                 <option value="">Elegir…</option>
                 <?php foreach ($productos as $p): ?>
-                    <option value="<?= (int) $p['id'] ?>" data-stock="<?= (int) $p['stock'] ?>"<?= $esAdmin ? ' data-costo="' . ($p['costo'] !== null ? (float) $p['costo'] : '') . '"' : '' ?> <?= $it && (int) $it['product_id'] === (int) $p['id'] ? 'selected' : '' ?>><?= e($p['nombre']) ?> (stock <?= (int) $p['stock'] ?>)</option>
+                    <option value="<?= (int) $p['id'] ?>" data-stock="<?= (int) $p['stock'] ?>"<?= Inventory::attrsVariantes($p) ?><?= $esAdmin ? ' data-costo="' . ($p['costo'] !== null ? (float) $p['costo'] : '') . '"' : '' ?> <?= $it && (int) $it['product_id'] === (int) $p['id'] ? 'selected' : '' ?>><?= e($p['nombre']) ?> (stock <?= (int) $p['stock'] ?>)</option>
                 <?php endforeach; ?>
             </select></label>
+        <label data-var-wrap hidden><span data-var-tipo>Variante</span>
+            <select name="insumos[<?= $i ?>][variante]" data-variante data-sel="<?= $it ? (int) ($it['variant_id'] ?? 0) : 0 ?>" disabled></select></label>
+        </div>
         <label>Cantidad<input type="number" min="1" step="1" inputmode="numeric" name="insumos[<?= $i ?>][cantidad]" value="<?= $it ? (int) $it['cantidad'] : 1 ?>" data-cant></label>
         <div class="ac-sub"><em class="av-alerta" data-alerta hidden></em><button type="button" class="adm-btn" data-quitar aria-label="Quitar insumo"><i class="fas fa-trash" aria-hidden="true"></i></button></div>
     </div>
@@ -80,4 +84,5 @@ $linea = function (string $i, ?array $it) use ($productos, $esAdmin) { ?>
         <button type="submit" class="adm-btn pri"><i class="fas fa-floppy-disk" aria-hidden="true"></i> <?= $edit ? 'Guardar corrección' : 'Registrar servicio' ?></button>
     </div>
 </form>
+<script src="<?= e(asset('/assets/js/admin-variante-linea.js')) ?>"></script>
 <script src="<?= e(asset('/assets/js/admin-servicios.js')) ?>"></script>

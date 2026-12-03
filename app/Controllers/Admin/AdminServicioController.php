@@ -160,7 +160,7 @@ final class AdminServicioController extends Controller
         $out = [];
         foreach ((array) ($_POST['insumos'] ?? []) as $r) {
             if (!is_array($r) || (int) ($r['producto'] ?? 0) <= 0) { continue; }
-            $out[] = ['product_id' => (int) $r['producto'], 'cantidad' => (int) ($r['cantidad'] ?? 0)];
+            $out[] = ['product_id' => (int) $r['producto'], 'variant_id' => (int) ($r['variante'] ?? 0) ?: null, 'cantidad' => (int) ($r['cantidad'] ?? 0)];
         }
         return $out;
     }

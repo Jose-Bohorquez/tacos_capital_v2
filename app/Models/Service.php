@@ -58,13 +58,15 @@ final class Service extends Model
             if ($insumos) {
                 $ids = array_values(array_unique(array_column($insumos, 'product_id')));
                 $in = implode(',', array_fill(0, count($ids), '?'));
-                $stmt = $this->db->prepare("SELECT id, nombre, costo FROM products WHERE id IN ($in) ORDER BY id FOR UPDATE");
+                $stmt = $this->db->prepare("SELECT id, nombre, costo, variante_tipo FROM products WHERE id IN ($in) ORDER BY id FOR UPDATE");
                 $stmt->execute($ids);
                 foreach ($stmt->fetchAll() as $p) { $prods[(int) $p['id']] = $p; }
             }
             $lineas = [];
-            foreach ($insumos as $i) {
+            foreach ($insumos as $k0 => $i) {
                 $p = $prods[(int) $i['product_id']] ?? throw new InvalidArgumentException('Insumo inexistente.');
+                if ($p['variante_tipo'] !== null && empty($i['variant_id'])) { throw new InvalidArgumentException('"' . $p['nombre'] . '" tiene variantes: elige cuál se usa.'); }
+                if ($p['variante_tipo'] === null) { $insumos[$k0]['variant_id'] = null; }
                 if ($i['cantidad'] < 1) { throw new InvalidArgumentException('La cantidad de "' . $p['nombre'] . '" debe ser al menos 1.'); }
                 $lineas[] = ['cantidad' => $i['cantidad'], 'costo' => $p['costo'] === null ? null : (float) $p['costo']];
             }
@@ -95,9 +97,10 @@ final class Service extends Model
 
             $inv = new Inventory();
             foreach ($insumos as $k => $i) {
-                $this->db->prepare('INSERT INTO service_supplies (service_id, product_id, cantidad, costo_unitario) VALUES (:s,:p,:q,:c)')
-                    ->execute(['s' => $servicioId, 'p' => $i['product_id'], 'q' => $i['cantidad'], 'c' => $lineas[$k]['costo']]);
-                $inv->salidaServicio((int) $i['product_id'], (int) $i['cantidad'], $adminId, $servicioId, $o['es_admin'] && $o['sin_stock']);
+                $vid = !empty($i['variant_id']) ? (int) $i['variant_id'] : null;
+                $this->db->prepare('INSERT INTO service_supplies (service_id, product_id, variant_id, cantidad, costo_unitario) VALUES (:s,:p,:vi,:q,:c)')
+                    ->execute(['s' => $servicioId, 'p' => $i['product_id'], 'vi' => $vid, 'q' => $i['cantidad'], 'c' => $lineas[$k]['costo']]);
+                $inv->salidaServicio((int) $i['product_id'], (int) $i['cantidad'], $adminId, $servicioId, $o['es_admin'] && $o['sin_stock'], $vid);
             }
             return $servicioId;
         });
@@ -113,7 +116,7 @@ final class Service extends Model
             if ($estado !== 'activa') { throw new RuntimeException('El servicio ya está anulado.'); }
             $inv = new Inventory();
             foreach ($this->insumos($id) as $i) {
-                $inv->reversaServicio((int) $i['product_id'], (int) $i['cantidad'], $adminId, $id);
+                $inv->reversaServicio((int) $i['product_id'], (int) $i['cantidad'], $adminId, $id, $i['variant_id'] !== null ? (int) $i['variant_id'] : null);
             }
             $this->db->prepare("UPDATE services SET estado = 'anulada', motivo_anulacion = :m, anulada_at = NOW(), anulada_por = :a WHERE id = :id")
                 ->execute(['m' => $motivo, 'a' => $adminId, 'id' => $id]);
@@ -144,7 +147,7 @@ final class Service extends Model
 
     public function insumos(int $servicioId): array
     {
-        $stmt = $this->db->prepare('SELECT i.*, p.nombre FROM service_supplies i JOIN products p ON p.id = i.product_id WHERE i.service_id = :id ORDER BY i.id');
+        $stmt = $this->db->prepare('SELECT i.*, p.nombre, v.etiqueta AS variante FROM service_supplies i JOIN products p ON p.id = i.product_id LEFT JOIN product_variants v ON v.id = i.variant_id WHERE i.service_id = :id ORDER BY i.id');
         $stmt->execute(['id' => $servicioId]);
         return $stmt->fetchAll();
     }

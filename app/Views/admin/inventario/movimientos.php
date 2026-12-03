@@ -17,7 +17,7 @@
 <div class="ai-lista">
 <?php foreach ($movs as $m): $c = (int) $m['cantidad']; ?>
     <div class="ai-fila ai-mov">
-        <div class="ai-nombre"><strong><?= e($m['nombre']) ?></strong><small><?= e($m['created_at']) ?> · <?= e($m['username'] ?? 'sistema') ?><?= $m['motivo'] ? ' · ' . e($m['motivo']) : '' ?></small></div>
+        <div class="ai-nombre"><strong><?= e($m['nombre']) ?><?= !empty($m['variante']) ? ' · ' . e($m['variante']) : '' ?></strong><small><?= e($m['created_at']) ?> · <?= e($m['username'] ?? 'sistema') ?><?= $m['motivo'] ? ' · ' . e($m['motivo']) : '' ?></small></div>
         <span class="ai-tipo"><?= e($m['tipo']) ?></span>
         <strong class="<?= $c >= 0 ? 'ai-pos' : 'ai-neg' ?>"><?= $c > 0 ? '+' : '' ?><?= $c ?></strong>
         <span>→ <?= (int) $m['stock_resultante'] ?></span>

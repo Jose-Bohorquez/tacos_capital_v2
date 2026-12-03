@@ -13,7 +13,7 @@
 <div class="ai-lista">
 <?php foreach ($venta['items'] as $it): $bruta = (float) $it['precio_original'] * (int) $it['cantidad']; ?>
     <div class="ai-fila ac-linea-ro">
-        <div class="ai-nombre"><strong><?= e($it['nombre']) ?></strong>
+        <div class="ai-nombre"><strong><?= e($it['nombre']) ?><?= !empty($it['variante']) ? ' · ' . e($it['variante']) : '' ?></strong>
             <small><?= (int) $it['cantidad'] ?> × <?= $cop($it['precio_original']) ?><?= (float) $it['descuento'] > 0 ? ' · descuento ' . $cop($it['descuento']) : '' ?><?= !empty($it['promo_nombre']) ? ' · promo: ' . e($it['promo_nombre']) : '' ?><?= $esAdmin ? ($it['costo_unitario'] !== null ? ' · costo ' . $cop($it['costo_unitario']) : ' · costo desconocido') : '' ?></small></div>
         <strong class="ac-total"><?= $cop($it['subtotal']) ?></strong>
     </div>

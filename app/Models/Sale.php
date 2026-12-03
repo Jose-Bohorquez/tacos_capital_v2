@@ -111,7 +111,7 @@ final class Sale extends Model
             foreach ($combos as [$p]) { foreach ($p['componentes'] as $c) { $ids[] = $c['product_id']; } }
             $ids = array_values(array_unique($ids));
             $in = implode(',', array_fill(0, count($ids), '?'));
-            $stmt = $this->db->prepare("SELECT id, nombre, precio, costo FROM products WHERE id IN ($in) ORDER BY id FOR UPDATE");
+            $stmt = $this->db->prepare("SELECT id, nombre, precio, costo, variante_tipo FROM products WHERE id IN ($in) ORDER BY id FOR UPDATE");
             $stmt->execute($ids);
             $prods = [];
             foreach ($stmt->fetchAll() as $p) { $prods[(int) $p['id']] = $p; }
@@ -130,6 +130,8 @@ final class Sale extends Model
             foreach ($items as $it) {
                 $p = $prods[(int) $it['product_id']] ?? throw new InvalidArgumentException('Producto inexistente.');
                 if ($it['cantidad'] < 1) { throw new InvalidArgumentException('La cantidad de "' . $p['nombre'] . '" debe ser al menos 1.'); }
+                if ($p['variante_tipo'] !== null && empty($it['variant_id'])) { throw new InvalidArgumentException('"' . $p['nombre'] . '" tiene variantes: elige cuál se vende.'); }
+                if ($p['variante_tipo'] === null) { $it['variant_id'] = null; }
                 if ($it['modo'] === 'promo') {
                     $pr = $promo((int) ($it['promo_id'] ?? 0));
                     if ($pr['tipo'] === 'combo') { throw new InvalidArgumentException('Los combos se agregan en su sección, no por línea.'); }
@@ -145,6 +147,11 @@ final class Sale extends Model
                 }
             }
             foreach ($combos as [$pr, $n]) {
+                foreach ($pr['componentes'] as $cc) {
+                    if (($prods[$cc['product_id']]['variante_tipo'] ?? null) !== null) {
+                        throw new InvalidArgumentException('El combo "' . $pr['nombre'] . '" incluye "' . $cc['nombre'] . '", que tiene variantes: véndelo por líneas eligiendo la variante.');
+                    }
+                }
                 $comp = array_map(fn($c) => ['precio' => isset($prods[$c['product_id']]['precio']) ? (float) $prods[$c['product_id']]['precio'] : null] + $c, $pr['componentes']);
                 $partes = Promotion::repartirCombo($pr, $comp, $n);
                 foreach ($comp as $k => $c) {
@@ -188,10 +195,10 @@ final class Sale extends Model
             foreach ($items as $i => $it) {
                 $l = $c['lineas'][$i];
                 $this->db->prepare(
-                    'INSERT INTO sale_items (sale_id, product_id, cantidad, precio_original, descuento, subtotal, costo_unitario, promotion_id)
-                     VALUES (:s,:p,:q,:po,:d,:st,:cu,:pr)'
-                )->execute(['s' => $ventaId, 'p' => $it['product_id'], 'q' => $it['cantidad'], 'po' => $l['original'], 'd' => $l['descuento'], 'st' => $l['subtotal'], 'cu' => $l['costo'], 'pr' => $it['promotion_id']]);
-                $inv->salidaVenta((int) $it['product_id'], (int) $it['cantidad'], $adminId, $ventaId, $o['es_admin'] && $o['sin_stock']);
+                    'INSERT INTO sale_items (sale_id, product_id, variant_id, cantidad, precio_original, descuento, subtotal, costo_unitario, promotion_id)
+                     VALUES (:s,:p,:vi,:q,:po,:d,:st,:cu,:pr)'
+                )->execute(['s' => $ventaId, 'p' => $it['product_id'], 'vi' => $it['variant_id'] ?? null, 'q' => $it['cantidad'], 'po' => $l['original'], 'd' => $l['descuento'], 'st' => $l['subtotal'], 'cu' => $l['costo'], 'pr' => $it['promotion_id']]);
+                $inv->salidaVenta((int) $it['product_id'], (int) $it['cantidad'], $adminId, $ventaId, $o['es_admin'] && $o['sin_stock'], isset($it['variant_id']) ? (int) $it['variant_id'] : null);
             }
             return $ventaId;
         });
@@ -209,7 +216,7 @@ final class Sale extends Model
 
             $inv = new Inventory();
             foreach ($this->items($id) as $it) {
-                $inv->reversaVenta((int) $it['product_id'], (int) $it['cantidad'], $adminId, $id);
+                $inv->reversaVenta((int) $it['product_id'], (int) $it['cantidad'], $adminId, $id, $it['variant_id'] !== null ? (int) $it['variant_id'] : null);
             }
             $this->db->prepare("UPDATE sales SET estado = 'anulada', motivo_anulacion = :m, anulada_at = NOW(), anulada_por = :a WHERE id = :id")
                 ->execute(['m' => $motivo, 'a' => $adminId, 'id' => $id]);
@@ -241,7 +248,7 @@ final class Sale extends Model
 
     public function items(int $ventaId): array
     {
-        $stmt = $this->db->prepare('SELECT i.*, p.nombre, pr.nombre AS promo_nombre, pr.tipo AS promo_tipo FROM sale_items i JOIN products p ON p.id = i.product_id LEFT JOIN promotions pr ON pr.id = i.promotion_id WHERE i.sale_id = :id ORDER BY i.id');
+        $stmt = $this->db->prepare('SELECT i.*, p.nombre, v.etiqueta AS variante, pr.nombre AS promo_nombre, pr.tipo AS promo_tipo FROM sale_items i JOIN products p ON p.id = i.product_id LEFT JOIN product_variants v ON v.id = i.variant_id LEFT JOIN promotions pr ON pr.id = i.promotion_id WHERE i.sale_id = :id ORDER BY i.id');
         $stmt->execute(['id' => $ventaId]);
         return $stmt->fetchAll();
     }

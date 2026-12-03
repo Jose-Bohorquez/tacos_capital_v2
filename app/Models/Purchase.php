@@ -32,7 +32,16 @@ final class Purchase extends Model
             foreach ($items as $it) {
                 if ($it['cantidad'] < 1 || $it['costo'] <= 0) { throw new InvalidArgumentException('Cantidad y costo deben ser mayores que 0.'); }
                 $pid = (int) $it['product_id'];
+                $vid = !empty($it['variant_id']) ? (int) $it['variant_id'] : null;
+                if ($pid !== 0) {
+                    $tv = $this->db->prepare('SELECT variante_tipo, nombre FROM products WHERE id = :id');
+                    $tv->execute(['id' => $pid]);
+                    $pv = $tv->fetch();
+                    if ($pv && $pv['variante_tipo'] !== null && $vid === null) { throw new InvalidArgumentException('"' . $pv['nombre'] . '" tiene variantes: elige cuál compras.'); }
+                    if ($pv && $pv['variante_tipo'] === null) { $vid = null; }
+                }
                 if ($pid === 0) {
+                    $vid = null;
                     if ($it['nombre'] === '') { throw new InvalidArgumentException('Falta el nombre del producto nuevo.'); }
                     $pid = $productos->create($it['nombre'], $productos->generarSlugUnico($it['nombre']), '', $it['precio_venta'], false, $it['category_id']);
                     $this->db->prepare('UPDATE products SET publicado = 0 WHERE id = :id')->execute(['id' => $pid]);
@@ -41,11 +50,11 @@ final class Purchase extends Model
                 }
 
                 $this->db->prepare(
-                    'INSERT INTO purchase_items (purchase_id, product_id, cantidad, costo_unitario, precio_venta, subtotal)
-                     VALUES (:c, :p, :q, :u, :v, :s)'
-                )->execute(['c' => $compraId, 'p' => $pid, 'q' => $it['cantidad'], 'u' => $it['costo'], 'v' => $it['precio_venta'], 's' => $it['cantidad'] * $it['costo']]);
+                    'INSERT INTO purchase_items (purchase_id, product_id, variant_id, cantidad, costo_unitario, precio_venta, subtotal)
+                     VALUES (:c, :p, :vi, :q, :u, :v, :s)'
+                )->execute(['c' => $compraId, 'p' => $pid, 'vi' => $vid, 'q' => $it['cantidad'], 'u' => $it['costo'], 'v' => $it['precio_venta'], 's' => $it['cantidad'] * $it['costo']]);
 
-                $inv->entradaCompra($pid, $it['cantidad'], $it['costo'], $adminId, $compraId);
+                $inv->entradaCompra($pid, $it['cantidad'], $it['costo'], $adminId, $compraId, $vid);
             }
             return $compraId;
         });
@@ -63,7 +72,7 @@ final class Purchase extends Model
 
             $inv = new Inventory();
             foreach ($this->items($id) as $it) {
-                $inv->reversaCompra((int) $it['product_id'], (int) $it['cantidad'], (float) $it['costo_unitario'], $adminId, $id);
+                $inv->reversaCompra((int) $it['product_id'], (int) $it['cantidad'], (float) $it['costo_unitario'], $adminId, $id, $it['variant_id'] !== null ? (int) $it['variant_id'] : null);
             }
             $this->db->prepare(
                 "UPDATE purchases SET estado = 'anulada', motivo_anulacion = :m, anulada_at = NOW(), anulada_por = :a WHERE id = :id"
@@ -96,7 +105,7 @@ final class Purchase extends Model
     public function items(int $compraId): array
     {
         $stmt = $this->db->prepare(
-            'SELECT i.*, pr.nombre FROM purchase_items i JOIN products pr ON pr.id = i.product_id WHERE i.purchase_id = :id ORDER BY i.id'
+            'SELECT i.*, pr.nombre, v.etiqueta AS variante FROM purchase_items i JOIN products pr ON pr.id = i.product_id LEFT JOIN product_variants v ON v.id = i.variant_id WHERE i.purchase_id = :id ORDER BY i.id'
         );
         $stmt->execute(['id' => $compraId]);
         return $stmt->fetchAll();
