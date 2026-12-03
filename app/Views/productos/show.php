@@ -69,7 +69,7 @@ $waCompartir = 'https://wa.me/?text=' . rawurlencode('Mira este taco de billar e
                     <div class="pc-var__ops" role="radiogroup" aria-labelledby="var-titulo">
                         <?php foreach ($producto['variantes'] as $v): if (!(int) $v['activo']) { continue; }
                             $ix = isset($v['image_id'], $indicePorImg[(int) $v['image_id']]) ? $indicePorImg[(int) $v['image_id']] : -1; ?>
-                            <button type="button" role="radio" aria-checked="false" class="pc-var__op" data-var="<?= e($v['etiqueta']) ?>" data-imagen="<?= $ix ?>"><?= e($v['etiqueta']) ?></button>
+                            <button type="button" role="radio" aria-checked="false" class="pc-var__op<?= (int) $v['stock'] <= 0 ? ' is-agotado' : '' ?>" data-var="<?= e($v['etiqueta']) ?>" data-imagen="<?= $ix ?>"><?= e($v['etiqueta']) ?><?= (int) $v['stock'] <= 0 ? ' <small>agotado</small>' : '' ?></button>
                         <?php endforeach; ?>
                     </div>
                 </div>

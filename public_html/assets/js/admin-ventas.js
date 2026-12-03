@@ -46,7 +46,9 @@ const calcular = () => {
         l.querySelector('[data-sub]').textContent = cop(s);
         bruto += gross; sub += s;
         if (modo !== 'promo') descManual += gross - s;
-        lineas.push({ l, s, costoU, cant, stock: opt ? parseInt(opt.dataset.stock, 10) : 0 });
+        const vs = l.querySelector('[data-variante]');
+        const vopt = vs && !vs.disabled ? vs.selectedOptions[0] : null;
+        lineas.push({ l, s, costoU, cant, stock: vopt && vopt.dataset.stock !== undefined ? parseInt(vopt.dataset.stock, 10) : (opt ? parseInt(opt.dataset.stock, 10) : 0) });
     });
 
     document.querySelectorAll('[data-combo]').forEach((c) => {

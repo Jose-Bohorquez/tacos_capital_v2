@@ -124,6 +124,7 @@ final class AdminCompraController extends Controller
             $cat = (int) ($r['category_id'] ?? 0);
             $out[] = [
                 'product_id' => $pid,
+                'variant_id' => (int) ($r['variante'] ?? 0) ?: null,
                 'nombre' => trim((string) ($r['nombre'] ?? '')),
                 'category_id' => $cat ?: null,
                 'cantidad' => (int) ($r['cantidad'] ?? 0),

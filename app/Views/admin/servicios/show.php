@@ -23,7 +23,7 @@
 <h2 class="adm-h2">Insumos usados</h2>
 <div class="ai-lista">
 <?php foreach ($s['insumos'] as $i): ?>
-    <div class="ai-fila ac-linea-ro"><div class="ai-nombre"><strong><?= e($i['nombre']) ?></strong>
+    <div class="ai-fila ac-linea-ro"><div class="ai-nombre"><strong><?= e($i['nombre']) ?><?= !empty($i['variante']) ? ' · ' . e($i['variante']) : '' ?></strong>
         <small><?= (int) $i['cantidad'] ?> unid.<?= $esAdmin ? ($i['costo_unitario'] !== null ? ' · costo ' . $cop($i['costo_unitario']) . ' c/u' : ' · costo desconocido') : '' ?></small></div></div>
 <?php endforeach; ?>
 </div>

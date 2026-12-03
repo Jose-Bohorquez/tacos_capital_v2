@@ -22,3 +22,12 @@
   .ai-pub{grid-column:auto}
   .ai-barra{bottom:0}
 }
+
+/* Stock por variante */
+.ai-stockvar{display:flex;flex-direction:column;gap:.15rem;font-size:.9rem}
+.ai-sinasig{color:#b45309}
+.ai-vars{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.5rem;padding-top:.5rem;border-top:1px dashed #d1d5db}
+.ai-var{display:flex;flex-direction:column;gap:.2rem;font-size:.8rem;color:#4b5563;min-width:0}
+.ai-var span{overflow-wrap:anywhere}
+.ai-var input{min-height:44px;width:100%;box-sizing:border-box;padding:.3rem .5rem;border:1px solid #d1d5db;border-radius:.5rem;font-size:1rem}
+.ai-var.agotado input{border-color:#fca5a5;background:#fef2f2}

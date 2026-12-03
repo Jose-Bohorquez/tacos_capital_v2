@@ -132,6 +132,7 @@ final class AdminVentaController extends Controller
             $promoId = str_starts_with($modo, 'promo:') ? (int) substr($modo, 6) : 0; // "promo:ID" = promoción preconfigurada
             $out[] = [
                 'product_id' => (int) $r['producto'],
+                'variant_id' => (int) ($r['variante'] ?? 0) ?: null,
                 'cantidad' => (int) ($r['cantidad'] ?? 0),
                 'modo' => $promoId ? 'promo' : (in_array($modo, ['valor', 'porcentaje', 'precio_final'], true) ? $modo : 'ninguno'),
                 'valor' => (float) ($r['valor'] ?? 0),
