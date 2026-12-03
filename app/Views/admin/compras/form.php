@@ -5,12 +5,16 @@ $edit = $compra !== null;
 // Una línea del formulario. $i = índice (o __i__ en la plantilla), $it = datos previos.
 $linea = function (string $i, ?array $it) use ($productos, $categorias) { ?>
     <div class="ai-fila ac-linea" data-linea>
-        <label class="ac-prod">Producto
+        <div class="ac-prod av-prodcol">
+        <label>Producto
             <select name="items[<?= $i ?>][producto]" required data-producto>
                 <option value="">Elegir…</option>
                 <option value="nuevo">➕ Producto nuevo (aún no está en el catálogo)</option>
-                <?php foreach ($productos as $p): ?><option value="<?= (int) $p['id'] ?>" <?= $it && (int) $it['product_id'] === (int) $p['id'] ? 'selected' : '' ?>><?= e($p['nombre']) ?></option><?php endforeach; ?>
+                <?php foreach ($productos as $p): ?><option value="<?= (int) $p['id'] ?>"<?= Inventory::attrsVariantes($p) ?> <?= $it && (int) $it['product_id'] === (int) $p['id'] ? 'selected' : '' ?>><?= e($p['nombre']) ?></option><?php endforeach; ?>
             </select></label>
+        <label data-var-wrap hidden><span data-var-tipo>Variante</span>
+            <select name="items[<?= $i ?>][variante]" data-variante data-sel="<?= $it ? (int) ($it['variant_id'] ?? 0) : 0 ?>" disabled></select></label>
+        </div>
         <div class="ac-nuevo" data-nuevo hidden>
             <label>Nombre del producto nuevo<input type="text" name="items[<?= $i ?>][nombre]" maxlength="180"></label>
             <label>Categoría<select name="items[<?= $i ?>][category_id]"><option value="">Sin categoría</option>
@@ -49,4 +53,5 @@ $linea = function (string $i, ?array $it) use ($productos, $categorias) { ?>
         <button type="submit" class="adm-btn pri"><i class="fas fa-floppy-disk" aria-hidden="true"></i> <?= $edit ? 'Guardar corrección' : 'Registrar compra' ?></button>
     </div>
 </form>
+<script src="<?= e(asset('/assets/js/admin-variante-linea.js')) ?>"></script>
 <script src="<?= e(asset('/assets/js/admin-compras.js')) ?>"></script>

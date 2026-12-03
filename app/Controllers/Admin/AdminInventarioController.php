@@ -43,8 +43,21 @@ final class AdminInventarioController extends Controller
             $costo = $costoRaw === '' ? null : max(0.0, (float) str_replace(['.', ','], ['', '.'], $costoRaw));
             $publicado = isset($f['publicado']) ? 1 : 0;
 
+            // Productos con variantes: el stock se edita por variante; el total es la suma.
+            $tiene = !empty($a['variantes']);
+            $varNuevos = [];
+            $varCambio = false;
+            if ($tiene) {
+                $stock = (int) $a['stock'];
+                foreach ($a['variantes'] as $v) {
+                    $n = max(0, (int) ($f['variantes'][$v['id']] ?? $v['s']));
+                    $varNuevos[$v['id']] = $n;
+                    if ($n !== (int) $v['s']) { $varCambio = true; }
+                }
+            }
+
             $mismoCosto = ($costo === null && $a['costo'] === null) || ($costo !== null && $a['costo'] !== null && abs($costo - (float) $a['costo']) < 0.005);
-            if ($stock === (int) $a['stock'] && $minimo === (int) $a['stock_minimo'] && $mismoCosto && $publicado === (int) $a['publicado']) {
+            if (!$varCambio && $stock === (int) $a['stock'] && $minimo === (int) $a['stock_minimo'] && $mismoCosto && $publicado === (int) $a['publicado']) {
                 continue;
             }
 
@@ -52,7 +65,18 @@ final class AdminInventarioController extends Controller
             try {
                 $db->prepare('UPDATE products SET costo = :c, stock_minimo = :m, publicado = :p WHERE id = :id')
                     ->execute(['c' => $costo, 'm' => $minimo, 'p' => $publicado, 'id' => $id]);
-                $inv->fijarStock($id, $stock, $motivo, $adminId);
+                if ($tiene) {
+                    foreach ($a['variantes'] as $v) {
+                        if ($varNuevos[$v['id']] !== (int) $v['s']) { $inv->fijarStock($id, $varNuevos[$v['id']], $motivo, $adminId, (int) $v['id']); }
+                    }
+                    // Lo que había sin asignar a una variante (stock anterior a crear las variantes) se reparte: queda en cero.
+                    $total = $db->prepare('SELECT stock FROM products WHERE id = :id');
+                    $total->execute(['id' => $id]);
+                    $resid = (int) $total->fetchColumn() - array_sum($varNuevos);
+                    if ($resid !== 0) { $inv->mover($id, 'ajuste', -$resid, 'Stock sin asignar repartido en variantes', $adminId); }
+                } else {
+                    $inv->fijarStock($id, $stock, $motivo, $adminId);
+                }
                 $db->commit();
                 $cambios++;
             } catch (Throwable $e) {

@@ -51,3 +51,7 @@
 .ap-fila .ac-acc{flex-wrap:wrap}
 .ap-fila form{margin:0}
 @media(min-width:768px){.ap-fila{grid-template-columns:1fr auto}}
+
+/* Producto + variante en una sola columna */
+.av-prodcol{display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.av-prodcol>label{display:flex;flex-direction:column;gap:.2rem;min-width:0}
