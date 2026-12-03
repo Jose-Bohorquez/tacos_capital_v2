@@ -131,3 +131,5 @@
 .pc-var__op:hover{border-color:#93c5fd}
 .pc-var__op.is-active{border-color:#1d4ed8;background:#eff6ff;color:#1e3a8a;font-weight:700;box-shadow:0 0 0 2px #bfdbfe}
 .pc-var__op:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+.pc-var__op.is-agotado{color:#6b7280;border-style:dashed}
+.pc-var__op small{display:block;font-size:.7rem;color:#b91c1c;line-height:1}

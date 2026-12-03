@@ -28,10 +28,24 @@ $filtros = ['' => 'Todos', 'agotados' => 'Agotados', 'bajos' => 'Stock bajo', 's
                 <strong><?= e($it['nombre']) ?></strong>
                 <small><?= e($it['categoria'] ?? 'Sin categoría') ?> · Venta <?= $it['precio'] !== null ? $cop($it['precio']) : '—' ?> · <a href="/admin/inventario/movimientos?producto=<?= $id ?>">historial</a></small>
             </div>
+            <?php if ($it['variantes']): $suma = array_sum(array_column($it['variantes'], 's')); $sinAsignar = (int) $it['stock'] - $suma; ?>
+            <div class="ai-stockvar">
+                <span>Stock total: <strong><?= (int) $it['stock'] ?></strong> (suma de variantes)</span>
+                <?php if ($sinAsignar !== 0): ?><small class="ai-sinasig">Sin asignar a una variante: <?= $sinAsignar ?>. Al guardar las variantes queda en 0.</small><?php endif; ?>
+            </div>
+            <?php else: ?>
             <label>Stock<input type="number" min="0" inputmode="numeric" name="fila[<?= $id ?>][stock]" value="<?= (int) $it['stock'] ?>"></label>
+            <?php endif; ?>
             <label>Mínimo<input type="number" min="0" inputmode="numeric" name="fila[<?= $id ?>][stock_minimo]" value="<?= (int) $it['stock_minimo'] ?>"></label>
             <label>Costo<input type="text" inputmode="numeric" name="fila[<?= $id ?>][costo]" value="<?= $it['costo'] !== null ? (int) $it['costo'] : '' ?>" placeholder="sin costo"></label>
             <label class="ai-pub"><input type="checkbox" name="fila[<?= $id ?>][publicado]" value="1" <?= $it['publicado'] ? 'checked' : '' ?>> En la web</label>
+            <?php if ($it['variantes']): ?>
+            <div class="ai-vars" role="group" aria-label="Stock por variante de <?= e($it['nombre']) ?>">
+                <?php foreach ($it['variantes'] as $v): ?>
+                <label class="ai-var<?= $v['s'] <= 0 ? ' agotado' : '' ?>"><span><?= e($v['e']) ?></span><input type="number" min="0" inputmode="numeric" name="fila[<?= $id ?>][variantes][<?= (int) $v['id'] ?>]" value="<?= (int) $v['s'] ?>"></label>
+                <?php endforeach; ?>
+            </div>
+            <?php endif; ?>
         </div>
         <?php endforeach; ?>
         <?php if (!$items): ?><p class="adm-sub">Sin resultados.</p><?php endif; ?>

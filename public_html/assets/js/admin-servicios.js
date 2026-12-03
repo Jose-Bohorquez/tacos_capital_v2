@@ -33,10 +33,13 @@ const calcular = () => {
         const cant = parseInt(l.querySelector('[data-cant]').value, 10) || 0;
         const a = l.querySelector('[data-alerta]');
         if (esAdmin && opt && opt.dataset.costo) costo += parseFloat(opt.dataset.costo) * cant;
-        const sobra = opt && opt.value && cant > parseInt(opt.dataset.stock, 10);
+        const vs = l.querySelector('[data-variante]');
+        const vopt = vs && !vs.disabled ? vs.selectedOptions[0] : null;
+        const disp = vopt && vopt.dataset.stock !== undefined ? vopt.dataset.stock : (opt ? opt.dataset.stock : '0');
+        const sobra = opt && opt.value && cant > parseInt(disp, 10);
         if (sobra) sinStock = true;
         a.hidden = !sobra;
-        a.textContent = sobra ? '⚠ supera el stock (' + opt.dataset.stock + ')' : '';
+        a.textContent = sobra ? '⚠ supera el stock (' + disp + ')' : '';
     });
 
     const pct = precio > 0 ? desc / precio * 100 : 0;

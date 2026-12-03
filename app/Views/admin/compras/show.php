@@ -11,7 +11,7 @@
 <div class="ai-lista">
 <?php foreach ($compra['items'] as $it): ?>
     <div class="ai-fila ac-linea-ro">
-        <div class="ai-nombre"><strong><?= e($it['nombre']) ?></strong>
+        <div class="ai-nombre"><strong><?= e($it['nombre']) ?><?= !empty($it['variante']) ? ' · ' . e($it['variante']) : '' ?></strong>
             <small><?= (int) $it['cantidad'] ?> × <?= $cop($it['costo_unitario']) ?><?= $it['precio_venta'] ? ' · venta sugerida ' . $cop($it['precio_venta']) : '' ?></small></div>
         <strong class="ac-total"><?= $cop($it['subtotal']) ?></strong>
     </div>
